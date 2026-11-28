@@ -23551,7 +23551,399 @@
       "transliteration": "POproszę deGUS taCJĘ kilku de SERów.",
       "category": "Coffee Shop & Bakery",
       "generated_at": "2026-11-27T22:21:15.357372"
+    },
+    {
+      "english": "I make coffee, then I breathe.",
+      "polish": "Parzę kawę, a potem łapię oddech.",
+      "transliteration": "Parzę KAWĘ, a potem ŁAPIĘ oddech.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I wash my face before checking my phone.",
+      "polish": "Umywam twarz, zanim spojrzę w telefon.",
+      "transliteration": "UMYWAM twarz, ZANIM spojrzę w TELEFON.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I open the curtains for fresh light.",
+      "polish": "Otwieram zasłony, wpuszczam dzienne światło.",
+      "transliteration": "OTWIERAM zasłony, WPUSZCZAM dzienne ŚWIATŁO.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I eat breakfast slowly, no rush today.",
+      "polish": "Jem śniadanie powoli, bez pośpiechu.",
+      "transliteration": "JEM śniadanie POWOLI, bez POŚPIECHU.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I boil water, start my kettle timer.",
+      "polish": "Nastawiam czajnik, włączam timer na wodę.",
+      "transliteration": "Nastawiam CZAJNIK, WŁĄCZAM TIMER na WODĘ.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I take the trash out right away.",
+      "polish": "Wynosić śmieci, robię to od razu.",
+      "transliteration": "WYNOSIĆ ŚMIECI, robię to OD razu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I choose my daily playlist, then go.",
+      "polish": "Włączam playlistę na dziś i ruszam.",
+      "transliteration": "WŁĄCZAM playlistę na DZIŚ i RUSZAM.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Hi, can you talk right now?",
+      "polish": "Cześć, możesz teraz pogadać?",
+      "transliteration": "Cześć, mozesz TEraz pogadac?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Are you free for a quick chat?",
+      "polish": "Masz chwilę na krótką rozmowę?",
+      "transliteration": "MaSZ chwiLĘ na KRÓtKĄ roZMOWĘ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Can you text the details, please?",
+      "polish": "Możesz napisać szczegóły w wiadomości?",
+      "transliteration": "MoZesz naPI SAĆ SZczeGÓły w wiadoMOŚCI?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I didn t catch your last word.",
+      "polish": "Nie zrozumiałem twojego ostatniego słowa.",
+      "transliteration": "Nie zROzumiałem twoJEgo oSTATniego słOwa",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Could you send me the link?",
+      "polish": "Wyślesz mi ten link?",
+      "transliteration": "WyŚLESZ mi ten link?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I m outside, I will be late.",
+      "polish": "Jestem na zewnątrz, spóźnię się.",
+      "transliteration": "Jestem na zeWnątrz, SPOZNIĘ siĘ",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "What s the best time to call?",
+      "polish": "Kiedy najlepiej do ciebie zadzwonić?",
+      "transliteration": "KIed y NAjlepiej do cieBIE zaDZWOnić?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Could I see today’s specials?",
+      "polish": "Czy mogę zobaczyć dzisiejsze specjały?",
+      "transliteration": "Czy MO-GĘ zobACZYĆ dzisiejSZE spe-cjały?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "What’s the sauce like here?",
+      "polish": "Jak smakuje sos w waszej kuchni?",
+      "transliteration": "Jak smaKUJE sos w waSZEJ KUCHni?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Do you have a tasting menu?",
+      "polish": "Czy macie menu degustacyjne?",
+      "transliteration": "Czy ma-CIE ME-nu de-gu-staCYJ-ne?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Is the bread served warm?",
+      "polish": "Czy chleb podajecie na ciepło?",
+      "transliteration": "Czy chleb poDA-je-CIE na cie-PŁO?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Can I get it without cheese?",
+      "polish": "Czy mogę to bez sera?",
+      "transliteration": "Czy mo-GĘ TO bez se-ra?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "How long is the wait?",
+      "polish": "Ile mniej więcej trzeba czekać?",
+      "transliteration": "Ile MNIEJ wię-cej TRZE-ba cze-kać?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I’ll start with a salad.",
+      "polish": "Na początek poproszę sałatkę.",
+      "transliteration": "Na po-CZĄ-tek po-PRO-SZĘ saŁĄT-kę.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I keep showing up, even scared.",
+      "polish": "Pokazuję się, nawet gdy się boję.",
+      "transliteration": "POkazuJĘ się, NAwet gdy się BOJĘ.",
+      "category": "Strength",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I speak slowly, so I stay steady.",
+      "polish": "Mówię powoli, żeby zachować spokój.",
+      "transliteration": "MÓWIĘ POwoli, żeby ZACHOwać SPOKÓJ.",
+      "category": "Strength",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I can be nervous and still act.",
+      "polish": "Mogę być zdenerwowany i działać.",
+      "transliteration": "MOgę być ZDENERWOwany i DZIAŁAĆ.",
+      "category": "Strength",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I choose honesty over drama today.",
+      "polish": "Dzisiaj wybieram szczerość zamiast dramatu.",
+      "transliteration": "DZISiaj WYaBIERam SZCZERość zaMIaST dramaTU.",
+      "category": "Strength",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I let my feelings pass, not drive.",
+      "polish": "Pozwalam uczuciom przejść, nie kierować mną.",
+      "transliteration": "POZWaLAm uCZUciom przejść, nie KIEROwać mną.",
+      "category": "Strength",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I ask one more question, then decide.",
+      "polish": "Zadaję jeszcze jedno pytanie, i decyduję.",
+      "transliteration": "ZAdaJĘ jeszCZE JEdno PYtaNIE, i deCYduję.",
+      "category": "Strength",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I handle setbacks with a practical plan.",
+      "polish": "Radze sobie z porażkami konkretnym planem.",
+      "transliteration": "RADzę soBIE z poRÁŻkami KONkretNYM plaNem.",
+      "category": "Strength",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I start before I feel ready.",
+      "polish": "Zaczynam, zanim poczuję gotowość.",
+      "transliteration": "Zaczynam, zanim poczUJE gotowość.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Today I do the hardest thing first.",
+      "polish": "Dzisiaj robię najtrudniejszą rzecz na start.",
+      "transliteration": "Dzisiaj robię najtrudnIEJSZĄ rzecz na stArt.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "My future deserves my current effort.",
+      "polish": "Moj przyszły ja zasługuje na mój wysiłek teraz.",
+      "transliteration": "Mój przyszły ja zasłUguje na mój wysIłek teraz.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I treat setbacks as data, not failure.",
+      "polish": "Traktuję porażki jak dane, nie jak klęskę.",
+      "transliteration": "Traktuję porażkI jak daNe, nie jak klęskę.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "One conversation at a time, I grow.",
+      "polish": "Jedna rozmowa naraz, i rosnę.",
+      "transliteration": "Jedna rozmowa nA raz, i rosnę.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I speak up, even with shaky words.",
+      "polish": "Mówię odważnie, nawet gdy słowa się plączą.",
+      "transliteration": "MówIĘ odważnie, nawet gdy słowa się plączĄ.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I choose progress over perfect timing.",
+      "polish": "Wybieram postęp zamiast idealnego momentu.",
+      "transliteration": "Wybieram postęp zamIast idealnego momentu.",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Keep hoping, even on bad days",
+      "polish": "Trzymaj się nadziei, nawet w gorsze dni",
+      "transliteration": "Trzymaj sie NADZIEI, NAWET w GORSZE dni",
+      "category": "Hope",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I’m hoping, not pretending everything’s fine",
+      "polish": "Mam nadzieję, nie udaję, że wszystko jest dobrze",
+      "transliteration": "Mam NADZIEJĘ, nie UDAJĘ, ze WSZYSTKO jest DOBRZE",
+      "category": "Hope",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Tomorrow feels possible, that’s enough",
+      "polish": "Jutro wydaje się możliwe, i to wystarczy",
+      "transliteration": "JUTRO WYDAJE sie MOZLIWE, i TO WYSTARCZY",
+      "category": "Hope",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I’ll be gentle with my future",
+      "polish": "Będę delikatny dla swojej przyszłości",
+      "transliteration": "Będę DELIKATNY dla swojej PRZYSZLOSCI",
+      "category": "Hope",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Let hope sit with me tonight",
+      "polish": "Niech nadzieja dziś ze mną posiedzi",
+      "transliteration": "NIECH NADZIEJA DZIŚ ze mną POSIEDZI",
+      "category": "Hope",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Hope says, we can try again",
+      "polish": "Nadzieja mówi, że możemy spróbować jeszcze raz",
+      "transliteration": "NADZIEJA MÓWI, ze MOZEMY SPROBOWAC Jeszcze RAZ",
+      "category": "Hope",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I trust the slow progress",
+      "polish": "Ufam temu, że dzieje się powoli, ale jednak",
+      "transliteration": "UFAm temu, że DZIEJE sie POWOLI, ale JEDNAK",
+      "category": "Hope",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I greet elders first, always.",
+      "polish": "Witają mnie najpierw osoby starsze.",
+      "transliteration": "Witają mnie najpierw osoby starsze.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "We share wafer biscuits with tea.",
+      "polish": "Dzielimy się opłatkiem przy herbacie.",
+      "transliteration": "Dzielimy się opłatkiem przy herbacie.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Tonight, we sing hymns together softly.",
+      "polish": "Dzisiaj razem cicho śpiewamy pieśni.",
+      "transliteration": "Dzisiaj razem cicho ŚPIEwamy pieśni.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I save a moment for confession.",
+      "polish": "Zostawiam sobie chwilę na spowiedź.",
+      "transliteration": "Zostawiam sobie chwilę na SPOWIEDZ.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "I learn the right table blessing.",
+      "polish": "Uczę się właściwej modlitwy przed posiłkiem.",
+      "transliteration": "Uczę się właściwej modlitwy przed POSIŁKIEM.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "They set out extra food for guests.",
+      "polish": "Zostawiają dodatkowe jedzenie dla gości.",
+      "transliteration": "Zostawiają dodatkowe jedzenie dla GOŚCI.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Family photos come out, stories follow.",
+      "polish": "Wyciągają rodzinne zdjęcia, potem są opowieści.",
+      "transliteration": "Wyciągają RODZINNE zdjęcia, potem są OPOWIEŚCI.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Keep showing up, even imperfectly",
+      "polish": "Pokazuj się, nawet gdy nie jest idealnie",
+      "transliteration": "Pokajusz sie, NAWET gdy nie jest IDEALNIE",
+      "category": "Success",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Turn goals into weekly checklists",
+      "polish": "Zamieniaj cele na tygodniowe listy kontrolne",
+      "transliteration": "ZAMIENIAJ cele na TYGODNIOWE listy KONTROLNE",
+      "category": "Success",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Win quietly, work steadily",
+      "polish": "Wygrywaj cicho, pracuj równo",
+      "transliteration": "Wygrywaj CICHY, PRACUJ równo",
+      "category": "Success",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Make one choice, and commit",
+      "polish": "Podejmij jedną decyzję, i trzymaj kurs",
+      "transliteration": "PodejMij jedną DECYZJĘ, i TRZYMAJ kurs",
+      "category": "Success",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Track progress, not just outcomes",
+      "polish": "Śledź postępy, nie tylko wyniki",
+      "transliteration": "SLEDŹ postępy, nie TYLKO WYNIKI",
+      "category": "Success",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Ask, then look for the best route",
+      "polish": "Zapytaj, a potem wybierz najlepszą drogę",
+      "transliteration": "ZAPYTAJ, a potem WYBIERZ najlepszą DROGĘ",
+      "category": "Success",
+      "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Delight users, success follows",
+      "polish": "Zadbaj o to, by klient był zachwycony, sukces przyjdzie",
+      "transliteration": "ZadBAJ o to, by KLIENT był zaCHWYCONY, sukces PRZYJDZIE",
+      "category": "Success",
+      "generated_at": "2026-11-28T21:20:55.862384"
     }
   ],
-  "last_updated": "2026-11-27T22:21:15.357372"
+  "last_updated": "2026-11-28T21:20:55.862384"
 }
