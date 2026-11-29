@@ -23943,7 +23943,399 @@
       "transliteration": "ZadBAJ o to, by KLIENT był zaCHWYCONY, sukces PRZYJDZIE",
       "category": "Success",
       "generated_at": "2026-11-28T21:20:55.862384"
+    },
+    {
+      "english": "Can we make a realistic timeline?",
+      "polish": "Czy możemy ustalić realistyczny harmonogram?",
+      "transliteration": "Czy możemy ustalić realistyczny HARMonogram?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Let’s agree on priorities first.",
+      "polish": "Ustalmy najpierw priorytety, dobrze?",
+      "transliteration": "Ustalmy NAJpierw priorytety, dobrze?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "What milestones should we hit next?",
+      "polish": "Jakie kamienie milowe mamy teraz przed sobą?",
+      "transliteration": "Jakie KAMIENIE milowe mamy teraz przed sobą?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "When do we check progress together?",
+      "polish": "Kiedy spotkamy się, żeby sprawdzić postępy?",
+      "transliteration": "Kiedy SPOTkamy się, żeby sprawdzić POSTępy?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Which step gives us the biggest leverage?",
+      "polish": "Co jest teraz największą dźwignią w tym planie?",
+      "transliteration": "Co jest teraz NAJwiększą dźwignią w tym planie?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Let’s pick one clear next action.",
+      "polish": "Wybierzmy jedną konkretną rzecz na teraz.",
+      "transliteration": "Wybierzmy JEDNĄ konkretną rzecz na teraz.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Do we need to confirm anything?",
+      "polish": "Czy musimy coś jeszcze potwierdzić, zanim ruszymy?",
+      "transliteration": "Czy musimy COŚ jeszcze potwierdzić, zanim ruszymy?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I trust you with my heart.",
+      "polish": "Zaufam ci moje serce.",
+      "transliteration": "Zaufam ci MOJE SERCE.",
+      "category": "Love",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "When you text, I smile.",
+      "polish": "Gdy do mnie piszesz, uśmiecham się.",
+      "transliteration": "Gdy do mnie PISzesz, UŚMIECHAM się.",
+      "category": "Love",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I love the way you care.",
+      "polish": "Kocham to, jak się o mnie troszczysz.",
+      "transliteration": "KOCHAM to, jak się o mnie TRO-szczysz.",
+      "category": "Love",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Stay close, I like us.",
+      "polish": "Bądź blisko, lubię nas.",
+      "transliteration": "BĄDŹ blisko, lubię NAS.",
+      "category": "Love",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "You make home feel real.",
+      "polish": "Przy tobie dom staje się prawdziwy.",
+      "transliteration": "Przy tobie DOM staje się PRAWdziwy.",
+      "category": "Love",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I want to choose you calmly.",
+      "polish": "Chcę cię wybierać spokojnie.",
+      "transliteration": "CHCĘ cię WYbieRAĆ SPOkojnie.",
+      "category": "Love",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Your presence steadies me, always.",
+      "polish": "Twoja obecność mnie uspokaja, zawsze.",
+      "transliteration": "Twoja OBEC-ność mnie USpoKAjA, ZAWSZE.",
+      "category": "Love",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Practice patience, not perfect plans.",
+      "polish": "Ćwicz cierpliwość, nie idealne plany.",
+      "transliteration": "Chvychh tsierplivość, nie idealne plany.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Let your values guide small choices.",
+      "polish": "Niech twoje wartości prowadzą codzienne wybory.",
+      "transliteration": "Nekh twoje wartosti provadują codzienne vybory.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Wisdom sounds like, I can change.",
+      "polish": "Mądrość brzmi, Mogę się zmienić.",
+      "transliteration": "Mondrość brzhi, Mogę się zminić.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Choose the lesson over the blame.",
+      "polish": "Wybieraj lekcję zamiast obwiniania.",
+      "transliteration": "Vybyeraj lektsję zamiast obvinyania.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Your body keeps receipts, listen.",
+      "polish": "Twoje ciało też ma rację, słuchaj.",
+      "transliteration": "Twoje tsialo tseh ma rację, słuchaj.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Be curious, but trust your instincts.",
+      "polish": "Bądź ciekawy, ale zaufaj instynktom.",
+      "transliteration": "Bondz ciekawy, ale zaufaj instyktom.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Sometimes the right move is to rest.",
+      "polish": "Czasem najlepszym ruchem jest odpoczynek.",
+      "transliteration": "Chasəm najlepszym ruchem jest odpotszynek.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Could I see the room first, please?",
+      "polish": "Czy mogę najpierw zobaczyć ten pokój, proszę?",
+      "transliteration": "Czy MOGĘ najPIERW ZO-BACZYĆ ten PO-KÓJ, proSZĘ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Is there a fitness center on-site?",
+      "polish": "Czy na miejscu jest siłownia?",
+      "transliteration": "Czy na MIElSCE jest SIŁO-WNIa?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Do you have allergy-friendly pillows?",
+      "polish": "Czy mają Państwo poduszki hipoalergiczne?",
+      "transliteration": "Czy maJĄ PAŃ-stwo PO-DUSZ-KI hi-po-ALER-GICZ-ne?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Can I pay with a card here?",
+      "polish": "Czy mogę tu zapłacić kartą?",
+      "transliteration": "Czy moGĘ tu zaPŁA-CIĆ kar-TĄ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "What’s the cancellation policy, please?",
+      "polish": "Jaka jest polityka anulowania rezerwacji?",
+      "transliteration": "JA-ka jest po-LI-ty-ka a-nu-LO-wa-NIA re-ZER-wa-CJI?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "How late can we return to the hotel?",
+      "polish": "Do której godzinny można wrócić do hotelu?",
+      "transliteration": "DO któ-rej GO-DZI-ny moŻNA WRO-CIĆ do ho-TE-LU?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Is there a 24-hour reception desk?",
+      "polish": "Czy recepcja jest czynna całą dobę?",
+      "transliteration": "Czy re-CEP-cja jest czyNNa CAŁ-Ą DO-bę?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Is there any price match here?",
+      "polish": "Czy macie dopasowanie ceny do innej oferty?",
+      "transliteration": "Czy macie dopasowanie ceny do innej oferty?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Can I see the cheapest alternatives?",
+      "polish": "Czy mogę zobaczyć najtańsze alternatywy?",
+      "transliteration": "Czy mogę zobaczyć najtańsze alternatywy?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "What brands are cheaper right now?",
+      "polish": "Jakie marki teraz są tańsze?",
+      "transliteration": "Jakie marki TERAZ są tańsze?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Does it come with accessories included?",
+      "polish": "Czy to ma w zestawie akcesoria?",
+      "transliteration": "Czy to ma w ZESTAWIE akcesoria?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "How long will this sale last?",
+      "polish": "Na jak długo jest ta promocja?",
+      "transliteration": "Na jak DŁUGO jest ta PROMOCJA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Can I use my coupon today?",
+      "polish": "Czy mogę użyć kuponu dzisiaj?",
+      "transliteration": "Czy mogę UŻYĆ kuponu dzisiaj?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Is there a bulk discount for more?",
+      "polish": "Czy jest zniżka przy zakupie większej ilości?",
+      "transliteration": "Czy jest ZNIŻKA przy zakupie większej ilości?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I need access to the shared folder.",
+      "polish": "Potrzebuję dostępu do wspólnego folderu.",
+      "transliteration": "PoTRZEbuje DOStępu do WSPÓLnego FORde ru.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Please add my feedback to the doc.",
+      "polish": "Dodaj proszę moje uwagi do dokumentu.",
+      "transliteration": "Dodaj PROsze MOje UWa gi do dokuMENTu.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I’ll send the updated file today.",
+      "polish": "Wyślę dziś zaktualizowany plik.",
+      "transliteration": "WySle DZI S zaktualizowany PLIK.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "What’s the next step after this?",
+      "polish": "Jaki jest kolejny krok po tym?",
+      "transliteration": "JAki jest koLEjny KROK po TYM?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I can take the lead on this.",
+      "polish": "Mogę poprowadzić to zadanie.",
+      "transliteration": "MOge poprowadzic to ZA DA nie.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Could you share the latest notes?",
+      "polish": "Możesz podesłać najnowsze notatki?",
+      "transliteration": "MOzesz podeslac NAJnow sze NOtatki?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I’ll review it, then I’ll reply.",
+      "polish": "Przejrzę to i potem odpiszę.",
+      "transliteration": "PrzeJRZE to i POtem odPi SZę.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Here, take this and enjoy",
+      "polish": "Proszę, weź i delektuj się",
+      "transliteration": "Prosze, wez i delektuj sie",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Let me help, what do you need?",
+      "polish": "Chodź, pomogę, czego potrzebujesz?",
+      "transliteration": "Chodz, pomoze, cego potrzebujesz",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I brought something homemade for you",
+      "polish": "Przyniosłem coś domowego specjalnie dla ciebie",
+      "transliteration": "Przynioslem cos domowego specjalnie dla ciebie",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "To new memories, together tonight",
+      "polish": "Za nowe wspomnienia, razem dziś w nocy",
+      "transliteration": "Za nowe wspomnienia, razem dzis w nocy",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Cheers, you all look amazing",
+      "polish": "Na zdrowie, wszyscy wyglądacie fantastycznie",
+      "transliteration": "Na zdro wie, wszyscy wygladacie fantastycznie",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Who wants dessert first?",
+      "polish": "Kto chce deser na początek?",
+      "transliteration": "Kto chce deser na poczatek",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I love your decorations, they pop",
+      "polish": "Uwielbiam te dekoracje, naprawdę robią wrażenie",
+      "transliteration": "Uwielbiam te dekoracje, naprawde robia wrazenie",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Thank you for being in my corner.",
+      "polish": "Dziękuję, że jesteś po mojej stronie.",
+      "transliteration": "DziĘ-ku-ye, że jesteś po mo-jej stron-ie.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I’m grateful you noticed my effort.",
+      "polish": "Jestem wdzięczna, że zauważyłaś moje starania.",
+      "transliteration": "Je-stem wdzię-cz-na, że zau-wa-ży-łaś mo-jes starania.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Thanks for calming my mind today.",
+      "polish": "Dzięki za to, że dziś uspokoiłaś mi głowę.",
+      "transliteration": "Dzięki za to, że dziś u-spo-koi-łaś mi głowę.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I appreciate you making things lighter.",
+      "polish": "Doceniam, że pomagasz mi odetchnąć.",
+      "transliteration": "Do-ce-ni-am, że po-ma-gasz mi o-dech-nąć.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Thank you for your steady honesty.",
+      "polish": "Dziękuję za twoją spokojną szczerość.",
+      "transliteration": "Dzię-ku-ye za two-ją spo-ko-jną szcze-rość.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "Your support makes room for my life.",
+      "polish": "Twoje wsparcie daje mi przestrzeń na życie.",
+      "transliteration": "Two-je wspar-cie da-ye mi prze-strzeń na ży-cie.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:29:33.370610"
+    },
+    {
+      "english": "I’m thankful for your honest perspective.",
+      "polish": "Jestem wdzięczna za twoją szczerych spojrzenie.",
+      "transliteration": "Je-stem wdzię-cz-na za two-ją szcze-rych spojrzenie.",
+      "category": "Gratitude",
+      "generated_at": "2026-11-29T21:29:33.370610"
     }
   ],
-  "last_updated": "2026-11-28T21:20:55.862384"
+  "last_updated": "2026-11-29T21:29:33.370610"
 }
