@@ -24727,7 +24727,399 @@
       "transliteration": "Ile TRWA te-RAZ ko-lej-ka do kon-tro-li bez-pie-CZEN-stwa",
       "category": "Travel & Airport",
       "generated_at": "2026-12-01T04:15:21.069154"
+    },
+    {
+      "english": "I can start, even imperfect.",
+      "polish": "Mogę zacząć, choćby niedoskonale.",
+      "transliteration": "Mogę ZACZĄĆ, choćby niedoskonale.",
+      "category": "Confidence",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "My voice is worth hearing.",
+      "polish": "Mój głos ma wartość.",
+      "transliteration": "MÓJ głos ma WARTOŚĆ.",
+      "category": "Confidence",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I don’t shrink, I connect.",
+      "polish": "Nie kurczę się, tylko nawiązuję kontakt.",
+      "transliteration": "Nie KURCZĘ się, tylko NAWIĄZUJĘ kontakt.",
+      "category": "Confidence",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I answer slowly, and that’s okay.",
+      "polish": "Odpowiadam wolno, i to jest okej.",
+      "transliteration": "Odpowiadam WOLNO, i to jest okej.",
+      "category": "Confidence",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I own my questions, not my shame.",
+      "polish": "Biorę swoje pytania, nie wstyd.",
+      "transliteration": "Biorę swoje PYTANIA, nie WSTYD.",
+      "category": "Confidence",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I ask, and I stay polite.",
+      "polish": "Pytam, i jestem uprzejmy.",
+      "transliteration": "PYTAM, i jestem uprzejmy.",
+      "category": "Confidence",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I say it my way, clearly.",
+      "polish": "Mówię po swojemu, jasno.",
+      "transliteration": "MÓWIĘ po SWOJEMU, jasno.",
+      "category": "Confidence",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Nice day for a walk, right?",
+      "polish": "Ależ dobra pogoda na spacer, co nie?",
+      "transliteration": "Ależ DO-brA po-go-da na SPA-cer, co NIE?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "The sun is lower today.",
+      "polish": "Dziś słońce jest niżej.",
+      "transliteration": "Dziś SŁOń-ce jest NI-żej.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Is it going to get breezy?",
+      "polish": "Czy zaraz zrobi się wietrznie?",
+      "transliteration": "Czy ZA-raz zro-bi się WIETrz-nie?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "My windows are all fogged up.",
+      "polish": "Mam zaparowane okna.",
+      "transliteration": "Mam za-pa-ro-wa-ne OK-na.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "The air feels crisp and dry.",
+      "polish": "Powietrze jest rześkie i suche.",
+      "transliteration": "Po-wie-trze jest RZĘŚkie i SU-che.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Are we expecting heavy clouds soon?",
+      "polish": "Czy niedługo nadejdą ciężkie chmury?",
+      "transliteration": "Czy nieDŁU-go na-dej-dą CIĘżkie chmu-ry?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I think it might drizzle later.",
+      "polish": "Chyba później popada mżawka.",
+      "transliteration": "CHy-ba PÓŹ-niej po-pA-da mżaw-ka.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "That works for me, honestly.",
+      "polish": "To mi pasuje, szczerze.",
+      "transliteration": "To mi PASUje, szczerze.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I agree, especially with that detail.",
+      "polish": "Zgadza się, szczególnie z tym detalem.",
+      "transliteration": "ZgaDZA sie, SZczeGÓlnie z tym deTAlem.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "You’re right, and I’ll add this.",
+      "polish": "Masz rację, i dodam jeszcze to.",
+      "transliteration": "MAsz raCJE, i doDam jesCZE to.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Totally, that’s exactly how I see it.",
+      "polish": "Tak, dokładnie tak to widzę.",
+      "transliteration": "Tak, doKŁADnie tak to WIIdzę.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I think we should go with that.",
+      "polish": "Myślę, że powinniśmy się na to zdecydować.",
+      "transliteration": "Myślę, że powINniŚmy się na to zdeCYdować.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I’m convinced that’s the better option.",
+      "polish": "Jestem przekonany, że to lepsza opcja.",
+      "transliteration": "JeSTEM przeKONany, że to lepsza OPCja.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I hear you, and I agree partly.",
+      "polish": "Rozumiem cię, ale częściowo się zgadzam.",
+      "transliteration": "ROZUmiem cie, ale częŚcioWO się ZGAdzam.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "That’s actually hilarious, stop",
+      "polish": "To jest serio śmieszne, przestań",
+      "transliteration": "To jest seRIO śmieSZNE, przeSTAŃ",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I’m done arguing with you",
+      "polish": "Mam dość kłótni z tobą",
+      "transliteration": "Mam doŚĆ KŁOtny z TOBą",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "You’re lowkey kinda annoying",
+      "polish": "Jesteś niby spoko, ale trochę denerwujesz",
+      "transliteration": "JeSTEŚ niBy SPOko, ale troCHĘ deNERwu jesz",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Why are you acting weird?",
+      "polish": "Czemu robisz taką dziwną minę",
+      "transliteration": "CZEmu roBISZ taKĄ DZIWną miNĘ",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I need cash, like now",
+      "polish": "Potrzebuję kasy, najlepiej już teraz",
+      "transliteration": "PoTRZEbuje KASY, NAjlepiej JUŻ teRAZ",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Don’t be a hater, chill",
+      "polish": "Nie bądź hejter, daj spokój",
+      "transliteration": "Nie bĄdź HEYter, daj SPOKÓJ",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Say it again, slowly",
+      "polish": "Powiedz to jeszcze raz, wolniej",
+      "transliteration": "PoWIEDZ to jeSZCZE raz, wolNIEJ",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I want to pay contactless, please.",
+      "polish": "Chciałbym zapłacić zbliżeniowo, proszę.",
+      "transliteration": "Chciałbym zaplacić ZBLIŻENIOWO, proszę.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Can you activate my card today?",
+      "polish": "Czy możecie dziś aktywować moją kartę?",
+      "transliteration": "Czy możecie dziś AKTYWOWAĆ moją KARTĘ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I forgot my PIN. What now?",
+      "polish": "Zapomniałem PIN, co teraz?",
+      "transliteration": "ZAPOMNIAŁEM PIN, co TERAZ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I need cash withdrawal without fees.",
+      "polish": "Potrzebuję wypłacić gotówkę bez prowizji.",
+      "transliteration": "Potrzebuję WYpłacić GOTÓWKĘ bez prowizji.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Where can I get a cashier’s check?",
+      "polish": "Gdzie mogę dostać czek kasjerski?",
+      "transliteration": "Gdzie mogę dostać CZE KASJERSKI?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I want a bank transfer receipt.",
+      "polish": "Poproszę o potwierdzenie przelewu.",
+      "transliteration": "Poproszę o POTWIERDZENIE PRZELEWU.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "How do I add money to this card?",
+      "polish": "Jak mogę doładować tę kartę?",
+      "transliteration": "Jak mogę DOŁADOWAĆ tę KARTĘ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Which bus takes me to the river?",
+      "polish": "Który autobus jedzie nad rzekę?",
+      "transliteration": "KtóRY auTObus JeDZIE nad RZEkę?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "How late does this bus run?",
+      "polish": "Do której godzinny kursuje ten autobus?",
+      "transliteration": "Do któREJ goDINy KURsuJE ten auTObus?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Is this tram stop near the museum?",
+      "polish": "Czy ta przystanek jest blisko muzeum?",
+      "transliteration": "Czy ta prYstaneK JEST bliSKO muZEum?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Can I bring my bike on board?",
+      "polish": "Czy mogę zabrać rower do środka?",
+      "transliteration": "Czy moGĘ zaBRAC roWER do ŚROdka?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Where is the next station entrance?",
+      "polish": "Gdzie jest wejście na następny przystanek?",
+      "transliteration": "Gdzie JEST wejŚCIE na NAstępny prYstaneK?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Does the train have toilets?",
+      "polish": "Czy w tym pociągu są toalety?",
+      "transliteration": "Czy w tym poCIĄgu SĄ to-aLEty?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "What platform should I go to?",
+      "polish": "Na który peron mam iść?",
+      "transliteration": "Na któRY peRON mam ISĆ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I need a doctor for my back pain",
+      "polish": "Potrzebuję lekarza na ból pleców",
+      "transliteration": "Potrzebuję LEKARZA na ból pleców",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Do I need to show my ID?",
+      "polish": "Czy muszę okazać dowód osobisty?",
+      "transliteration": "Czy MUSZĘ okazać dowód OSOBISTY",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "My child has a rash, please help",
+      "polish": "Moje dziecko ma wysypkę, proszę pomóc",
+      "transliteration": "Moje DZIECKO ma WYSYPKĘ, PROSZĘ pomóc",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Can the doctor write a referral?",
+      "polish": "Czy lekarz może wystawić skierowanie?",
+      "transliteration": "Czy LEKARZ może WYSTAWIĆ skierowanie",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I think I need antibiotics",
+      "polish": "Chyba potrzebuję antybiotyku",
+      "transliteration": "Chyba potrzebuję ANTYBIOTYKU",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Where can I get a flu shot?",
+      "polish": "Gdzie mogę zrobić szczepienie przeciw grypie?",
+      "transliteration": "GDZIE mogę zrobić szczepienie PRZECIW grypie",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Do you have a pharmacist on duty?",
+      "polish": "Czy jest na dyżurze farmaceuta?",
+      "transliteration": "Czy jest na DYŻURZE FARMa ceuta",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Let it out, breathe slowly, go.",
+      "polish": "Wypuść to, oddychaj powoli, ruszaj.",
+      "transliteration": "Wypuścz TO, oddychaj POWOLI, ruszaj.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Choose one task, then pause.",
+      "polish": "Wybierz jedno zadanie, potem zrób pauzę.",
+      "transliteration": "Wybierz JEDNO zadanie, potem ZRÓB pauzę.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Shoulders down, feet grounded, steady.",
+      "polish": "Ramiona w dół, stopy na ziemi, spokojnie.",
+      "transliteration": "Ramiona W DÓŁ, stopy NA ZIEMI, spokojnie.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Switch roles, not responsibilities.",
+      "polish": "Zmienia się rola, nie odpowiedzialność.",
+      "transliteration": "Zmienia SIĘ rola, nie odpoWIEDZIALNOŚĆ.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Move your body, not your thoughts.",
+      "polish": "Ruszaj ciałem, a nie myślami.",
+      "transliteration": "Ruszaj CIAŁEM, a nie MYŚLAMI.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "Notice tension, then soften it.",
+      "polish": "Zauważ napięcie, a potem je zmiękcz.",
+      "transliteration": "Zauważ NAPIĘCIE, a potem je ZMIĘKCZ.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T12:01:25.801205"
+    },
+    {
+      "english": "I can be firm and kind.",
+      "polish": "Mogę być stanowczy i jednocześnie życzliwy.",
+      "transliteration": "Mogę być stanOWCZY i jednocześnie ŻYCZLIWY.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T12:01:25.801205"
     }
   ],
-  "last_updated": "2026-12-01T04:15:21.069154"
+  "last_updated": "2026-12-02T12:01:25.801205"
 }
