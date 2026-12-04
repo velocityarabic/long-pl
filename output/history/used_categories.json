@@ -767,7 +767,39 @@
     {
       "category": "Courage",
       "date": "2026-12-03"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-04"
     }
   ],
-  "last_updated": "2026-12-03T16:08:58.589892"
+  "last_updated": "2026-12-04T21:41:05.534750"
 }
