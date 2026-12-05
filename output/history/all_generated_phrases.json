@@ -25903,7 +25903,399 @@
       "transliteration": "PO-móż mi za-MIE-NIĆ cel w DZIA-ŁA-NIE.",
       "category": "Purpose",
       "generated_at": "2026-12-04T21:41:05.510774"
+    },
+    {
+      "english": "I forgive you, and I mean it.",
+      "polish": "Wybaczam ci i mam to naprawdę na myśli.",
+      "transliteration": "Vybyaczam ci i mam to naprawdȩ na myslii.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I want to release this resentment now.",
+      "polish": "Chcę teraz puścić ten żal.",
+      "transliteration": "Chce te raz pusticit ten żal.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Let’s not reopen old wounds today.",
+      "polish": "Nie wracajmy dziś do starych ran.",
+      "transliteration": "Nie vvracajmy dzis do starych ran.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I can let go, at my pace.",
+      "polish": "Mogę to odpuścić, po swojemu.",
+      "transliteration": "Mogu to odpushchic, po svojemu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I’m ready to rebuild, slowly.",
+      "polish": "Jestem gotów odbudować to powoli.",
+      "transliteration": "Yesem gotuv odbudovats to povoli.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Forgiveness doesn’t erase what happened.",
+      "polish": "Przebaczenie nie usuwa tego, co się stało.",
+      "transliteration": "Przebachenie nie usuwa tego, co sie stało.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Thank you for owning your part.",
+      "polish": "Dziękuję, że wzięłaś na siebie swoją część.",
+      "transliteration": "Dziękuye, że vzyełaś na sebye svoyu część.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Good morning, what smells amazing today",
+      "polish": "Dzień dobry, co dziś tak cudownie pachnie",
+      "transliteration": "dzim dob-RY, co DZIS TAAK KUD-ow-nie pach-NIE",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Do you have something gluten-free",
+      "polish": "Czy macie coś bez glutenu",
+      "transliteration": "chI ma-CIE cos bez GLOO-ten-oo",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Can I see the cake display",
+      "polish": "Czy mogę spojrzeć na gablotę z ciastami",
+      "transliteration": "chI mo-GE spoyr-ZECH na gaa-blo-tE z tSYAS-ta-mi",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "What time do you restock pastries",
+      "polish": "O której godzinie dosypujecie świeże wypieki",
+      "transliteration": "o KTO-REJ go-dzi-NE DO-sy-poo-ye-tsye SHVYE-zhe vy-piE-kee",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I’ll order espresso, please, thank you",
+      "polish": "Poproszę espresso, proszę bardzo, dziękuję",
+      "transliteration": "po-pro-sze es-PREs-so, pro-sze bar-DZO, dzię-kyu-YE",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Can I get it extra hot",
+      "polish": "Czy mogę dostać bardzo gorącą kawę",
+      "transliteration": "chI mo-GE dos-taCH bar-DZO go-RON-tsa kaw-ę",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Do you have a decaf option",
+      "polish": "Macie kawę bezkofeinową",
+      "transliteration": "MA-cie ka-wę bez-ko-fei-NO-vu",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Hope, even when my hands shake.",
+      "polish": "Nadzieja, nawet gdy drżą mi ręce.",
+      "transliteration": "Nadzieja, DAWET gdy DRŻĄ mi RĘCE.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I can breathe, and hope stays.",
+      "polish": "Mogę złapać oddech, a nadzieja zostaje.",
+      "transliteration": "Mogę ZŁAPAĆ odDECH, a NADZIEJA ZOSTAJE.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Small steps forward, my hope follows.",
+      "polish": "Małe kroki w przód, i moja nadzieja idzie za mną.",
+      "transliteration": "MAŁE kroki w PRZÓD, i mo ja NADZIEJA IDZIE za mną.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I speak hope out loud today.",
+      "polish": "Dziś na głos mówię, że jest nadzieja.",
+      "transliteration": "DZIŚ na GŁOS mówię, że JEST NADZIEJA.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Hope helps me wait without fear.",
+      "polish": "Nadzieja pomaga mi czekać bez strachu.",
+      "transliteration": "NADZIEJA pomaga mi CZEKAĆ bez STRAchu.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Let hope be my quiet compass.",
+      "polish": "Niech nadzieja będzie moim cichym kompasem.",
+      "transliteration": "NieCH NADZIEJA będzie moim CIChym komPASEM.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I lean into hope, not denial.",
+      "polish": "Wkładam ciężar w nadzieję, nie w zaprzeczanie.",
+      "transliteration": "Wkładam CIĘŻAR w NADZIEJĘ, nie w zapRZECZANIE.",
+      "category": "Hope",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "What comes with this dish?",
+      "polish": "Co jest w zestawie do tego dania?",
+      "transliteration": "Co JEST w ZESTAWIE do tego DANia?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I d like to order now, please.",
+      "polish": "Chciałbym zamówić już teraz, proszę.",
+      "transliteration": "CHCIAŁbym ZA-MÓWIĆ już TERAZ, proSZĘ.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "How big is the chicken portion?",
+      "polish": "Jak duża jest porcja kurczaka?",
+      "transliteration": "Jak DUŻA jest PORcja KURCZAKA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Do you have dairy-free dessert?",
+      "polish": "Czy macie deser bez nabiału?",
+      "transliteration": "Czy maCIE deSER bez NA-biAŁU?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Is there a lunch special today?",
+      "polish": "Czy dzisiaj jest jakiś lunchowy specjal?",
+      "transliteration": "Czy DZISiaj jest jakiś LUNCHoWY speCJAL?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I ll drink sparkling water, please.",
+      "polish": "Poproszę wodę gazowaną.",
+      "transliteration": "PoPROSZĘ WO-dę ga-ZOwaNĄ.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Can I get extra napkins?",
+      "polish": "Czy mogę prosić o dodatkowe serwetki?",
+      "transliteration": "Czy moGĘ proSIĆ o doDATkoWE SERwetki?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I’m proud I showed up.",
+      "polish": "Jestem dumny, że się pojawiłem.",
+      "transliteration": "Jestem dumny, że sIę pojawIłem.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Make it easier, then keep going.",
+      "polish": "Uprość to, a potem jedź dalej.",
+      "transliteration": "UprOść to, a potem jedź dalej.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I talk to myself kindly in Polish.",
+      "polish": "Mówię do siebie po polsku życzliwie.",
+      "transliteration": "Mówię do sIebie po pOlsku życzlIwie.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Today I do it for my goals.",
+      "polish": "Dziś robię to dla moich celów.",
+      "transliteration": "Dziś robię to dla moich celów.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I turn doubt into a next action.",
+      "polish": "Zamieniam wątpliwości na kolejny krok.",
+      "transliteration": "ZamIeniam wątplIwości na koleJny krok.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "One page now beats perfect later.",
+      "polish": "Jedna strona teraz wygrywa z ideałem później.",
+      "transliteration": "Jedna strona tERaz wygrywa z ideałem późnIej.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I study in tiny bursts, not marathons.",
+      "polish": "Uczę się w krótkich seriach, nie w maratonach.",
+      "transliteration": "Uczę sIę w krótkich serIach, nie w maratonach.",
+      "category": "Motivation",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I grab a quick breakfast on the go",
+      "polish": "Chwytam szybkie śniadanie, w biegu",
+      "transliteration": "Kh-wyam szyb-ke sniadanie, w bie-gu",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I listen to the news while eating",
+      "polish": "Słucham wiadomości, kiedy jem śniadanie",
+      "transliteration": "Slu-kham wiado-mo-shchi, ko-ghdy jem sniadanie",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I take the stairs instead of the lift",
+      "polish": "Wchodzę po schodach zamiast windą",
+      "transliteration": "V-kho-dze po scho-dakh zamiast vin-dą",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I refill my bottle before I leave",
+      "polish": "Napełniam butelkę, zanim wyjdę",
+      "transliteration": "Na-peh-niam bu-tel-kę, za-nim vyj-dye",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I check messages after my first coffee",
+      "polish": "Sprawdzam wiadomości po pierwszej kawie",
+      "transliteration": "Spshrach-dzham wiado-mo-shchi po pi-erw-shey ka-vie",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I wash dishes right after lunch",
+      "polish": "Zmywam naczynia zaraz po obiedzie",
+      "transliteration": "Zmi-vam nachi-nya za-raz po o-bi-ed-zhye",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I step outside for five minutes of air",
+      "polish": "Wychodzę na dwór na pięć minut",
+      "transliteration": "Vy-kho-dze na dvour na pi-enć mi-nu-t",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Hi, are you free right now?",
+      "polish": "Cześć, jesteś teraz wolny?",
+      "transliteration": "CześĆ, jesteś TERAZ wolny?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Can we talk about it now?",
+      "polish": "Czy możemy teraz o tym porozmawiać?",
+      "transliteration": "Czy możemy TERAZ o tym porozmawiać?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I sent a message, did you see it?",
+      "polish": "Wysłałem wiadomość, widziałaś ją?",
+      "transliteration": "Wysłałem WIADOMOŚĆ, widziałaś ją?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Please pick up when you get this.",
+      "polish": "Proszę odebrać, jak tylko to zobaczysz.",
+      "transliteration": "Proszę ODEBRAĆ, jak TYLKO to zobaczysz.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Thanks, I got your call.",
+      "polish": "Dzięki, dostałem twoje połączenie.",
+      "transliteration": "DzięKI, dostałem twoje POŁĄCZENIE.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Could you text instead of calling?",
+      "polish": "Możesz napisać zamiast dzwonić?",
+      "transliteration": "Możesz NA pisać ZAMIAST dzwonić?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "What time suits you for a call?",
+      "polish": "O której godzinie ci pasuje rozmowa?",
+      "transliteration": "O Której GODZINIE ci PASUJE rozmowa?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Set clear goals, then iterate",
+      "polish": "Ustal cele jasno, a potem iteruj",
+      "transliteration": "USTAL cele jasno, a POTEM iteruj",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Make progress today, not perfect later",
+      "polish": "Rób postęp dziś, nie perfekcję później",
+      "transliteration": "RÓB postęp DZIS, nie PERFEKCJĘ później",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Choose the hardest useful next step",
+      "polish": "Wybierz najtrudniejszy sensowny kolejny krok",
+      "transliteration": "WYBIERZ najtrudniejszy sensowny K...AJNY krok",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Finish small tasks to build confidence",
+      "polish": "Dokańczaj małe zadania, by rosnąć w pewności",
+      "transliteration": "DOKAŃCZAJ małe ZADANIA, by rosnąć w PEWNOŚCI",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Turn feedback into action immediately",
+      "polish": "Zamieniaj feedback w działanie od razu",
+      "transliteration": "ZAMIENIAJ feedback w DZIAŁANIE OD RAzu",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Delight stakeholders, earn lasting success",
+      "polish": "Zadbaj o zadowolenie interesariuszy, zyskasz trwały sukces",
+      "transliteration": "ZADBaj o zadowolenie INTERESARIUSZY, zyskasz TRWAŁY sukces",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "Protect quality, even when speeding up",
+      "polish": "Dbaj o jakość, nawet gdy przyspieszasz",
+      "transliteration": "DBAJ o JAKOŚĆ, nawet gdy PRZYspieszASZ",
+      "category": "Success",
+      "generated_at": "2026-12-05T21:31:58.134506"
     }
   ],
-  "last_updated": "2026-12-04T21:41:05.510774"
+  "last_updated": "2026-12-05T21:31:58.134506"
 }
