@@ -26295,7 +26295,399 @@
       "transliteration": "DBAJ o JAKOŚĆ, nawet gdy PRZYspieszASZ",
       "category": "Success",
       "generated_at": "2026-12-05T21:31:58.134506"
+    },
+    {
+      "english": "I trust my inner strength.",
+      "polish": "UfAM w sIłę wewnętrzną.",
+      "transliteration": "UFA-M w SIłę wewnętrzną",
+      "category": "Strength",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "My voice matters, I use it.",
+      "polish": "Moje zdanie ma znaczenie, mówię.",
+      "transliteration": "Moje zdanie ma znaczenie, MÓwię",
+      "category": "Strength",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I keep moving, even slowly.",
+      "polish": "Idę do przodu, nawet powoli.",
+      "transliteration": "IDę do PRZodu, NAWET poWOLi",
+      "category": "Strength",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I stand up for what’s right.",
+      "polish": "Staję w obronie tego, co słuszne.",
+      "transliteration": "STA-ję w obroNie tego, co SŁUSzne",
+      "category": "Strength",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I let it hurt, then act.",
+      "polish": "Pozwalam temu zaboleć, a potem działam.",
+      "transliteration": "PO-zwa-lam te-mu zaBOleć, a poTEM DZIAłam",
+      "category": "Strength",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I say yes to healthy limits.",
+      "polish": "Mówię tak na zdrowe granice.",
+      "transliteration": "MÓwię tak na zdROwe GRAni-ce",
+      "category": "Strength",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I choose effort over moodiness.",
+      "polish": "Wybieram wysiłek, nie nastrój.",
+      "transliteration": "wy-BIEram wy-SIłek, nie NAstrój",
+      "category": "Strength",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Blessings before meals matter here, actually.",
+      "polish": "Błogosławieństwo przed posiłkiem naprawdę ma tu znaczenie.",
+      "transliteration": "blo-GOShchen-stvo pe-red po-SIL-kiem naprawdę ma TU zna-CZE-nie",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I join the crowd singing, softly.",
+      "polish": "Dołączam do wspólnego śpiewu, cicho.",
+      "transliteration": "DO-lą-czam do wspól-ne-go SŚPI-ewu, CI-cho",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "We bring small gifts when visiting.",
+      "polish": "Gdy odwiedzamy, przynosimy drobne upominki.",
+      "transliteration": "gdy od-wie-DZA-my, pri-NO-si-my DRO-bne u-POM-in-ki",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Tea circles turn strangers into friends fast.",
+      "polish": "Herbaciane spotkania szybko zamieniają obcych w przyjaciół.",
+      "transliteration": "her-ba-CIA-ne spoTKA-nia SZYB-ko za-mie-NI-a-ją O-bcych v pri-ja-CIÓŁ",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I save a moment for a shared toast.",
+      "polish": "Zostawiam chwilę na wspólny toast.",
+      "transliteration": "ZOS-tawiam chwi-LĘ na WSPÓl-ny toast",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "At weddings, I watch the vows closely.",
+      "polish": "Na weselach uważnie słucham słów przysięgi.",
+      "transliteration": "na WE-sa-lach u-WAŻ-nie słu-cham słÓW pri-się-gi",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "In villages, people greet by name.",
+      "polish": "Na wsiach ludzie witają się po imieniu.",
+      "transliteration": "na WSI-ach LU-dzie WI-ta-ją się po I-MIE-nu",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Show me the same model, please.",
+      "polish": "Pokaż mi ten sam model, proszę.",
+      "transliteration": "Pokaż MI ten SAM model, proSZĘ.",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Does this price include any fees?",
+      "polish": "Czy ta cena obejmuje jakieś opłaty?",
+      "transliteration": "Czy ta CENA obejmuje JA-kieś opłaTY?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Are there hidden costs at checkout?",
+      "polish": "Czy przy kasie doliczą coś jeszcze?",
+      "transliteration": "Czy przy ka-SIE doLI-Czą coś JE-szcze?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Can I see the unit price too?",
+      "polish": "Czy mogę też zobaczyć cenę za jednostkę?",
+      "transliteration": "Czy moGĘ też zoBACZYĆ cenę za jedNOST-kę?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "What brand offers the best value?",
+      "polish": "Jaka marka daje najlepszy stosunek ceny do jakości?",
+      "transliteration": "JA-ka MAR-ka Daje NAJ-lepszy STOSuNEK ceny do JA-kości?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "How long is the guarantee here?",
+      "polish": "Na jak długo obowiązuje gwarancja?",
+      "transliteration": "Na jak Dłu-go oBOWIĄ-zu-je gwaRAN-cja?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "If I order online, can I pick up?",
+      "polish": "Jeśli zamówię online, mogę odebrać w sklepie?",
+      "transliteration": "Jeśli zaMÓwię onLI-nE, moGĘ odEBRAĆ w sklePIE?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Thank you for hearing me fully.",
+      "polish": "Dziękuję, że mnie naprawdę wysłuchałeś.",
+      "transliteration": "dzię-ku-ję, że mnie na-praw-dę wy-słu-cha-łeś",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I appreciate your kindness today, truly.",
+      "polish": "Naprawdę doceniam twoją dzisiejszą życzliwość.",
+      "transliteration": "na-praw-dę do-ce-niam two-ją dzi-siej-szą życz-li-wość",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Your words helped me breathe easier.",
+      "polish": "Twoje słowa sprawiły, że łatwiej mi oddychać.",
+      "transliteration": "two-je słо-wa spra-wi-ły, że ła-twiej mi od-dy-chać",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I feel safer with you here.",
+      "polish": "Czuję się bezpieczniej, kiedy jesteś obok.",
+      "transliteration": "czu-ję się bez-pie-czej, ko-gdy je-steś ob-ok",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Thank you for not judging me.",
+      "polish": "Dziękuję, że mnie nie oceniasz.",
+      "transliteration": "dzię-ku-ję, że mnie nie o-ce-niasz",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Thanks for taking me seriously.",
+      "polish": "Dziękuję, że traktujesz mnie poważnie.",
+      "transliteration": "dzię-ku-ję, że trak-tu-jesz mnie po-waż-nie",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I needed your support, and I got it.",
+      "polish": "Potrzebowałem wsparcia, i dostałem je od ciebie.",
+      "transliteration": "po-trze-bo-wa-łem wspar-cia, i do-sta-łem je od cie-bie",
+      "category": "Gratitude",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Could I change rooms, please?",
+      "polish": "Czy mogę prosić o zmianę pokoju?",
+      "transliteration": "Czy MOGĘ PROSIĆ o zmianę POKOJU?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Do you have a double bed?",
+      "polish": "Czy mają Państwo łóżko małżeńskie?",
+      "transliteration": "Czy MAJĄ Państwo ŁÓŻKO małżeńskie?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Is the Wi‑Fi strong in rooms?",
+      "polish": "Czy Wi‑Fi dobrze działa w pokojach?",
+      "transliteration": "Czy Wi‑Fi DOBRZE działa w POKOJACH?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "What’s the deposit for the room?",
+      "polish": "Ile wynosi kaucja za pokój?",
+      "transliteration": "Ile WYNOSI kaucja ZA pokój?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Can I get a room with view?",
+      "polish": "Czy można dostać pokój z widokiem?",
+      "transliteration": "Czy MOŻNA dostać POKÓJ z WIDOKIEM?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Is there air conditioning in my room?",
+      "polish": "Czy w moim pokoju jest klimatyzacja?",
+      "transliteration": "Czy w MOIM pokoju jest klimatyzacja?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Where do I pick up my breakfast?",
+      "polish": "Gdzie odbieram śniadanie?",
+      "transliteration": "Gdzie ODBIERAM śniadanie?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I need to save this file",
+      "polish": "Muszę zapisać ten plik, proszę.",
+      "transliteration": "MUSZĘ ZAPISAĆ TEN plIK, proszę.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Where is the shared calendar?",
+      "polish": "Gdzie jest wspólny kalendarz?",
+      "transliteration": "Gdzie jest WSPÓLNY kalendarz?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Can we move this meeting earlier?",
+      "polish": "Czy możemy przesunąć to spotkanie wcześniej?",
+      "transliteration": "Czy MOŻEMY przesunąć to SPOTKANIE wcześniej?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I can't access that folder right now",
+      "polish": "Nie mam teraz dostępu do tego folderu.",
+      "transliteration": "Nie mam teRAZ DOSTĘPU do tego FOLDERU.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Please put me on the attendee list",
+      "polish": "Proszę dodać mnie do listy uczestników.",
+      "transliteration": "Proszę DOdać mnie do LIsty uczestników.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Can you confirm the location and room?",
+      "polish": "Czy potwierdzisz miejsce i numer sali?",
+      "transliteration": "Czy potwierdzisz MIEJSCE i NUMER saLI?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I'll join a few minutes late",
+      "polish": "Wpadnę kilka minut później.",
+      "transliteration": "Wpadnę KA kilka MINUT PÓŹNIEJ.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Trust the process, not the mood.",
+      "polish": "Zaufaj procesowi, nie nastrojowi.",
+      "transliteration": "Zaufaj PRO-ce-sowi, nie NA-stro-jo-wi.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Let outcomes teach you, not ego.",
+      "polish": "Niech wyniki uczą cię, nie ego.",
+      "transliteration": "NIEch wy-ni-ki U-czą cię, nie E-go.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Steady wins, even when it's quiet.",
+      "polish": "Cisza też potrafi wygrywać, powoli.",
+      "transliteration": "Ci-sza też po-tra-fi wy-GRY-wać, po-WO-li.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Choose your battles, then breathe.",
+      "polish": "Wybierz bitwy, a potem oddychaj.",
+      "transliteration": "WY-bierz BIT-wy, a po-tem od-DY-chaj.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Be gentle with yourself, start again.",
+      "polish": "Bądź dla siebie łagodny, zacznij od nowa.",
+      "transliteration": "Bądź dla sie-bie ŁA-go-dny, za-CZNIJ od NO-wa.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Before you speak, spot the emotion.",
+      "polish": "Zanim powiesz, zauważ emocję.",
+      "transliteration": "Za-NIM po-WIESZ, za-UW-AŻ e-mo-CJĘ.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Turn criticism into one useful change.",
+      "polish": "Zamień krytykę w jedną przydatną zmianę.",
+      "transliteration": "Za-MIEŃ kry-TY-kę w JE-dną przy-DAT-ną ZMIANę.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Let’s draft a quick action list.",
+      "polish": "Zróbmy szybki plan działań.",
+      "transliteration": "ZRÓBmy sZYBki plan DZIAŁAń.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "We need a clear starting point.",
+      "polish": "Potrzebujemy jasnego punktu startu.",
+      "transliteration": "poTRZEbuJEmy JASnego punkTU starTU.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "What would success look like, exactly?",
+      "polish": "Jak dokładnie będzie wyglądał sukces?",
+      "transliteration": "Jak doKŁADnie bĘdzie wYGLĄdał SUKces?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Let’s set a meeting to decide.",
+      "polish": "Ustalmy spotkanie, żeby to rozstrzygnąć.",
+      "transliteration": "uSTALmy spoTKANie, żeBY to rozSTRZYGNĄĆ.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "I can handle the first draft.",
+      "polish": "Ja zajmę się pierwszą wersją.",
+      "transliteration": "Ja zaJĘM SIĘ pierWszą WERSją.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Before we move, let’s align our priorities.",
+      "polish": "Zanim ruszymy, wyrównajmy priorytety.",
+      "transliteration": "ZANim RU-sZyMY, wyRÓwNAjmy priORYteTY.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-06T21:31:12.832122"
+    },
+    {
+      "english": "Can we assign time blocks for this?",
+      "polish": "Możemy przydzielić bloki czasu na to?",
+      "transliteration": "moŻEmy PRZYdzielić BLOki czaSU na TO?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-06T21:31:12.832122"
     }
   ],
-  "last_updated": "2026-12-05T21:31:58.134506"
+  "last_updated": "2026-12-06T21:31:12.832122"
 }
