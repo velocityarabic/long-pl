@@ -27471,7 +27471,399 @@
       "transliteration": "MOGĘ nie ZGADZAĆ się, bez OSTROŚCI.",
       "category": "Confidence",
       "generated_at": "2026-12-09T00:22:10.715570"
+    },
+    {
+      "english": "No way, you did not",
+      "polish": "Nie ma mowy, ty nie",
+      "transliteration": "nyeh mah MOH-vee, ty nyeh",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Relax, it s not that serious",
+      "polish": "Daj spokój, to nie jest aż tak",
+      "transliteration": "dai SPO-koy, toh nyeh YEST AHZ tak",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "That s sus, not cool",
+      "polish": "To brzmi podejrzanie, no bez jaj",
+      "transliteration": "to BRZMI pode-ZRZAN-ye, noh bez YAI",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "You always have excuses, dude",
+      "polish": "Zawsze masz wymówki, ziom",
+      "transliteration": "ZAV-seh mash vy-MUHF-ki, zyom",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I m about to dip",
+      "polish": "Zaraz znikam, lecę",
+      "transliteration": "za-raz ZNEE-kam, LET-seh",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Don t start drama with me",
+      "polish": "Nie odpalaj dramy ze mną",
+      "transliteration": "nyeh oh-PAi-ai DRRA-mi zeh MNOH",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Stop scrolling, come here",
+      "polish": "Przestań przewijać, chodź tu",
+      "transliteration": "psheh-STAN preh-vee-YAHTS, khodj too",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I slow my breathing, I reset.",
+      "polish": "Spowalniam oddech, porządkuję myśli.",
+      "transliteration": "Spowalniam oddech, porzĄdkuję myśli.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Stop, feel your feet, continue.",
+      "polish": "Zatrzymaj się, poczuj stopy, wróć do ruchu.",
+      "transliteration": "Zatrzymaj się, poczuj stopy, wróć do ruchu.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I balance focus with gentle breaks.",
+      "polish": "Dopasowuję skupienie do krótkich przerw.",
+      "transliteration": "Dopasowuję skupienie do krótkich przerw.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Choose one priority, then breathe.",
+      "polish": "Wybieram jeden priorytet, potem oddycham spokojnie.",
+      "transliteration": "Wybieram jeden priorytet, potem oddycham spokojnie.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Let your shoulders drop, slowly.",
+      "polish": "Zejdź ze spięcia, barki w dół.",
+      "transliteration": "Zejdź ze spięcia, barki w dół.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Warm up your body, not your worry.",
+      "polish": "Rozgrzewam ciało, nie nakręcam obaw.",
+      "transliteration": "Rozgrzewam ciało, nie nakręcam obaw.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Between tasks, I take a minute.",
+      "polish": "Między zadaniami robię minutę dla siebie.",
+      "transliteration": "Między zadaniami robię minutę dla siebie.",
+      "category": "Balance",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I slow my thoughts, one by one.",
+      "polish": "Spowalniam myśli, po jednej.",
+      "transliteration": "Spowalam MYSli, po JE-dnej.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Inhale, and feel my feet grounded.",
+      "polish": "Wdech, i poczuj moje stopy na ziemi.",
+      "transliteration": "Vdech, i PO-czuj MO-je STO-pi na zie-mi.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I unclog my mind with a smile.",
+      "polish": "Oczyszczam umysł, uśmiechem.",
+      "transliteration": "O-czy-szczam U-mySL, u-SMIE-chem.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I choose kindness, not pressure.",
+      "polish": "Wybieram życzliwość zamiast presji.",
+      "transliteration": "Vy-biER-am Ży-chli-vość zamiast PRE-sji.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Let my attention rest on now.",
+      "polish": "Niech moja uwaga odpoczywa w tej chwili.",
+      "transliteration": "Niech mo-ja u-WA-ga od-po-czy-wa v tej CHwi-li.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I soften my belly, not just my face.",
+      "polish": "Rozluźniam brzuch, nie tylko twarz.",
+      "transliteration": "Roz-luź-ni-am BRU-ch, nie TYL-ko TWARZ.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I can be quiet without fixing anything.",
+      "polish": "Mogę być cicho, niczego nie naprawiając.",
+      "transliteration": "Mo-gę być CHI-cho, ni-CZE-go nie na-pra-wi-ając.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I breathe, then I start anyway.",
+      "polish": "Oddycham, a potem i tak zaczynam.",
+      "transliteration": "oddYCHAM, a potem i TAK ZAczynam",
+      "category": "Positive Life",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I clean my inbox with one click.",
+      "polish": "Oczyszczam skrzynkę jednym kliknięciem.",
+      "transliteration": "Oczyszczam skrZYŃkę JEDnym klikNIEciem",
+      "category": "Positive Life",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I do one tiny chore right now.",
+      "polish": "Robię teraz jeden mały obowiązek.",
+      "transliteration": "ROBIĘ teRaz JEDen maŁY oboWIĄzek",
+      "category": "Positive Life",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I drink tea slowly, without rushing.",
+      "polish": "Piję herbatę powoli, bez pośpiechu.",
+      "transliteration": "PIJĘ herBATę POWOLi, bez POŚpiechu",
+      "category": "Positive Life",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I let my phone rest for hours.",
+      "polish": "Daję telefonowi wolne na kilka godzin.",
+      "transliteration": "DAJĘ teleFONowi WOLne na kilka goDIN",
+      "category": "Positive Life",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I choose the simplest next step.",
+      "polish": "Wybieram najprostszy kolejny krok.",
+      "transliteration": "wyBIERAM najPROŚszy KOlejny KROK",
+      "category": "Positive Life",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I praise effort, not just outcomes.",
+      "polish": "Doceniam starania, nie tylko wyniki.",
+      "transliteration": "doCEniam STA rania, nie tylKO wyNIki",
+      "category": "Positive Life",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I collect ideas from billboards.",
+      "polish": "Zbieram pomysły z billboardów.",
+      "transliteration": "Zbieram POmy-sły z bil-bo-ADów.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I learn by asking, not guessing.",
+      "polish": "Uczę się, pytając, nie zgadując.",
+      "transliteration": "U CZĘ się, PY-ta-jąc, nie zga-du-jąc.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I start with one strange question.",
+      "polish": "Zaczynam od jednego dziwnego pytania.",
+      "transliteration": "Za-czy-nam od JE-dne-go dziw-ne-go PY-ta-nia.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I write when the train sways.",
+      "polish": "Piszę, kiedy pociąg się kołysze.",
+      "transliteration": "PI-szę, KIEDY po-ciąg się ko-ŁY-sze.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I ask myself what excites me.",
+      "polish": "Pytam siebie, co mnie naprawdę kręci.",
+      "transliteration": "PY-tam sie-bie, CO mnie na-praw-dę KRĘ-ci.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I turn a complaint into a clue.",
+      "polish": "Zamieniam narzekanie w wskazówkę.",
+      "transliteration": "Za-mie-ni-am na-RZE-ka-nie w wska-ZÓW-kę.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I steal energy from a cooking smell.",
+      "polish": "Kradnę energię zapachem gotowania.",
+      "transliteration": "KRAD-nę eNER-gię za-PACHEM go-to-WA-nia.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I feel strong after today's workout",
+      "polish": "Czuję się silniejszy po tym treningu.",
+      "transliteration": "Chuje sie SILniejszy po tym TREningu.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "What time does spin class start?",
+      "polish": "O której godzinie zaczyna się zajęcia spin?",
+      "transliteration": "O KTOrej GODzinie zaCZYna sie zaJECIA spin?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Can you show me proper plank?",
+      "polish": "Możesz mi pokazać, jak zrobić prawidłową deskę?",
+      "transliteration": "MOzesz mi poKAZać, jak zRObić prawidŁOwa DESke?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I need a towel for sweat",
+      "polish": "Potrzebuję ręcznika, bo się pocę.",
+      "transliteration": "PoTRZEbuje RECZnika, bo sie POTe.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Where do I return the weights?",
+      "polish": "Gdzie mam odłożyć ciężary po ćwiczeniach?",
+      "transliteration": "Gdzie mam odLOzyc CIĘZary po CWICzeniach?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "How many reps should I do?",
+      "polish": "Ile powtórzeń mam zrobić w tym ćwiczeniu?",
+      "transliteration": "ILE poWTOrzeń mam zRObić w tym CWICzeniu?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "This stretch helps my lower back",
+      "polish": "Ten rozciągnięcie dobrze odciąża mi lędźwie.",
+      "transliteration": "Ten rozCIAgnięcie doBRZE odCIaża mi LĘDZwie.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I understand, please slow down a bit.",
+      "polish": "Rozumiem, proszę, zwolnij trochę.",
+      "transliteration": "Rozumiem, PROSZĘ, ZWOLNIJ trochi.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Thanks, I can wait for your reply.",
+      "polish": "Dzięki, mogę poczekać na twoją odpowiedź.",
+      "transliteration": "Dzięki, mogę PO-CZE-kać na twoją ODPO-wiedź.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Let me finish, then we decide.",
+      "polish": "Daj mi dokończyć, potem zdecydujemy.",
+      "transliteration": "DAj mi dokończyć, potem zDECYdujemy.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "We still have time, no panic.",
+      "polish": "Mamy jeszcze czas, bez paniki.",
+      "transliteration": "Mamy jeszcze CZAS, bez PA-niki.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "Take your time, I’m not going anywhere.",
+      "polish": "Masz czas, nie idę nigdzie.",
+      "transliteration": "Masz CZAS, NIE idę NIG-dzie.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I’ll handle it, you just breathe.",
+      "polish": "Zajmę się tym, ty po prostu oddychaj.",
+      "transliteration": "Zajmę się tym, TY po pro-stu OD-dychaj.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "It’s okay, we can try again later.",
+      "polish": "Spokojnie, możemy spróbować później.",
+      "transliteration": "SpoKOjnie, możemy SPRÓbo-wać PÓŹ-niej.",
+      "category": "Patience",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I’ll tell the truth, no spin.",
+      "polish": "Powiem prawdę, bez kombinowania.",
+      "transliteration": "powiem PRAWDę, bez KOM-bino-wan-IA",
+      "category": "Courage",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I can do hard things today.",
+      "polish": "Dziś zrobię trudne rzeczy.",
+      "transliteration": "dziś ZRO-bię TRUD-ne RZE-czy",
+      "category": "Courage",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I’ll go first, even if shaky.",
+      "polish": "Zaczynam pierwszy, choć mi drży głos.",
+      "transliteration": "za-CZy-nam PER-wy, choć mi DRŻY głos",
+      "category": "Courage",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I won’t shrink to fit anyone.",
+      "polish": "Nie będę się kurczyć, żeby pasować.",
+      "transliteration": "nie bę-dę się KUR-CZyć, żeby PA-so-wać",
+      "category": "Courage",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I’ll say no, and I mean it.",
+      "polish": "Powiem nie, i naprawdę to znaczy.",
+      "transliteration": "PO-wiem NIE, i na-PRA-wdę to ZNACZY",
+      "category": "Courage",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I’ll ask again, kindly but firm.",
+      "polish": "Poproszę jeszcze raz, życzliwie, ale stanowczo.",
+      "transliteration": "po-PRO-szę je-SZCZE raz, życz-li-WIE, a-le STAN-ovczo",
+      "category": "Courage",
+      "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "I’ll take the risk, not the hiding.",
+      "polish": "Wybiorę ryzyko zamiast chowania się.",
+      "transliteration": "wy-BIo-rę RY-zy-ko za-MIAST CHO-wa-nia się",
+      "category": "Courage",
+      "generated_at": "2026-12-10T04:36:18.425185"
     }
   ],
-  "last_updated": "2026-12-09T00:22:10.715570"
+  "last_updated": "2026-12-10T04:36:18.425185"
 }
