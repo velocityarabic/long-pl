@@ -27863,7 +27863,399 @@
       "transliteration": "wy-BIo-rę RY-zy-ko za-MIAST CHO-wa-nia się",
       "category": "Courage",
       "generated_at": "2026-12-10T04:36:18.425185"
+    },
+    {
+      "english": "You helped me feel less alone",
+      "polish": "Pomogłeś mi poczuć się mniej samotnie",
+      "transliteration": "poMO-GŁEŚ mi poCZUĆ się mniej saMOTNIE",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I’m grateful for your steady support",
+      "polish": "Jestem ci wdzięczny za twoje stałe wsparcie",
+      "transliteration": "JESTEM ci W DZIĘCZNY za twoje STAŁE WSPARCIE",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "That kindness stayed with me",
+      "polish": "Ta twoja życzliwość została ze mną na długo",
+      "transliteration": "ta twoJA ŻYczLIWOŚĆ zaSTAAŁA ze MNĄ na DŁUGO",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Thank you for taking the edge off",
+      "polish": "Dziękuję, że zdejmujesz mi trochę napięcie",
+      "transliteration": "DZIĘKUJĘ, że zdeJMU-JESZ mi trochę NA-PięCIE",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "You made it easier to breathe",
+      "polish": "Sprawiłeś, że łatwiej mi było oddychać",
+      "transliteration": "spraWIŁEŚ, że ŁATWIEJ mi byŁO od-DYCHAĆ",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Thanks for noticing small things",
+      "polish": "Dziękuję, że zauważasz nawet drobiazgi",
+      "transliteration": "DZIĘKUJĘ, że zaUWAŻASZ naWET droBIAZGI",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Your words were kind and clear",
+      "polish": "Twoje słowa były życzliwe i jasne",
+      "transliteration": "twoJE SŁO-WA były ŻYczliWE i JA-sne",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I write freely for ten minutes.",
+      "polish": "PiszÄ™ swobodnie przez dziesiÄ™Ä‡ minut.",
+      "transliteration": "Pisze SWOBODNIE przez dziesiec MINUT.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I keep a notebook of half-ideas.",
+      "polish": "Zbieram w notatniku pÃ³Å‚pomysÅ‚y na pÃ³Å‚niej.",
+      "transliteration": "ZBIERAM w notatniku PÃ“L-pomysly na POZNIEJ.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I test ideas with quick sketches.",
+      "polish": "Sprawdzam pomysÅ‚y szybko szkicami.",
+      "transliteration": "SPRAWDZAM pomysly szybko SZKICAMI.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I change the setting, not the goal.",
+      "polish": "Zmieniam sceneriÄ™, nie cel.",
+      "transliteration": "ZMIENIAM scenerie, nie CEL.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I ask, what can be simpler?",
+      "polish": "Pytam, co moÅ¼na uproÅ›ciÄ‡.",
+      "transliteration": "PYTAM, co mozna UPROSCIC.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I turn one fact into a story.",
+      "polish": "BiorÄ™ jeden fakt i robiÄ™ z niego historiÄ™.",
+      "transliteration": "BIORĘ jeden FAKT i robię Z NIEGO HISTORIĘ.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I invent a brand-new rule for today.",
+      "polish": "Ustalam nowÄ… zasadÄ™ na dziÅ›.",
+      "transliteration": "USTALAM nowa ZASADE na DZIŚ.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Who has the spare house key?",
+      "polish": "Kto ma zapasowy klucz do domu?",
+      "transliteration": "Kto ma zapasowy klucz do doMU?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I love our family dinners.",
+      "polish": "Uwielbiam nasze rodzinne kolacje.",
+      "transliteration": "Uwielbiam nasze rodzinne koLaCje.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "We should tidy up before visitors.",
+      "polish": "Powinniśmy posprzątać zanim przyjdą goście.",
+      "transliteration": "Powinniśmy posprzątać zaNIM przyjdą goście.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Can you help me fold these towels?",
+      "polish": "Możesz pomóc mi złożyć te ręczniki?",
+      "transliteration": "Możesz poMÓC mi złożyć te ręczNIki?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Dad, can we paint the hallway?",
+      "polish": "Tato, możemy pomalować korytarz?",
+      "transliteration": "TaTO, możemy poMALOwać koRYtarz?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I’ll call Grandma after work.",
+      "polish": "Zadzwonię do babci po pracy.",
+      "transliteration": "ZaDZwoNIĘ do babCI po praCY.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Mom, the oven is still on.",
+      "polish": "Mamo, piekarnik wciąż jest włączony.",
+      "transliteration": "MaMO, piekarNiK wciąż jest wŁĄczony.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I keep my focus on the next task",
+      "polish": "Trzymam się następnego zadania, i tyle",
+      "transliteration": "TRZY-mam sie naSTĘP-nego ZA-DAN-ia, i TYLE",
+      "category": "Perseverance",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "If it fails, I try a different route",
+      "polish": "Jeśli nie wyjdzie, biorę inny kierunek",
+      "transliteration": "Je-SLI NIE WYJ-DZIE, BIE-RĘ IN-ny KIE-RU-nek",
+      "category": "Perseverance",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I work, even when I feel behind",
+      "polish": "Robię swoje, choć czuję się w tyle",
+      "transliteration": "RO-bię SWO-je, CHOĆ CU-JĘ sie W TYLE",
+      "category": "Perseverance",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I don’t quit at the hard part",
+      "polish": "Nie uciekam od trudnego momentu",
+      "transliteration": "NIe U-CIE-KAM od TRU-DNE-go MO-men-tu",
+      "category": "Perseverance",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I can handle today’s discomfort",
+      "polish": "Dam radę z dzisiejszym dyskomfortem",
+      "transliteration": "DAM RAdę z DZI-SIEJ-szym dys-kom-FOR-tem",
+      "category": "Perseverance",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I keep returning, no matter what changes",
+      "polish": "Wracam do tego, nawet gdy wszystko się zmienia",
+      "transliteration": "WRA-cam do te-go, NA-wet gdy WSZY-ST-ko sie ZMIE-nia",
+      "category": "Perseverance",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I keep practicing, not waiting to feel ready",
+      "polish": "Ćwiczę, nie czekam aż będę gotowa",
+      "transliteration": "ĆWI-czę, NIE CZE-KAM aż BĘ-dę GO-TO-wa",
+      "category": "Perseverance",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "You understand me without explaining",
+      "polish": "Rozumiesz mnie, nawet bez słów",
+      "transliteration": "ROZUMiesz MNIE, NAWET BEZ SŁÓW",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "We celebrate you, not just occasions",
+      "polish": "Cieszę się z ciebie, nie tylko z okazji",
+      "transliteration": "CIESZę SIĘ Z CIEBIE, NIE TYLKO Z OKAZJI",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Thanks for letting me vent safely",
+      "polish": "Dziękuję, że pozwalasz mi bezpiecznie wylać emocje",
+      "transliteration": "DZIĘKUJĘ, ŻE POZWALASZ MI BEZPIECZNIE WYLAĆ EMOCJE",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Text me memes, I need that",
+      "polish": "Wyślij mi mema, dziś tego potrzebuję",
+      "transliteration": "wyślij MI MEMA, DZIŚ TEGO POTRZEBUJĘ",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Call anytime, I'm listening right now",
+      "polish": "Dzwoń w każdej chwili, słucham teraz",
+      "transliteration": "DZWOŃ W KAŻDEJ CHWILI, SŁUCHAM TERAZ",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "You notice the small changes in me",
+      "polish": "Zauważasz we mnie drobne zmiany",
+      "transliteration": "ZAUWAŻASZ WE MNIE DROBNIE ZMIANY",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Your company makes everything lighter",
+      "polish": "Twoje towarzystwo wszystko rozjaśnia",
+      "transliteration": "TWOJE TOWARZYSTWO WSZYSTKO ROZJAŚNIA",
+      "category": "Friendship",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I have trouble breathing when lying down",
+      "polish": "Mam trudności z oddychaniem, kiedy leżę",
+      "transliteration": "Mam trudnoSCi s oddychaniem, kiedy leŻe",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "My breathing is noisy, like wheezing",
+      "polish": "Oddycham głośno, jak przy świszczącym oddechu",
+      "transliteration": "Oddycham głoSno, jak przy świszczącym oddechu",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I think I inhaled smoke",
+      "polish": "Chyba wdychałem dym",
+      "transliteration": "Chyba vdychałem dym",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I touched a hot surface, badly burned",
+      "polish": "Poparzyłem się mocno, dotknąłem czegoś gorącego",
+      "transliteration": "Poparzyłem sIE mocno, dotknąłem czeGoś gorącego",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Burn is blistering, it hurts a lot",
+      "polish": "Pojawiły się pęcherze, bardzo boli",
+      "transliteration": "Pojawiły sIE pęcherze, bardzo boli",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I swallowed something sharp, help me",
+      "polish": "Połknąłem coś ostrego, proszę o pomoc",
+      "transliteration": "Połknąłem coś OSTrego, proszę o pomoc",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I have severe stomach pain and vomiting",
+      "polish": "Bardzo boli mnie brzuch i wymiotuję",
+      "transliteration": "Bardzo boli mnie brzuch i wyMIOTujE",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Excuse me, where is this street?",
+      "polish": "Przepraszam, gdzie jest ta ulica?",
+      "transliteration": "PSzepraszam, gdzIe jest ta ULitsa",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "How do I get to the beach?",
+      "polish": "Jak dojechać na plażę?",
+      "transliteration": "Jak doYEchać na PLAŻę?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Is there a ferry from here?",
+      "polish": "Czy stąd kursuje prom?",
+      "transliteration": "Czy stąd KURsuje prom?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Can you show me the quickest route?",
+      "polish": "Czy możesz pokazać najszybszą trasę?",
+      "transliteration": "Czy MOZesz poKAzać NAjSzybszą trasę?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Which direction is the library?",
+      "polish": "W którą stronę jest biblioteka?",
+      "transliteration": "W Którą stronę jest bibliOTEka?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Do I go straight from here?",
+      "polish": "Czy mam jechać prosto stąd?",
+      "transliteration": "Czy mam JEchać prosto stąd?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Where can I find a car park?",
+      "polish": "Gdzie jest parking dla samochodów?",
+      "transliteration": "Gdzie jest parKING dla samoCHOdów?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I forgive, and my heart relaxes.",
+      "polish": "Wybaczam, i serce mi się uspokaja.",
+      "transliteration": "vy-bya-czam, i ser-tse mi sie u-spo-ka-ja",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I cook slowly, and feel content.",
+      "polish": "Powoli gotuję i czuję się spełniony.",
+      "transliteration": "po-vo-li go-tu-je i chvu-je sie speł-nyo-ny",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Fresh air makes my thoughts softer.",
+      "polish": "Świeże powietrze zmiękcza moje myśli.",
+      "transliteration": "shvye-zhe po-vi-e-trze zmi-em-cha mo-ye my-shi",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I clean one thing, then breathe.",
+      "polish": "Sprzątam jedną rzecz, potem oddycham spokojniej.",
+      "transliteration": "sprza-tam ye-d-ną rze-ch, po-tem od-dy-cham spo-ko-jnyej",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Kindness in small places changes everything.",
+      "polish": "Drobna życzliwość wciąż wszystko zmienia.",
+      "transliteration": "dro-bna zhych-li-wo-shch vse zvyshk-cho zmie-nya",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I notice birds, and I smile.",
+      "polish": "Zauważam ptaki, i od razu się uśmiecham.",
+      "transliteration": "zau-vazham ptah-ki, i od razu sie ush-mye-cham",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "I say thank you, even quietly.",
+      "polish": "Mówię dziękuję, nawet cicho.",
+      "transliteration": "mowi-ye dzhi-enk yue, da-zhe chi-kho",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T06:50:01.797757"
     }
   ],
-  "last_updated": "2026-12-10T04:36:18.425185"
+  "last_updated": "2026-12-11T06:50:01.797757"
 }
