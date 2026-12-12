@@ -28255,7 +28255,399 @@
       "transliteration": "mowi-ye dzhi-enk yue, da-zhe chi-kho",
       "category": "Happiness",
       "generated_at": "2026-12-11T06:50:01.797757"
+    },
+    {
+      "english": "Hi, I’m feeling a bit lost—sorry!",
+      "polish": "Cześć, trochę się gubię, wybacz.",
+      "transliteration": "Cześć, troCHę się guBIę, wyBABCz.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Where should I put my bag?",
+      "polish": "Gdzie mam położyć swoją torbę?",
+      "transliteration": "Gdzie mam poŁOŻYĆ swoją torBĘ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Do you know who organizes this?",
+      "polish": "Wiesz, kto organizuje to spotkanie?",
+      "transliteration": "Wiesz, kto ORGaNIzuje to spoTKANie?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Have you been here before?",
+      "polish": "Byłaś tutaj kiedyś wcześniej?",
+      "transliteration": "ByŁAś tuTAJ kieDyś wczeŚNIEJ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Hi there, can we swap contacts?",
+      "polish": "Cześć, możemy wymienić się kontaktami?",
+      "transliteration": "Cześć, moŻEmy wyMIEnić się konTAKtami?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "What’s the best way to join in?",
+      "polish": "Jak najlepiej włączyć się do rozmowy?",
+      "transliteration": "Jak najLEPiej włąCZYĆ się do ROzmowy?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I’m new to the topic, too.",
+      "polish": "Ja też jestem nowa w tym temacie.",
+      "transliteration": "Ja też jeSTEM NOwa w tym teMAcie.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I need clarity before I act.",
+      "polish": "Potrzebuję jasności, zanim zacznę działać.",
+      "transliteration": "Potrzebuję JASNOŚĆ, zaNIM zacznę DZIAŁAĆ.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Let’s align on what matters.",
+      "polish": "Dopasujmy się co do tego, co naprawdę ma znaczenie.",
+      "transliteration": "DoP A SUJmy SIĘ co do teGO, co PRAWDZIWIE ma ZNACZENIE.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Why this, not something else?",
+      "polish": "Dlaczego to, a nie coś innego?",
+      "transliteration": "DLACZEGO TO, a NIE coś INNEGO?",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I’m choosing focus over speed.",
+      "polish": "Wybieram skupienie zamiast pędzić na oślep.",
+      "transliteration": "Wybieram SKU PIENIE zamiast PĘDZIĆ na oŚLEP.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Today, I’m working toward a win.",
+      "polish": "Dziś pracuję na konkretny sukces.",
+      "transliteration": "DZIS pracuję na KONKRETNY SUKCES.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Make the goal feel real.",
+      "polish": "Niech ten cel będzie namacalny, już teraz.",
+      "transliteration": "NieCH ten CEL będzie NAmaCALNY, JUŻ teRAZ.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I want progress with less stress.",
+      "polish": "Chcę postępu, ale bez tylu nerwów.",
+      "transliteration": "Chcę POstępu, aLe bez TYlu NERWÓW.",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Could I get it well done?",
+      "polish": "Czy mogę prosić o dobre wysmażenie?",
+      "transliteration": "Czy MO-GĘ pro-sić o DO-bre wy-SMAŻE-NIE?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I’ll take it to go, please.",
+      "polish": "Poproszę to na wynos.",
+      "transliteration": "Po-PRO-szę to na WY-NOS.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Do you have a table for two?",
+      "polish": "Czy mają państwo stolik dla dwóch osób?",
+      "transliteration": "Czy MA-JĄ pań-stwo STO-lik dla DWÓCH o-sób?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Can I order without bread?",
+      "polish": "Czy mogę zamówić bez pieczywa?",
+      "transliteration": "Czy mo-gę za-MÓ-wić bez PIE-CZY-wa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Can I swap the dressing?",
+      "polish": "Czy mogę zmienić sos do sałatki?",
+      "transliteration": "Czy mo-gę ZMIe-Nić SOS do sa-ŁAT-ki?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Is there a seafood option today?",
+      "polish": "Czy dziś mają państwo coś z owoców morza?",
+      "transliteration": "Czy DZIŚ ma-JĄ pań-stwo COŚ z OWo-ców MO-rza?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I’d like it less oily, please.",
+      "polish": "Poproszę mniej tłusto, proszę.",
+      "transliteration": "Po-PRO-szę MNIEJ TŁUS-TO, PRO-SZĘ.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Make today count, even quietly.",
+      "polish": "Zrób dziś różnicę, nawet cicho.",
+      "transliteration": "ZRÓB dziś RÓŻnicę, NAWET cicho.",
+      "category": "Success",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Choose the next right action.",
+      "polish": "Wybierz następne właściwe działanie.",
+      "transliteration": "WYBIERZ NASTĘPne właśCIWE DZIAŁANIE.",
+      "category": "Success",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Do it messy, then make it better.",
+      "polish": "Zrób to niedoskonale, potem dopracuj.",
+      "transliteration": "ZROBIŚ to NIEdoskonale, poTem dopracUJ.",
+      "category": "Success",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Turn plans into experiments, fast.",
+      "polish": "Zamieniaj plany w eksperymenty, szybko.",
+      "transliteration": "ZAMIENIAJ plany w EKSPERYmenty, SZYBKO.",
+      "category": "Success",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Protect your time like it costs.",
+      "polish": "Chroń swój czas, jakby kosztował fortunę.",
+      "transliteration": "CHROŃ swój CZAS, jakby KOSztował FORtunę.",
+      "category": "Success",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Say no, so yes can be real.",
+      "polish": "Mów nie, żeby twoje tak miało znaczenie.",
+      "transliteration": "MÓW nie, żeby twoje TAK miało znaCZE'NIE.",
+      "category": "Success",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Ask for feedback, then thank them.",
+      "polish": "Poproś o feedback, potem im podziękuj.",
+      "transliteration": "P OProś o FEEDback, poTem im PODZIĘKuj.",
+      "category": "Success",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Hope keeps showing up, softly.",
+      "polish": "Nadzieja przychodzi do mnie cicho.",
+      "transliteration": "Nadzieja przychodzi do mnie CICHO.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I let hope sit in my chest.",
+      "polish": "Pozwalam nadziei mieszkać w mojej piersi.",
+      "transliteration": "Pozwalam nadziei MIESZKAC w mojej piersi.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Even now, I choose tomorrow.",
+      "polish": "Nawet teraz wybieram jutro.",
+      "transliteration": "NAWET teraz WYBIERAM jutro.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I speak hope, and my fear eases.",
+      "polish": "Mówię nadzieję, a strach trochę odpuszcza.",
+      "transliteration": "MOWIE NADZIEJE, a strach troche ODpuszcza.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Hope is my light, not my lie.",
+      "polish": "Nadzieja jest moim światłem, nie kłamstwem.",
+      "transliteration": "Nadzieja jest moim SWIATLEM, nie KLAMSTWEM.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I can wait with hope, gently.",
+      "polish": "Mogę czekać z nadzieją, łagodnie.",
+      "transliteration": "Moge czekac Z NADZIEJA, LAGODNIE.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Today feels heavy, but hope stays.",
+      "polish": "Dziś jest ciężko, ale nadzieja zostaje.",
+      "transliteration": "DZIŚ jest CIEZKO, ale NADZIEJA zostaje.",
+      "category": "Hope",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Hi, do you serve breakfast here?",
+      "polish": "Cześć, czy macie śniadania tutaj?",
+      "transliteration": "Chesc, czy MAcie SHNiaDania tuTAJ",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "What’s the seasonal pastry today?",
+      "polish": "Jaka jest dzisiaj sezonowa tarta?",
+      "transliteration": "JaKA jest dzISiaj seZOnoWA TARta?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Can I buy a loaf of bread?",
+      "polish": "Czy mogę kupić bochenek chleba?",
+      "transliteration": "Czy moGĘ kuPIC BOcheNek chleBA?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Is the bread still warm now?",
+      "polish": "Czy ten chleb jest jeszcze ciepły?",
+      "transliteration": "Czy ten chleb jest JESZcze CIEPły?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "How much is this pastry?",
+      "polish": "Ile kosztuje to ciastko?",
+      "transliteration": "Ile kosZTUje to ciASkO?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Could I have a plain bun?",
+      "polish": "Poproszę zwykłą bułkę, proszę.",
+      "transliteration": "POproSZE ZwyKLĄ BUłkę, proSZE",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Do you use real butter here?",
+      "polish": "U was jest prawdziwe masło?",
+      "transliteration": "U was jest praWDziwe maSO?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I forgive you, but I set terms.",
+      "polish": "Wybaczam ci, ale ustalam warunki.",
+      "transliteration": "WybACZAM ci, ale uSTALAM warUNki.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I want peace, not another fight.",
+      "polish": "Chcę spokoju, nie kolejnej kłótni.",
+      "transliteration": "CHCĘ spoKOju, nie koLEJnej kŁOTni.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Let me mend my trust, slowly.",
+      "polish": "Pozwól mi odbudować zaufanie, krok po kroku.",
+      "transliteration": "poZWÓL mi odBUdOwać zaUFaNIE, krok po KROku.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I’m ready to let this end.",
+      "polish": "Jestem gotowa, żeby to zakończyć.",
+      "transliteration": "Jestem GOtoWa, żeBy to zaKOńczyć.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Thanks for listening, I needed that.",
+      "polish": "Dziękuję, że mnie wysłuchałeś, to było ważne.",
+      "transliteration": "DZIĘkuję, że mnie wysŁUChałeś, TO byŁo WAZne.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I can forgive, even without perfect words.",
+      "polish": "Potrafię wybaczyć, nawet bez idealnych słów.",
+      "transliteration": "poTRaFIĘ wyBAczyć, NAwet bez iDEalnych sŁÓw.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I’ll stop blaming you for my pain.",
+      "polish": "Przestanę obwiniać cię za mój ból.",
+      "transliteration": "przeSTANĘ oBWIniać cię za mój bÓl.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I start the day with a walk.",
+      "polish": "Zaczynam dzień od spaceru.",
+      "transliteration": "ZacZYNam dzIeń OD spACERu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I make my bed, then tidy fast.",
+      "polish": "Robię łóżko, potem szybko sprzątam.",
+      "transliteration": "RObię ŁÓżko, potem SZYbko SPRZĄtam.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "Before work, I review my tasks.",
+      "polish": "Przed pracą przeglądam moje zadania.",
+      "transliteration": "Przed PRAcą przeglĄdam MOje ZA-dania.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I eat lunch at a calm pace.",
+      "polish": "Jem lunch spokojnie, bez pośpiechu.",
+      "transliteration": "JEm lunch spOKojnie, bez POśpiechu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "After lunch, I brew myself tea.",
+      "polish": "Po lunchu parzę sobie herbatę.",
+      "transliteration": "Po LUnchu paRZĘ soBIE hERbatę.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I take a midday eye break.",
+      "polish": "W południe robię przerwę dla oczu.",
+      "transliteration": "W POłuDNIE robię PRZerWĘ dLA oCzu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I check the weather before heading out.",
+      "polish": "Sprawdzam pogodę, zanim wyjdę.",
+      "transliteration": "SpraWdzam poGOdę, ZAnim WYjdę.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T06:47:25.512226"
     }
   ],
-  "last_updated": "2026-12-11T06:50:01.797757"
+  "last_updated": "2026-12-12T06:47:25.512226"
 }
