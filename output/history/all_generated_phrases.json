@@ -28647,7 +28647,399 @@
       "transliteration": "SpraWdzam poGOdę, ZAnim WYjdę.",
       "category": "Daily Routine",
       "generated_at": "2026-12-12T06:47:25.512226"
+    },
+    {
+      "english": "I can’t answer, can you text?",
+      "polish": "Nie mogę odebrać, możesz mi napisać?",
+      "transliteration": "Nie moge odebrac, mozesz mi NAPISAC?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I’ll call you after lunch.",
+      "polish": "Zadzwonię do ciebie po obiedzie.",
+      "transliteration": "ZADZWONIE do ciebie po OBIEDZIE.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I’m free, go ahead and call.",
+      "polish": "Jestem wolny, śmiało dzwoń.",
+      "transliteration": "JESTEM wolny, smialo DZWOŃ.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Are you calling me now?",
+      "polish": "Dzwonisz do mnie teraz?",
+      "transliteration": "DZWONISZ do mnie TERAZ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Please send it by message.",
+      "polish": "Proszę wyślij to wiadomością.",
+      "transliteration": "Prosze WYSLij to wiadomoscia.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Call me at seven, please.",
+      "polish": "Zadzwoń do mnie o siódmej, proszę.",
+      "transliteration": "ZADZWOŃ do mnie o SIODMEJ, prosze.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I’ll be unavailable for a bit.",
+      "polish": "Będę chwilowo nieosiągalny.",
+      "transliteration": "BEDE CHWILOWO nieosigALNY.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I do it right now, not later.",
+      "polish": "Robię to teraz, nie potem.",
+      "transliteration": "RobiĘ to TERAZ, nie POTEM.",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Today I focus on effort, not mood.",
+      "polish": "Dzisiaj liczy się wysiłek, nie nastrój.",
+      "transliteration": "Dzisiaj liCZY się WIysiŁEK, nie NAStrój.",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I set one goal for this hour.",
+      "polish": "Ustalam jeden cel na tę godzinę.",
+      "transliteration": "UsTALAm jeDEN cel na TĘ goDINĘ.",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "When I pause, I restart calmly.",
+      "polish": "Gdy przystaję, spokojnie wracam do pracy.",
+      "transliteration": "Gdy PRZYstaJĘ, spoKOjnie WRACAM do PRAcy.",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Small wins keep my brain listening.",
+      "polish": "Małe sukcesy sprawiają, że mój mózg chce dalej.",
+      "transliteration": "MaŁE SUkceSY sprawiaJĄ, że MÓJ mózg chce DAlej.",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I breathe, then study for ten minutes.",
+      "polish": "Biorę oddech, potem uczę się przez dziesięć minut.",
+      "transliteration": "BIORĘ odDECH, poTEM uCZĘ się PRzez dzieSIĘĆ MInut.",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I stop negotiating, I just begin.",
+      "polish": "Przestaję negocjować, po prostu zaczynam.",
+      "transliteration": "PRzeSTAję neGOcjować, po proSTU ZAczynam.",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Let your gut be your compass.",
+      "polish": "Pozwól, by twoja intuicja była kompasem.",
+      "transliteration": "Pozwol, by twoja intUCja była KOMPASem.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Not everything needs a response.",
+      "polish": "Nie wszystko trzeba komentować ani odpowiadać.",
+      "transliteration": "Nie WSZYSTko trzeba KOMentoWać ani odPOwiedzieć.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Respect silence, it protects your focus.",
+      "polish": "Szanuj ciszę, chroni twoją koncentrację.",
+      "transliteration": "SzanUj CIeszę, chroni twoją koncenTRACję.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Choose clarity over clever excuses.",
+      "polish": "Wybieraj jasność zamiast sprytnych wymówek.",
+      "transliteration": "wyBIeraj JASność zamiast sprytnych WYMówek.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Small honesty today saves big trouble.",
+      "polish": "Drobna szczerość dziś oszczędza wielkich problemów.",
+      "transliteration": "DRObna szczerOSC dziś oszczęDZA wielkich proBLEmów.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Say it kind, but say it true.",
+      "polish": "Mów życzliwie, ale mów prawdę.",
+      "transliteration": "Mów ZYczliwie, ale mów PRAwdę.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Better one boundary than ten explanations.",
+      "polish": "Lepiej jedna granica niż dziesięć tłumaczeń.",
+      "transliteration": "LEpiej jedNA GRANica niż dzieSIĘĆ tłumacZEŃ.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Do you have a room for two",
+      "polish": "Czy mają państwo pokój dla dwojga",
+      "transliteration": "Czy MAJĄ państwo poKÓJ dla DWOJGA",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I booked online, can you confirm",
+      "polish": "Rezerwowałem online, czy możecie to potwierdzić",
+      "transliteration": "ReZERWOwałem onLINE, czy MOŻECIE to poTWIERDZIĆ",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "How much is breakfast for today",
+      "polish": "Ile kosztuje dziś śniadanie",
+      "transliteration": "Ile KOsztuJe DZIŚ śniaDA NIE",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Is there an extra bed available",
+      "polish": "Czy można dostać dodatkowe łóżko",
+      "transliteration": "Czy M OŻNA doSTAĆ doDATKOWE ŁÓŻKO",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Does the room have blackout curtains",
+      "polish": "Czy w pokoju są rolety zaciemniające",
+      "transliteration": "Czy w poKOJU są ROLETY ZAciemniające",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "What time does housekeeping come",
+      "polish": "O której godzinie przychodzi sprzątanie",
+      "transliteration": "O któREJ GOdzinie przyCHOdzi sprząTANIE",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Can I store luggage after check-out",
+      "polish": "Czy mogę zostawić bagaże po wymeldowaniu",
+      "transliteration": "Czy moGĘ zoSTAWIĆ BAgaże po WYmeldowaniu",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I hold the line, calmly.",
+      "polish": "Trzymam granicę spokojnie.",
+      "transliteration": "TRzymam GRanićę SPOkojnie.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I ask for help when needed.",
+      "polish": "Proszę o pomoc, kiedy jej potrzebuję.",
+      "transliteration": "PROszę o POMOC, KIEDy jeJ POTREbuje.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I do it even without motivation.",
+      "polish": "Robię to, choć nie mam ochoty.",
+      "transliteration": "RObię to, CHOĆ nie mam OCHoty.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I choose progress over perfection today.",
+      "polish": "Wybieram rozwój, nie perfekcję.",
+      "transliteration": "wybieram ROzwój, nie perFECcję.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "My courage speaks before my fear does.",
+      "polish": "Moja odwaga mówi pierwsza.",
+      "transliteration": "moJA oDWAGa MÓwi PERWsza.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I pace myself, then I move.",
+      "polish": "Idę swoim tempem, potem ruszam dalej.",
+      "transliteration": "IDę swoIM temPEM, poTEM ruSZAm DAlej.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I stay patient with my own pace.",
+      "polish": "Mam cierpliwość do siebie, krok po kroku.",
+      "transliteration": "mam CIerpliwOŚĆ do SIEbie, KROK po KROku.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I’m grateful you answered so quickly.",
+      "polish": "Jestem wdzięczny za to, że odpisujesz tak szybko.",
+      "transliteration": "Jestem wdzięczny za to, że odpisujesz tak szybko.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Thanks for giving me real encouragement.",
+      "polish": "Dzięki za prawdziwe wsparcie i motywację.",
+      "transliteration": "Dzięki za prawdziwe wsparcie i motywację.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I appreciate your thoughtful questions.",
+      "polish": "Doceniam twoje przemyślane pytania.",
+      "transliteration": "Doceniam twoje przemyślane pytania.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Thank you for checking my tone.",
+      "polish": "Dziękuję, że wyczuwasz mój nastrój i ton.",
+      "transliteration": "Dziękuję, że wyczuwasz mój nastrój i ton.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I feel heard, thank you so much.",
+      "polish": "Czuję się wysłuchany, dziękuję ci bardzo.",
+      "transliteration": "Czuję się wysłuchany, dziękuję ci bardzo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Thanks for taking the next step with me.",
+      "polish": "Dziękuję, że robisz ze mną kolejny krok.",
+      "transliteration": "Dziękuję, że robisz ze mną kolejny krok.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "I’m grateful for your clear boundaries.",
+      "polish": "Doceniam twoje jasne granice, naprawdę.",
+      "transliteration": "Doceniam twoje jasne granice, naprawdę.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Do you have it in stock?",
+      "polish": "Czy macie to na stanie?",
+      "transliteration": "Czy macie TO na STANie?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "What is the total for me?",
+      "polish": "Jaka jest u mnie całkowita kwota?",
+      "transliteration": "Jaka jest u mnie caŁKOwita KWOta?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Is there free pickup available today?",
+      "polish": "Czy dziś jest darmowy odbiór?",
+      "transliteration": "Czy DZIŚ jest DARMOWY ODbiór?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Can I try this on now?",
+      "polish": "Mogę to teraz przymierzyć?",
+      "transliteration": "MoGĘ to TeRAZ PRZYmierzyć?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Do you have a smaller package size?",
+      "polish": "Macie mniejszą wersję opakowania?",
+      "transliteration": "MaCIE mniejSZĄ werSJĘ opaKOWA nia?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Can I pay with contactless?",
+      "polish": "Czy mogę płacić zbliżeniowo?",
+      "transliteration": "Czy moGĘ PŁAcić ZBLIŻEniowo?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Does this come in different colors?",
+      "polish": "Czy są inne kolory tego produktu?",
+      "transliteration": "Czy są INNE KOLOry tego proDUKtu?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Let’s lock the next decision.",
+      "polish": "Ustalmy teraz, jaka będzie kolejna decyzja.",
+      "transliteration": "Ustalmy TERAZ, jaka bedzie KO-lej-na de-CY-zy-ja.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "What can we start tonight?",
+      "polish": "Co możemy zacząć jeszcze dziś wieczorem?",
+      "transliteration": "Co mo-że-my ZA-czać jesz-cze DZIŚ wie-czo-REM?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Let’s clarify roles and responsibilities.",
+      "polish": "Doprecyzujmy, kto za co odpowiada.",
+      "transliteration": "Do-pe-reCY-uj-my, kto za CO od-po-wia-da.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Let’s choose a simple success metric.",
+      "polish": "Wybierzmy prosty wskaźnik sukcesu.",
+      "transliteration": "Wy-bie-rzmy PRO-sty wskaź-NIK su-kSE-su.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "What risks should we plan for?",
+      "polish": "Jakie ryzyka warto uwzględnić z góry?",
+      "transliteration": "Ja-kie RY-zy-ka war-to uwz-gled-NIC z GO-ry?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Let’s set the order of tasks.",
+      "polish": "Ułóżmy kolejność zadań.",
+      "transliteration": "U-ŁÓŻ-my ko-lej-NOŚĆ za-DAn.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Do we need a quick checkpoint?",
+      "polish": "Czy robimy krótką kontrolę po pierwszym dniu?",
+      "transliteration": "Czy ro-bi-my KRÓT-ką kon-tro-LE po pierw-SZYM dniu?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-13T05:24:35.888212"
     }
   ],
-  "last_updated": "2026-12-12T06:47:25.512226"
+  "last_updated": "2026-12-13T05:24:35.888212"
 }
