@@ -29039,7 +29039,399 @@
       "transliteration": "Czy ro-bi-my KRÓT-ką kon-tro-LE po pierw-SZYM dniu?",
       "category": "Making Plans",
       "generated_at": "2026-12-13T05:24:35.888212"
+    },
+    {
+      "english": "Can you send me the agenda?",
+      "polish": "Czy możesz wysłać mi agendę, proszę?",
+      "transliteration": "Czy MOZesz wysłać MI agenDĘ proSZE",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Who should I contact for approvals?",
+      "polish": "Do kogo mam się zgłosić po akceptację, kto zatwierdza?",
+      "transliteration": "Do KOga maM się zgloSIĆ po akcepTAcję kto ZATwiedza",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I need this in writing today.",
+      "polish": "Potrzebuję tego dziś na piśmie, proszę.",
+      "transliteration": "PoTRzeBUję teGO dziś na PIśmie proSZE",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Let me confirm my desk setup.",
+      "polish": "Chcę potwierdzić moje ustawienia przy biurku.",
+      "transliteration": "Chcę poTWierDZIĆ MOje ustaWIenia przy BiuRku",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Can we lock the final version?",
+      "polish": "Czy możemy zamknąć finalną wersję, tak żeby już nie wracać?",
+      "transliteration": "Czy moZemy zamKnąć fiNALną werSję tak żeby użY nie wrAcać",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I’ll put this in the calendar.",
+      "polish": "Wpiszę to do kalendarza, od razu.",
+      "transliteration": "WPIszę to do kaLENdarza od RAzu",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Where’s the latest invoice file?",
+      "polish": "Gdzie jest najnowszy plik z fakturą?",
+      "transliteration": "GDZIE jest najNOWszy plik z faKtuRĄ",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Let's try a family-style table tonight.",
+      "polish": "Spróbujmy dziś rodzinnego jedzenia przy stole.",
+      "transliteration": "sPRO-buj-my dziś ro-DOIN-ne-go je-DE-nia pri sto-lej",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "In Poland, people share extra moments.",
+      "polish": "W Polsce ludzie dzielą się dodatkowym czasem.",
+      "transliteration": "v POL-sce lu-dzie DZI-e-lą sye do-DAT-ko-wym cha-sem",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Sundays start slower, with real presence.",
+      "polish": "W niedziele wszystko zaczyna się wolniej, z uważnością.",
+      "transliteration": "v nie-DZI-e-le wszy-st-ko za-CZY-na-sye wol-niej, z u-waż-no-ścią",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Before a meal, wish everyone health.",
+      "polish": "Przed posiłkiem życz zdrowia wszystkim przy stole.",
+      "transliteration": "przed po-SIł-kiem życz zdro-wia wszy-st-kim pri sto-le",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "When someone brings cake, compliment it.",
+      "polish": "Gdy ktoś przynosi ciasto, powiedz, że jest pyszne.",
+      "transliteration": "gdy ktos pr zy-no-si CI-as-to, po-wiedz, że jest py-szne",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I love hearing wedding stories nearby.",
+      "polish": "Uwielbiam słuchać opowieści z wesel tuż obok.",
+      "transliteration": "u-wieL-biam słu-CHAĆ o-po-wie-ści z we-sel tuż o-bok",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "A small blessing for bread means everything.",
+      "polish": "To małe błogosławieństwo chleba wiele znaczy.",
+      "transliteration": "to MA-łe blo-go-SLA-wień-stvo chle-ba wie-le znA-czy",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Joy is in my first sip,",
+      "polish": "Radość jest w moim pierwszym łyku,",
+      "transliteration": "Radość JEST w moim PIERWSZYM łYKU,",
+      "category": "Joy",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I savor joy while waiting for green",
+      "polish": "Smakuje radość, gdy czekam na zielone,",
+      "transliteration": "SMAKUJE raDOŚĆ, gdy CZEkaM na ZIELOne,",
+      "category": "Joy",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Joy arrives when I stretch my body",
+      "polish": "Radość przychodzi, kiedy rozciągam swoje ciało.",
+      "transliteration": "RaDOŚĆ PRZYCHODZI, kieDY ROZCIĄgam SWOje ciaŁO.",
+      "category": "Joy",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I notice joy when the kettle sings",
+      "polish": "Zauważam radość, gdy czajnik nuci,",
+      "transliteration": "ZAuWAŻAM raDOŚĆ, gdy CZajnik nUCI,",
+      "category": "Joy",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Joy is in choosing the scenic route",
+      "polish": "Radość jest w wybieraniu drogi widokowej.",
+      "transliteration": "RaDOŚĆ JEST w wYBIERaniu DROgi WIDOKOweJ.",
+      "category": "Joy",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I laugh softly, and joy follows",
+      "polish": "Śmieję się cicho, i radość przychodzi.",
+      "transliteration": "ŚMIEJĘ SIĘ CiCHO, i raDOŚĆ PRZYCHODZI.",
+      "category": "Joy",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Joy warms me when I hold eye contact",
+      "polish": "Radość ogrzewa mnie, gdy utrzymuję kontakt wzrokowy.",
+      "transliteration": "RaDOŚĆ OGRZEWA MNIE, gdy UTRZYMUJĘ konTAKT wzROkowy.",
+      "category": "Joy",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Make room for one honest try.",
+      "polish": "Zrób miejsce na jedną szczerość próby.",
+      "transliteration": "ZROBIĆ miejsce na JEDNĄ szczerość PRÓBY.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Do the next right thing, gently.",
+      "polish": "Zrób następny dobry krok, łagodnie.",
+      "transliteration": "ZROBIJ następny DOBRY KROK, ŁAGODNIE.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Let your mind slow down now.",
+      "polish": "Pozwól myślom zwolnić już teraz.",
+      "transliteration": "POZWO-L myślom ZWO-LNIĆ już TERAZ.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Choose effort over perfect results.",
+      "polish": "Wybieraj wysiłek zamiast perfekcyjnych efektów.",
+      "transliteration": "W Y BIERAJ WYSIŁEK zamiast PERFEKCYJNYCH efektów.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Clean up one decision in your head.",
+      "polish": "Wyczyść jedną decyzję w głowie.",
+      "transliteration": "WY-czyść JE-DNĄ de-CYZJĘ w GŁO-wie.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Ask, what would help most today?",
+      "polish": "Zapytaj, co dziś najbardziej by pomogło.",
+      "transliteration": "ZAPYTAJ, co DZIŚ najBAR-DZIEJ by PO-MO-GLØ.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Say your goal like it’s real.",
+      "polish": "Powiedz swój cel, jakby był prawdziwy.",
+      "transliteration": "POWIEDZ swój CEL, jakby BYŁ PRAW-DZI-WY.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I brought a bottle of wine.",
+      "polish": "Przyniosłem butelkę wina.",
+      "transliteration": "Przyniosłem buTELkę wiNA",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Your place smells amazing tonight.",
+      "polish": "Czuję, że tu dziś pachnie wyjątkowo.",
+      "transliteration": "CZUJĘ, że tu DZIŚ paCHNIE wyJĄTKOwo",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Where’s the best seat for me?",
+      "polish": "Gdzie najlepiej usiądę?",
+      "transliteration": "Gdzie NAJLEPIEJ uSIĄDĘ",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Cheers, to a wonderful celebration!",
+      "polish": "Na zdrowie, za wspaniałą uroczystość!",
+      "transliteration": "Na ZDROwie, za wspaniAŁĄ uROCZystość",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Do you need more napkins?",
+      "polish": "Potrzebujecie więcej serwetek?",
+      "transliteration": "PoTRZEbuJECIE więCEJ serWEtek",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I love this theme, it’s so fun.",
+      "polish": "Uwielbiam ten motyw, jest naprawdę zabawny.",
+      "transliteration": "UWIelBiam ten moTYW, jest napRAWDĘ zaBAwny",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "We’ll keep it down for the speeches.",
+      "polish": "Będziemy cicho podczas przemówień.",
+      "transliteration": "BĘdziemy CICHO podCzas przemÓWień",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Tell me you miss me too",
+      "polish": "Powiedz mi, że też za mną tęsknisz",
+      "transliteration": "POwiedz mi, że też ZA mną tęskNISZ",
+      "category": "Love",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I want our next chapter together",
+      "polish": "Chcę, żebyśmy pisali kolejny rozdział razem",
+      "transliteration": "ChCĘ, żeBYŚMY piSaLI KOlejny rozDZIAŁ raZEM",
+      "category": "Love",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Your voice calms my whole day",
+      "polish": "Twoj głos uspokaja cały mój dzień",
+      "transliteration": "TWOJ głos uSPoKAJA caŁY mój dzień",
+      "category": "Love",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Let me hold your hand longer",
+      "polish": "Pozwól mi dłużej trzymać twoją dłoń",
+      "transliteration": "poZWÓL mi DŁUŻej TRZYmać TWOJĄ dŁOŃ",
+      "category": "Love",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I’m grateful for your everyday love",
+      "polish": "Dziękuję ci za twoją codzienną miłość",
+      "transliteration": "DZIĘKUJĘ ci za TWOJĄ coDZIENNĄ MIłość",
+      "category": "Love",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "When you’re happy, I bloom too",
+      "polish": "Kiedy jesteś szczęśliwy, też rozkwitam",
+      "transliteration": "KIeDY jeSTEŚ SZCZĘŚLIwy, też rozKWI TAM",
+      "category": "Love",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Stay with me, I mean it",
+      "polish": "Zostań ze mną, naprawdę",
+      "transliteration": "ZOSTAŃ zE mną, naPRAWdę",
+      "category": "Love",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I write short stories after dinner.",
+      "polish": "Piszę krótkie opowiadania po kolacji.",
+      "transliteration": "Pisze krótkie opowiadania po KOLacji.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I try to learn new recipes weekly.",
+      "polish": "Co tydzień próbuję uczyć się nowych przepisów.",
+      "transliteration": "Co TYdzień próbuję uczyć się nowych przepisów.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I watch documentaries, then I reflect.",
+      "polish": "Oglądam dokumenty, a potem się zastanawiam.",
+      "transliteration": "Oglądam DOKumenty, a potem sie zastanawiam.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I play drums quietly at home.",
+      "polish": "Gram cicho na perkusji w domu.",
+      "transliteration": "GRAM cicho na perKUSji w DOmu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I practice spoken Polish with friends.",
+      "polish": "Ćwiczę mówiony polski z przyjaciółmi.",
+      "transliteration": "Ćwiczę móWIONy polski z przyJAciółmi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I go birdwatching early in the morning.",
+      "polish": "Wczesnym rankiem wybieram się na obserwację ptaków.",
+      "transliteration": "Wczesnym RANkiem wybieram sie na obserwACJę PTaKów.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I rebuild old watches, piece by piece.",
+      "polish": "Naprawiam stare zegarki, po kawałku.",
+      "transliteration": "NAPrawiam stare zegARki, po KAWAłku.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I practice patience with myself.",
+      "polish": "Ćwiczę cierpliwość wobec siebie.",
+      "transliteration": "CWICZĘ cierpliwość WOBEC siebie",
+      "category": "Growth",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I grow by learning what drains me.",
+      "polish": "Rozwijam się, odkrywając, co mnie wyczerpuje.",
+      "transliteration": "RozWIJAM się, ODkrywając, CO mnie wyczerpuje",
+      "category": "Growth",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I set one clear goal for now.",
+      "polish": "Ustalam jeden jasny cel na teraz.",
+      "transliteration": "uSTALAM jeDEN JASNY cel na teRAZ",
+      "category": "Growth",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I’m not stuck, I’m recalibrating.",
+      "polish": "Nie jestem utknęty, tylko się przełączam.",
+      "transliteration": "nie JEStem utKNIĘty, TYLko się przeLĄczam",
+      "category": "Growth",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Today I choose honest self-talk.",
+      "polish": "Dziś wybieram szczery dialog ze sobą.",
+      "transliteration": "DZIŚ wybieram SZCZEROy diALOG ze soBĄ",
+      "category": "Growth",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I build skills, not just motivation.",
+      "polish": "Buduję umiejętności, nie tylko motywację.",
+      "transliteration": "BUduję uMIEjętności, nie TYLko moTYWACJĘ",
+      "category": "Growth",
+      "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "I let my progress be messy.",
+      "polish": "Pozwalam, by mój postęp był nieidealny.",
+      "transliteration": "POZWALAM, by MÓJ poSTĘP był nieIDealny",
+      "category": "Growth",
+      "generated_at": "2026-12-14T04:38:07.076185"
     }
   ],
-  "last_updated": "2026-12-13T05:24:35.888212"
+  "last_updated": "2026-12-14T04:38:07.076185"
 }
