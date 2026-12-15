@@ -29431,7 +29431,399 @@
       "transliteration": "POZWALAM, by MÓJ poSTĘP był nieIDealny",
       "category": "Growth",
       "generated_at": "2026-12-14T04:38:07.076185"
+    },
+    {
+      "english": "Where is the arrivals pickup?",
+      "polish": "Gdzie jest odbiór przyjezdnych?",
+      "transliteration": "Gdzie jest odbiÓr przyjezdnych?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "My flight was canceled, what now?",
+      "polish": "Mój lot został odwołany, co teraz?",
+      "transliteration": "Mój lot zOstał odwołany, co teRaz?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Is there a pharmacy in the terminal?",
+      "polish": "Czy w terminalu jest apteka?",
+      "transliteration": "Czy w teRmiNalu jest apteka?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I need help with my wheelchair.",
+      "polish": "Potrzebuję pomocy z wózkiem inwalidzkim.",
+      "transliteration": "PotrzebuJę pomoCy z wózkiem iNwalidzkiM.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Do you have a quiet room nearby?",
+      "polish": "Czy w pobliżu jest pokój ciszy?",
+      "transliteration": "Czy w poBLIŻU jest poKÓJ ciSZY?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Is there a restroom past security?",
+      "polish": "Gdzie jest toaleta za kontrolą bezpieczeństwa?",
+      "transliteration": "Gdzie jest toAleta za kontrolą bezPIECZEŃSTWA?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I lost my boarding pass, please help.",
+      "polish": "Zgubiłem kartę pokładową, proszę o pomoc.",
+      "transliteration": "ZguBiłem karTĘ pokŁADOWĄ, proSZĘ o pomoC.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Let your attention return to here.",
+      "polish": "Przywróć swoją uwagę do tu i teraz.",
+      "transliteration": "Przywróć swoja uważność do tu i TERAZ.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Feel your heartbeat, no need to fix.",
+      "polish": "Poczuj swoje tętno, bez naprawiania niczego.",
+      "transliteration": "Poczuj swoje TĘTNO, bez NAprawiania NICzego.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Notice tension, then soften it gently.",
+      "polish": "Zauważ napięcie, a potem je delikatnie zmiękcz.",
+      "transliteration": "Zauważ NAPIĘCIE, a potem je delikatnie ZMIĘKCZ.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Relax your forehead like letting go.",
+      "polish": "Rozluźnij czoło, jakbyś puszczał napięcie.",
+      "transliteration": "Rozluźnij CZOŁO, jakbyś PUSZczał napięcie.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Inhale quietly, exhale even quieter.",
+      "polish": "Wdech zrób cicho, a wydech jeszcze ciszej.",
+      "transliteration": "WDECH zrób CiCHO, a WYdech jeszCZE CIŚEJ.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Observe thoughts like passing traffic.",
+      "polish": "Obserwuj myśli jak przejeżdżające auta.",
+      "transliteration": "Obserwuj MYŚLI jak przejeŻDŻAJĄce AUta.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Let your shoulders drop, then move on.",
+      "polish": "Puść barki w dół, a potem wróć do chwili.",
+      "transliteration": "PUŚĆ barki w DÓŁ, a poTEM wróć do CHWILI.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I need a doctor for my allergy",
+      "polish": "Potrzebuję lekarza na moją alergię.",
+      "transliteration": "Potrzebuję lekarza na moją ALERGIĘ.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Can the pharmacist check my medicine?",
+      "polish": "Czy farmaceuta może sprawdzić moje leki?",
+      "transliteration": "Czy far-maceUTA może sprawdzić MOje LEKI?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I want to discuss side effects today",
+      "polish": "Chcę dziś omówić działania niepożądane.",
+      "transliteration": "Chcę DZIŚ omówić DZIAŁANIA niepoŻĄDANE.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Do you have an antibiotic substitute?",
+      "polish": "Czy macie zamiennik antybiotyku?",
+      "transliteration": "Czy maCIE ZAMIENnik ANTYbiotyku?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Is there a nurse at the clinic?",
+      "polish": "Czy w przychodni jest pielęgniarka?",
+      "transliteration": "Czy w przyCHODni jest pieLĘGniarka?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I need a vaccination for adults",
+      "polish": "Chcę szczepienie dla dorosłych.",
+      "transliteration": "Chcę SZCZEPIEnie dla doROSŁYCH.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "My prescription was for tablets, please",
+      "polish": "Moja recepta była na tabletki, proszę.",
+      "transliteration": "Moja recePta była NA tabletki, PROszę.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I don’t wait for confidence, I act.",
+      "polish": "Nie czekam na pewność, działam.",
+      "transliteration": "Nie czekam na PEWNOŚĆ, DZIAŁAM.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I make my point, then stop.",
+      "polish": "Mówię, co mam powiedzieć, i kończę.",
+      "transliteration": "MÓWIĘ, co mam powiedzieć, i KOŃCZĘ.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I set a calm pace for myself.",
+      "polish": "Ustalam dla siebie spokojne tempo.",
+      "transliteration": "Ustalam dla siebie SPOKOJNE TEMPO.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "My questions show I care, not weakness.",
+      "polish": "Moje pytania pokazują, że mi zależy.",
+      "transliteration": "Moje PYTANIA pokazują, że mi ZALEŻY.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I’m allowed to ask for clarification.",
+      "polish": "Mogę poprosić o wyjaśnienie.",
+      "transliteration": "Mogę poprosić o WYJAŚNIENIE.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I choose words that feel like me.",
+      "polish": "Wybieram słowa, które do mnie pasują.",
+      "transliteration": "Wybieram SŁOWA, które do mnie PASUJĄ.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Even my mistakes don’t define me.",
+      "polish": "Moje błędy mnie nie definiują.",
+      "transliteration": "Moje BŁĘDY mnie nie DEFINIUJĄ.",
+      "category": "Confidence",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "What makes you feel really wanted?",
+      "polish": "Co sprawia, że czujesz się naprawdę pożądany?",
+      "transliteration": "Co SPRAWIA, że CZUJESZ się NA PRAWDĘ poŻĄDANY?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Can we flirt a little tonight?",
+      "polish": "Możemy dziś trochę po flirtować?",
+      "transliteration": "MoŻEMY dziś troCHĘ po FLIRtować?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Let’s make plans without overthinking.",
+      "polish": "Zróbmy plany, bez przesadnego myślenia.",
+      "transliteration": "ZROBIYmy plaNY, bez przeSĄDNEgo myŚLENIA.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I like your vibe, it’s calming.",
+      "polish": "Fajnie, że masz taki vibe, uspokaja mnie.",
+      "transliteration": "FAJnie, że MASZ taki vibe, USPOKAja mnie.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "What’s your ideal first date?",
+      "polish": "Jaka jest twoja wymarzona pierwsza randka?",
+      "transliteration": "JAKA jest twoja WYMARzona pierwSZA RANDka?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Tell me something you’ve never said.",
+      "polish": "Powiedz mi coś, czego jeszcze nigdy nie powiedziałeś.",
+      "transliteration": "PoWIEDZ mi COŚ, czeGO jesZCZE niGdy nie poWIEDZIAŁeś.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I’m into you, and I’m serious.",
+      "polish": "Jestem w tobie, i mówię to serio.",
+      "transliteration": "JEstem w TOBIE, i mówię to seRIO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Is the sun out for long?",
+      "polish": "Czy słońce zostanie na dłużej?",
+      "transliteration": "Czy slONce zostanie na DLUzEJ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "It feels a bit colder outside.",
+      "polish": "Na zewnątrz jest trochę chłodniej.",
+      "transliteration": "Na zeWNątrz jest troCHę chłodNIEJ.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Clouds look thick, any rain?",
+      "polish": "Chmury wyglądają na ciężkie, będzie deszcz?",
+      "transliteration": "ChmuRY wygląDAją na CIęzkie, bęDZIE deszcz?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Should I wear a light jacket?",
+      "polish": "Mam założyć lekką kurtkę?",
+      "transliteration": "Mam zaŁOżyć lekką KURtkę?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "The air is clear and bright.",
+      "polish": "Powietrze jest czyste i jasno.",
+      "transliteration": "PowIetrze jest czySte i jasno.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Do you smell smoke or something?",
+      "polish": "Czujesz dym albo coś podobnego?",
+      "transliteration": "CZUesz dym alBO coś podOBnego?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "It might drizzle, but not much.",
+      "polish": "Może popadać, ale raczej lekko.",
+      "transliteration": "Może poPAdac, ale raCZEj lekKO.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Which platform for Trams 3 and 5?",
+      "polish": "Na jaki peron jadą tramwaje 3 i 5?",
+      "transliteration": "Na jaki PERon jADą TRAMwaje trzy i pięć?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "How do I get a transfer stamp?",
+      "polish": "Jak zrobić przesiadkę ze stemplowaniem biletu?",
+      "transliteration": "Jak zRObic pRZesiadkę ze stemPLOWaniem BILEtu?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Is there a bus lane here?",
+      "polish": "Czy tutaj jest pas dla autobusów?",
+      "transliteration": "Czy TU taj je pas dla avTObusów?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Where is the real-time departure board?",
+      "polish": "Gdzie jest tablica odjazdów na żywo?",
+      "transliteration": "Gdzie jest taBliCA ODjazdów na ZYwo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Do I need to validate every trip?",
+      "polish": "Czy muszę kasować bilet za każdym razem?",
+      "transliteration": "Czy muszę kaSOWAć BILET za KAżdym RAzem?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Can I bring a stroller on board?",
+      "polish": "Czy mogę wziąć wózek dziecięcy do autobusu?",
+      "transliteration": "Czy moGę wziąć WOzek DzieCIęcy do avTObusu?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "What stop is closest to the park?",
+      "polish": "Który przystanek jest najbliżej parku?",
+      "transliteration": "KTOry pRZystaNEK jest NAjbliżej PARKu?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I need cash fast, today",
+      "polish": "Potrzebuję dziś szybko gotówkę.",
+      "transliteration": "Potrzebuję DZIŚ szybko GÓtówkę.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Can I withdraw at any branch?",
+      "polish": "Czy mogę wypłacić pieniądze w każdym oddziale?",
+      "transliteration": "Czy mogę wYpłaCİĆ pieniąDZE w KAZdym odDZİale?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "What documents do you need for a transfer?",
+      "polish": "Jakie dokumenty są potrzebne do przelewu?",
+      "transliteration": "Jakie dOKUmenty są poTRZEbne do PRZElewu?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "My transaction is pending, what now?",
+      "polish": "Mój przelew jest w toku, co teraz?",
+      "transliteration": "Mój przelew jest w TOku, co teRAZ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Where can I get a proof of payment?",
+      "polish": "Gdzie mogę dostać potwierdzenie płatności?",
+      "transliteration": "Gdzie mogę doSTAĆ potwierdzenie płatNOŚCI?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I want to pay in installments, please",
+      "polish": "Chciałbym spłacać w ratach, proszę.",
+      "transliteration": "CHciałbym spłaCAĆ w raTACH, PROszę.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "Can I change my PIN at the bank?",
+      "polish": "Czy mogę zmienić PIN w banku?",
+      "transliteration": "Czy mogę zmieNIĆ PIN w banKU?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T11:00:48.805776"
     }
   ],
-  "last_updated": "2026-12-14T04:38:07.076185"
+  "last_updated": "2026-12-15T11:00:48.805776"
 }

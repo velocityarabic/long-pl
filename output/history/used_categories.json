@@ -1087,7 +1087,39 @@
     {
       "category": "Growth",
       "date": "2026-12-14"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-15"
     }
   ],
-  "last_updated": "2026-12-14T04:38:07.095297"
+  "last_updated": "2026-12-15T11:00:48.826974"
 }
