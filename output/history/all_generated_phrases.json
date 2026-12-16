@@ -29823,7 +29823,399 @@
       "transliteration": "Czy mogę zmieNIĆ PIN w banKU?",
       "category": "Banking & Money",
       "generated_at": "2026-12-15T11:00:48.805776"
+    },
+    {
+      "english": "I feel it, and I slow down.",
+      "polish": "Czuję to, więc zwalniam.",
+      "transliteration": "Czuję TO, więc ZWALNIAM.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "My stomach knots, but I stay present.",
+      "polish": "Mnie ściska w brzuchu, ale jestem tu.",
+      "transliteration": "Mnie ŚCISka w BRZUCHU, ale jestem TU.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’m overwhelmed, so I choose one thing.",
+      "polish": "Jestem przytłoczona, więc wybieram jedno.",
+      "transliteration": "Jestem przytłOCZONA, więc Wybieram JEDNO.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Right now I’m numb, not uncaring.",
+      "polish": "Teraz jestem odrętwiała, nie obojętna.",
+      "transliteration": "TeRAZ jestem odRĘTWIAŁA, nie obOjętna.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’m scared, but I don’t run away.",
+      "polish": "Boję się, ale nie uciekam.",
+      "transliteration": "BOJę się, ale nie uCIEKAM.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I feel open, and it scares me a bit.",
+      "polish": "Czuję się otwarta, i trochę mnie to straszy.",
+      "transliteration": "CZuję się OTWARTA, i trochę mnie TO straszy.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’m proud of myself for asking.",
+      "polish": "Jestem z siebie dumna, że proszę.",
+      "transliteration": "Jestem z SIebie dumNA, że PROSZĘ.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I agree, especially about the timing.",
+      "polish": "Zgadzam się, szczególnie jeśli chodzi o timing.",
+      "transliteration": "Zgadzam sIe, szczeGÓlnie jesli chodzi o timing.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "That said, I still see a gap.",
+      "polish": "Tym niemniej widzę tu pewną lukę.",
+      "transliteration": "TyM niEmniej widzę tu peWną lukę.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I hear you, but I'm not fully sold.",
+      "polish": "Słyszę cię, ale nie jestem do końca przekonany.",
+      "transliteration": "SłySZĘ cię, ale nie jesTem do końca przeKONany.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Good point, let's consider one more angle.",
+      "polish": "Dobry punkt, rozważmy jeszcze jeden aspekt.",
+      "transliteration": "DobRy punkt, rozważmy jeszcze jeDen aspekt.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’m on board with most of it.",
+      "polish": "Jestem na tak w większości.",
+      "transliteration": "Jestem na tak w więKszosci.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Not really, I’d do it differently.",
+      "polish": "Nie do końca, zrobiłbym to inaczej.",
+      "transliteration": "Nie do końca, zrobIłbym to inAczEj.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I like your idea, and I agree overall.",
+      "polish": "Podoba mi się twoja propozycja, ogólnie się zgadzam.",
+      "transliteration": "PoDOBA mi się twoja propozycja, oGÓlnie się zgadzam.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Where can I get a towel?",
+      "polish": "Gdzie mogę dostać ręcznik?",
+      "transliteration": "Gdzie MOGĘ dostać RĘcznik?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "How much time is the workout?",
+      "polish": "Ile jeszcze potrwa trening?",
+      "transliteration": "Ile jeszcze potrwa TREning?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Can you explain this exercise?",
+      "polish": "Możesz mi pokazać, jak to robić?",
+      "transliteration": "Możesz mi pokazać, jak to RObić?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Is this pace okay for me?",
+      "polish": "Czy ten TEMPO jest dla mnie dobre?",
+      "transliteration": "Czy ten TEMPO jest dla mnie dobre?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I need to change my shoes.",
+      "polish": "Muszę zmienić buty na trening.",
+      "transliteration": "MuSZĘ zmienić buTY na TREning.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "My muscles are burning right now.",
+      "polish": "Teraz czuję palenie w mięśniach.",
+      "transliteration": "TeRAZ czuJĘ PAlenie w MIĘśniach.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Can I borrow a resistance band?",
+      "polish": "Czy mogę pożyczyć gumę do ćwiczeń?",
+      "transliteration": "Czy moGĘ poŻYczyć GU-mę do ĆWIczeń?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’ll be brave, and still kind.",
+      "polish": "Będę odważny, a jednocześnie życzliwy.",
+      "transliteration": "BĘDĘ odwaŻny, a JEDNOCZEŚNIE życzliwy",
+      "category": "Courage",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’ll voice my real needs today.",
+      "polish": "Powiem dziś, czego naprawdę potrzebuję.",
+      "transliteration": "POwiem DZIS, cZEgo napRAWDĘ poTRZEbuJĘ",
+      "category": "Courage",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’m choosing action over anxiety.",
+      "polish": "Wybieram działanie zamiast lęku.",
+      "transliteration": "Wybieram DZIAŁAnie zamiast LĘku",
+      "category": "Courage",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’ll ask, even if my voice shakes.",
+      "polish": "Zapytam, choćby mi zadrżał głos.",
+      "transliteration": "zaPYtam, CHOĆby mi ZADRZĄŁ GŁOS",
+      "category": "Courage",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I can’t keep pretending anymore.",
+      "polish": "Nie mogę już dłużej udawać.",
+      "transliteration": "nie MOgę już DŁUŻej UDAwać",
+      "category": "Courage",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’ll tell them what I think.",
+      "polish": "Powiem im, co myślę.",
+      "transliteration": "POwiem IM, co myŚLĘ",
+      "category": "Courage",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’ll walk in, no overthinking.",
+      "polish": "Wejdę, bez rozkminiania.",
+      "transliteration": "WEJdę, bez rozKMIAnia",
+      "category": "Courage",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I slow my eyes, not just breathing.",
+      "polish": "Spokojnie zwalniam spojrzenie, nie tylko oddech.",
+      "transliteration": "spokojnie zwalniam SPOJRZENIE, nie tylko ODECH",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Let go of the next worry.",
+      "polish": "Puść następną obawę, zanim urośnie.",
+      "transliteration": "puść NAstępną OB AWĘ, zanim urośnie",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "My chest can feel spacious now.",
+      "polish": "Moja klatka piersiowa może być teraz przestronna.",
+      "transliteration": "moj a Klatka piersiowa MOŻE być te raz PRZESTRONNA",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I welcome silence, it’s allowed.",
+      "polish": "Witam ciszę, ona jest dozwolona.",
+      "transliteration": "witam CI SZE, ona jest dozwolona",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I soften my grip on control.",
+      "polish": "Odsuwam mocny uchwyt na kontroli.",
+      "transliteration": "odsuwam mocny UCHWYT na KONtroli",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I listen for calm between sounds.",
+      "polish": "Słucham spokoju między dźwiękami.",
+      "transliteration": "słucham SPOKOJU MIĘDZY dźwiękami",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Shoulders forward, then back, relaxed.",
+      "polish": "Ramiona do przodu, potem w tył, luźno.",
+      "transliteration": "ramiona do PRZODU, potem w TYŁ, LUŹNO",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Drop the attitude, please.",
+      "polish": "Odpuść ten ton, proszę.",
+      "transliteration": "Odpuść tEn ton, PROsze.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "That was a total mind-blown moment.",
+      "polish": "To mnie kompletnie zmiotło z nóg.",
+      "transliteration": "To MNIE kompletnie zmiaTOŁo z NÓG.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I need you to actually listen.",
+      "polish": "Serio, posłuchaj mnie, do cholery.",
+      "transliteration": "SERio, PO słuchaj MNIE, do CHOlery.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Don’t be a show-off, alright?",
+      "polish": "Nie popisuj się, dobra?",
+      "transliteration": "Nie poPI suj się, DO bra?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’m running out of battery, help.",
+      "polish": "Zaraz mi padnie bateria, pomóż.",
+      "transliteration": "ZaRAZ mi padnie baTERia, poMÓŻ.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Let’s grab food, I’m starving.",
+      "polish": "Wpadnijmy na coś zjeść, głodny jestem.",
+      "transliteration": "WPA dnij my na coś zJEŚĆ, GŁODny JEStem.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "You’re messing with me, right?",
+      "polish": "Żartujesz sobie ze mnie?",
+      "transliteration": "ŻAR tuj esz SO bie zE MNIE?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I tidy one thought, not everything.",
+      "polish": "Porządkuję jedną myśl, nie wszystko naraz.",
+      "transliteration": "PorzADKUJĘ jedną MYŚL, nie WSZYSTKO narAZ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I move my body, even briefly.",
+      "polish": "Ruszam ciało, choćby na chwilę.",
+      "transliteration": "RUSZAM ciaŁO, choćBY na chWILĘ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I make space for quiet now.",
+      "polish": "Robię miejsce na ciszę właśnie teraz.",
+      "transliteration": "ROBIĘ MIEJSCE na CIAszę właŚNIE TEraz.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I drink slowly, and let it land.",
+      "polish": "Piję powoli i pozwalam temu dotrzeć.",
+      "transliteration": "PIJĘ POwoLI i POZWAlaM temu dotRZEĆ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I say what I feel, kindly.",
+      "polish": "Mówię, co czuję, łagodnie.",
+      "transliteration": "MÓWIĘ, co CZUJĘ, ŁAgodnie.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "One deep breath, then I choose.",
+      "polish": "Głęboki wdech, i wybieram dalej.",
+      "transliteration": "GŁĘbOki WDECH, i WYbIERAM dalEJ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I lighten my day with music.",
+      "polish": "Rozjaśniam dzień muzyką.",
+      "transliteration": "ROzJAŚNIAM dzień MUzyKĄ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Take your time, really, no pressure.",
+      "polish": "Zrób to spokojnie, bez presji, naprawdę.",
+      "transliteration": "Zrób to spokojnie, bez presji, naprawde.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I can wait, finish your thought.",
+      "polish": "Mogę poczekać, dokończ swoją myśl.",
+      "transliteration": "Moge poczekać, dokończ swoją myśl.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "No problem, we’ll handle it calmly.",
+      "polish": "Nie ma problemu, ogarniemy to spokojnie.",
+      "transliteration": "Nie ma problemu, ogarniemy to spokojnie.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Let’s do the next part gently.",
+      "polish": "Zróbmy ten kolejny krok łagodnie.",
+      "transliteration": "Zróbmy ten kolejny krok łagodnie.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "We’re not late yet, breathe.",
+      "polish": "Nie jesteśmy jeszcze spóźnieni, oddychaj.",
+      "transliteration": "Nie jesteśmy jeszcze spóźnieni, oddychaj.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "Trust the process, it pays off.",
+      "polish": "Zaufaj procesowi, to się opłaca.",
+      "transliteration": "Zaufaj procesowi, to sie opłaca.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T06:49:36.511285"
+    },
+    {
+      "english": "I’ll stay here while you sort it.",
+      "polish": "Poczekam tu, aż to ogarniesz.",
+      "transliteration": "Poczekam tu, aż to ogarniesz.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T06:49:36.511285"
     }
   ],
-  "last_updated": "2026-12-15T11:00:48.805776"
+  "last_updated": "2026-12-16T06:49:36.511285"
 }
