@@ -30999,7 +30999,399 @@
       "transliteration": "S'vIEtuj poSTępy, nie TYLko ceLE.",
       "category": "Success",
       "generated_at": "2026-12-17T18:41:31.676764"
+    },
+    {
+      "english": "I forgive you, and I move on.",
+      "polish": "Przebaczam ci i idę dalej.",
+      "transliteration": "Przebaczam ci i idę DALEJ.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I accept it happened, without fighting.",
+      "polish": "Akceptuję, że to się wydarzyło, bez walki.",
+      "transliteration": "Akceptuję, że to się WYDARZYŁO, bez WALKI.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I choose forgiveness, not more explanations.",
+      "polish": "Wybieram przebaczenie, nie kolejne wyjaśnienia.",
+      "transliteration": "Wybieram przebaczenie, nie KOLEJNE wyjaśnienia.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I let go of the story in my head.",
+      "polish": "Puszczam historię w mojej głowie.",
+      "transliteration": "Puszczam ISTORIĘ w mojej GŁOWIE.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "We can be civil, then reassess later.",
+      "polish": "Możemy być uprzejmi, a potem wrócić do tematu.",
+      "transliteration": "Możemy być UPRZEJMI, a potem WRÓCIĆ do tematu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Thank you, I can soften now.",
+      "polish": "Dzięki, czuję że mogę złagodnieć.",
+      "transliteration": "Dzięki, czuję że mogę ZŁAGODNIEĆ.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I won’t hold this over you anymore.",
+      "polish": "Nie będę ci tego wyciągać więcej.",
+      "transliteration": "Nie będę ci tego WYCIĄGAĆ więcej.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Can I see the menu in English?",
+      "polish": "Czy mogę prosić o menu po angielsku?",
+      "transliteration": "Czy mo-GĘ pro-sić o ME-nu po AN-giel-SKU?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "What kind of bread do you serve?",
+      "polish": "Jakiego chleba Państwo podają?",
+      "transliteration": "Ja-kie-go chle-ba Pań-stwo PO-DĄ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Can I get it less salty?",
+      "polish": "Czy mogę dostać je mniej słone?",
+      "transliteration": "Czy mo-GĘ do-stać JE mniej SŁO-NE?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Do you have a daily soup special?",
+      "polish": "Czy dziś jest specjalna zupa dnia?",
+      "transliteration": "Czy DZIŚ jest spe-cjal-na ZU-PA DNIA?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Is there a wait for takeout?",
+      "polish": "Czy zamówienie na wynos trzeba długo czekać?",
+      "transliteration": "Czy za-MÓ-wie-nie na WY-NOS TRZE-ba dłu-go CZE-kać?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Could I add cheese on top?",
+      "polish": "Czy mogę dodać ser na wierzch?",
+      "transliteration": "Czy mo-GĘ DO-dać ser na WIERZCH?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Do you have unsweetened tea?",
+      "polish": "Macie Państwo niesłodzoną herbatę?",
+      "transliteration": "Ma-cie Pań-stwo nie-SŁO-dzo-ną HER-ba-tę?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Does it come gift-wrapped?",
+      "polish": "Czy to jest zapakowane na prezent?",
+      "transliteration": "Czy to jest zaPAko-wane na pre-zent?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Can I see the receipt details?",
+      "polish": "Czy mogę zobaczyć szczegóły na paragonie?",
+      "transliteration": "Czy mo-gę zo-baczyć szcze-gó-ły na pa-ra-go-nie?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "What price is it after tax?",
+      "polish": "Jaka jest cena z podatkiem?",
+      "transliteration": "Ja-ka jest ce-na z po-dat-kiem?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Is there a price for online order?",
+      "polish": "Czy online jest inna cena?",
+      "transliteration": "Czy on-li-ne jest inna ce-na?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Can I reserve it for today?",
+      "polish": "Czy mogę to zarezerwować na dziś?",
+      "transliteration": "Czy mo-gę to za-re-zer-wować na dziś?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Do you accept returns with a receipt?",
+      "polish": "Czy zwroty przyjmujecie z paragonem?",
+      "transliteration": "Czy zwo-ty przyj-mu-je-cie z pa-ra-go-nem?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Is there a loyalty points program?",
+      "polish": "Czy macie program punktów lojalnościowych?",
+      "transliteration": "Czy ma-cie pro-gram punk-tów lo-jal-no-ścio-wych?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Let s check dependencies first, ok?",
+      "polish": "Sprawdźmy najpierw zależności, dobrze?",
+      "transliteration": "Sprawdźmy NAJPIERW zależności, dobrze?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "What s our biggest constraint right now?",
+      "polish": "Jaka jest teraz nasza największa przeszkoda?",
+      "transliteration": "JAKA jest teraz NASZA największa przeszkoda?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Should we plan for travel time too?",
+      "polish": "Uwzględnimy też czas dojazdu, tak?",
+      "transliteration": "Uwzględnimy też CZAS dojazdu, tak?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Let s map dates to deliverables.",
+      "polish": "Powiążmy terminy z gotowymi rezultatami.",
+      "transliteration": "Powiążmy TERMINY z gotowymi REZULTATAMI.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Can we align expectations for quality?",
+      "polish": "Ustalmy też, jaki poziom jakości jest oczekiwany.",
+      "transliteration": "UstalMY też, JAKI poziom JAKOŚCI jest oczekiwany.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "What s the fastest path to a win?",
+      "polish": "Jaka jest najszybsza droga do małego zwycięstwa?",
+      "transliteration": "JAKA jest NAJSZYBSZA droga do małego ZWYCIĘSTWA?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "We ll write a simple plan of attack.",
+      "polish": "Spiszmy prosty plan działania.",
+      "transliteration": "SpiszMY PROSTY plan działania.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Do I need a reservation to check in?",
+      "polish": "Czy muszę mieć rezerwację, żeby się zameldować?",
+      "transliteration": "Czy MUSZĘ mieć rezerWACJĘ, ŻEBY się zamELdować?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Is breakfast included in my rate?",
+      "polish": "Czy śniadanie jest w cenie pokoju?",
+      "transliteration": "Czy ŚNIADANIE jest w CEnie POkoju?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Can I get an invoice for my stay?",
+      "polish": "Czy mogę dostać fakturę za mój pobyt?",
+      "transliteration": "Czy moGĘ dostać fakTURĘ za mój poBYT?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "What time is check-in, exactly?",
+      "polish": "O której jest zameldowanie, dokładnie?",
+      "transliteration": "O któReJ jest zaMELdoWANIE, doKŁADNIE?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Do you have rooms on upper floors?",
+      "polish": "Czy macie pokoje na wyższych piętrach?",
+      "transliteration": "Czy MAĆIE poKOJE na WYŻSZYCH PIĘtrach?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Do you have elevators, or just stairs?",
+      "polish": "Czy jest winda, czy tylko schody?",
+      "transliteration": "Czy jest VINda, czy TYLko schoDY?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Is there a parking garage available?",
+      "polish": "Czy macie garaż dla gości?",
+      "transliteration": "Czy MAĆIE GAraż dla GOhści?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I choose action over worry",
+      "polish": "Wybieram działanie zamiast martwienia się.",
+      "transliteration": "Vyboram DZIAŁANIE zamiast MARTWIENIA się.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I keep promises to myself",
+      "polish": "Dotrzymuję obietnic samej sobie.",
+      "transliteration": "DOTRZYMUJĘ obietnic SAMEmu sobie.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I’m not waiting for energy",
+      "polish": "Nie czekam na energię, ruszam teraz.",
+      "transliteration": "Nie CZEkaM na ENERGIA, RUSZAm TERaz.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "My confidence grows with practice",
+      "polish": "Moja pewność rośnie dzięki praktyce.",
+      "transliteration": "MOJA PEWNOŚĆ rośnie DZIĘKI PRAKTYce.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I do one step, then another",
+      "polish": "Robię jeden krok, potem następny.",
+      "transliteration": "ROBIE JEDEN KROK, potem NAStępny.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I make it my habit today",
+      "polish": "Dzisiaj robię z tego nawyk.",
+      "transliteration": "DZISIAJ robie z tego NAWYK.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I stay curious, not harsh",
+      "polish": "Będę ciekawski, nie surowy.",
+      "transliteration": "BĘDE CIEKAWski, nie SUROWy.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I don’t fold under pressure.",
+      "polish": "Nie zginam się pod presją.",
+      "transliteration": "Nie ZGInam się pod PRESją.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I choose calm, even when it’s messy.",
+      "polish": "Wybieram spokój, nawet gdy jest bałagan.",
+      "transliteration": "vyBYErzam spoKÓJ, nawet gdy jest BAłagan.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I stay kind, without sacrificing myself.",
+      "polish": "Jestem życzliwa, nie rezygnując z siebie.",
+      "transliteration": "Jestem ŻYczliwa, nie reZYGNIąc z SIEbie.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I speak up before I shut down.",
+      "polish": "Mówię, zanim się wyłączę.",
+      "transliteration": "MÓwią, ZANim się wyŁĄczę.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I face it, one tough moment at a time.",
+      "polish": "Biorę to na siebie, po jednej trudnej chwili.",
+      "transliteration": "BIORe to na SIEbie, po JEDnej TRudnej CHWiIi.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I can be afraid and still move.",
+      "polish": "Mogę się bać i ruszyć dalej.",
+      "transliteration": "MOgę się BAĆ i RUShyć daLEj.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "I keep my standards, no matter what.",
+      "polish": "Trzymam swoje standardy, niezależnie od tego.",
+      "transliteration": "TRZYmam swoje stanDArdy, nieZAleżnie od TEgo.",
+      "category": "Strength",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Pause, then ask what I need.",
+      "polish": "Zrób pauzę, a potem zapytaj, czego tak naprawdę potrzebujesz.",
+      "transliteration": "Zrób pa-u-zę, a po-tem za-pytaj, cze-go tak na-praw-dę po-trze-bu-jesz.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Not every thought deserves your action.",
+      "polish": "Nie każda myśl ma trafiać w czyn, najpierw ją sprawdź.",
+      "transliteration": "Nie każ-da myśl ma tra-fi-ać w czyn, naj-pierw ją sprawdź.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Keep your promises, even small ones.",
+      "polish": "Dotrzymuj obietnic, nawet tych drobnych.",
+      "transliteration": "Dotrzy-mu-j obiet-nic, na-wet tych drob-nych.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Choose learning over proving yourself.",
+      "polish": "Wybieraj rozwój zamiast udowadniania sobie i innym.",
+      "transliteration": "Wybieraj roz-wój za-miast u-do-wad-nia-nia so-bie i in-nym.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "When unsure, slow down your plan.",
+      "polish": "Jeśli nie jesteś pewny, zwolnij decyzję, daj sobie dzień.",
+      "transliteration": "Je-śli nie je-steś pew-ny, zwol-nij de-cy-zję, daj so-bie dzień.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Your schedule should serve your life.",
+      "polish": "Ustal priorytety tak, by czas pracował dla ciebie, nie przeciwko.",
+      "transliteration": "U-stal prio-ry-te-ty tak, by czas pra-cow-ał dla cie-bie, nie prze-ciw-ko.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Let gratitude change the way you see.",
+      "polish": "Wdzięczność potrafi zmienić perspektywę, spróbuj dziś.",
+      "transliteration": "Wdzięcz-ność po-traf-i zmie-nić per-spek-ty-wę, spróbuj dziś.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-18T18:25:47.586600"
     }
   ],
-  "last_updated": "2026-12-17T18:41:31.676764"
+  "last_updated": "2026-12-18T18:25:47.586600"
 }
