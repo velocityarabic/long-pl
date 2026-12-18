@@ -31391,7 +31391,399 @@
       "transliteration": "Wdzięcz-ność po-traf-i zmie-nić per-spek-ty-wę, spróbuj dziś.",
       "category": "Wisdom",
       "generated_at": "2026-12-18T18:25:47.586600"
+    },
+    {
+      "english": "Thank you for the gentle push.",
+      "polish": "Dziękuję ci za delikatne wsparcie.",
+      "transliteration": "Dziękuję ci za deliKatne wsparcie.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I’m grateful you didn’t give up.",
+      "polish": "Jest mi wdzięcznie, że nie odpuściłeś.",
+      "transliteration": "Jest mi wdzięcznie, że nie odpuściłeś.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Thanks for helping me regroup.",
+      "polish": "Dziękuję, że pomogłeś mi się otrząsnąć.",
+      "transliteration": "Dziękuję, że pomoGłeś mi się otrząsnąć.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Your calm words saved the day.",
+      "polish": "Twoje spokojne słowa uratowały mój dzień.",
+      "transliteration": "Twoje SPoKoJne słowa uraTOWAły mój dzień.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Thank you for standing by me, quietly.",
+      "polish": "Dziękuję, że trwasz przy mnie, cicho.",
+      "transliteration": "Dziękuję, że trwasz pRZY mnie, cicho.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I appreciate your honest timing, too.",
+      "polish": "Doceniam też twoje wyczucie czasu.",
+      "transliteration": "Doceniam też twoje WYczuCIE czasu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Thanks for making space for my ideas.",
+      "polish": "Dziękuję za to, że uważnie słuchasz moich pomysłów.",
+      "transliteration": "Dziękuję za to, że uważnie SŁUchasz moich pomysłów.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I can call in ten minutes.",
+      "polish": "Mogę zadzwonić za dziesięć minut.",
+      "transliteration": "Moge zadzwonic ZA dziesiec minut.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Sorry, I'm at a meeting.",
+      "polish": "Przepraszam, jestem na spotkaniu.",
+      "transliteration": "Przepraszam, jestem na spotkaniu.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Can you call back when free?",
+      "polish": "Możesz oddzwonić, kiedy będziesz wolny?",
+      "transliteration": "Mozesz oddzwonic, KIEDY bedziesz wolny?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I sent a voice note, listen.",
+      "polish": "Wysłałem notatkę głosową, posłuchaj.",
+      "transliteration": "Wyslalem notatke GLOSOWA, posluchaj.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Please confirm you received this.",
+      "polish": "Potwierdź proszę, że to dostałeś.",
+      "transliteration": "Potwierdz prosze, zE to dostales.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I need your bank details by message.",
+      "polish": "Potrzebuję twoich danych do przelewu wiadomością.",
+      "transliteration": "Potrzebuje twoich danych do PRZELEWU wiadomoscia.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Can we reschedule for tomorrow?",
+      "polish": "Czy możemy przełożyć to na jutro?",
+      "transliteration": "Czy mozemy przełozyc to na JUTRO?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I paint tiny details after work.",
+      "polish": "Maluję małe detale po pracy,",
+      "transliteration": "MalUJe małe detale po praCy,",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I make tea, then I read poetry.",
+      "polish": "Parzę herbatę i czytam poezję.",
+      "transliteration": "ParZĘ heRBaTę i czyTam PO-ezję.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I go for a long bike ride.",
+      "polish": "Jadę rowerem na dłuższą przejażdżkę,",
+      "transliteration": "JaDZĘ roWErEm na dłuŻszą prze-jaŻDKĘ,",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I cook new spices, just for fun.",
+      "polish": "Testuję nowe przyprawy, po prostu dla frajdy.",
+      "transliteration": "TE-stuJĘ NOWe priPRA-wy, po proStu dLA frajDY.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I try escape rooms with my friends.",
+      "polish": "Odwiedzam pokoje zagadek z przyjaciółmi.",
+      "transliteration": "Od-wieDŻAM PO-koje za-GAD-ek z pri-JA-ciół-mi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I play chess online, quick and focused.",
+      "polish": "Gram w szachy online, szybko i z głową.",
+      "transliteration": "GRAM v szaCHy on-LAjn, SZYbko i z GO-wą.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I learn Polish through podcasts while walking.",
+      "polish": "Słucham podcastów po polsku w drodze.",
+      "transliteration": "Słu-CHAM pod-KAS-tów po POL-sku v droDZE.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I join the blessing at church.",
+      "polish": "Dołączam do błogosławieństwa w kościele.",
+      "transliteration": "dOlaczam do błogosławieństwa w koŚciele",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "We make space for holy days together.",
+      "polish": "Robimy miejsce w kalendarzu na święta razem.",
+      "transliteration": "robimy mieJsce w kalendaRzu na Święta razem",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Tonight, I hear folk legends nearby.",
+      "polish": "Dzisiaj wieczorem słyszę lokalne legendy ludowe.",
+      "transliteration": "dzIśiaj wieczOrem słySZę lokAlne lEgendy luDowe",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "They teach me the right wedding toast.",
+      "polish": "Uczą mnie, jak dobrze wznieść toast na weselu.",
+      "transliteration": "uCZą mnie, jak doBrze wznieŚć toast na weSelu",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I’m invited to try a folk craft lesson.",
+      "polish": "Zaproponowano mi spróbować warsztatów rękodzielniczych.",
+      "transliteration": "zaproponowano mi spróbOWać warSztałów rękodzielniczych",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "We share Christmas Eve tradition, softly.",
+      "polish": "Dzielimy się tradycją wigilijną, spokojnie.",
+      "transliteration": "dzieliMy się tradyCją wiGiLijną, spokojnie",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I notice everyone says thanks before leaving.",
+      "polish": "Widzę, że wszyscy dziękują przed wyjściem.",
+      "transliteration": "wiDZę, że wszyscy dzieKUją przed wyjŚciem",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Start small, then celebrate progress.",
+      "polish": "Zacznij małe, a potem świętuj postępy.",
+      "transliteration": "ZACZNij małe, a potem SZIĘTuj POSTĘPy.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Write down, what matters most.",
+      "polish": "Zapisz, co naprawdę ma dziś znaczenie.",
+      "transliteration": "ZAPISZ, co napRAwdę ma DZIŚ znaCZE NIE.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Do it badly first, then improve.",
+      "polish": "Zrób to najpierw niedoskonale, potem ulepsz.",
+      "transliteration": "ZRÓb to NAjpierw nieDO SKO nale, po TEM uLEPSZ.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Replace shame with kinder self-talk.",
+      "polish": "Zamień wstyd na życzliwy komentarz do siebie.",
+      "transliteration": "zaMIEN wstyd na ŻYczliwy koMENtarz do SIebie.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Choose one thing to finish.",
+      "polish": "Wybierz jedną rzecz do domknięcia i zrób.",
+      "transliteration": "WYBIERZ jeDNĄ RZECZ do domKNIęcia i ZROB.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "When stuck, change your environment.",
+      "polish": "Gdy utkniesz, zmień miejsce i wróć do zadania.",
+      "transliteration": "Gdy UTkniesz, zmień MIEjsce i WRÓĆ do zaDA NIA.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Ask, what would calm me down?",
+      "polish": "Zapytaj siebie, co mnie uspokoi od razu.",
+      "transliteration": "ZA pyTAJ sieBIE, co mnie usPOKo i od RAzu.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I celebrate tiny wins today, too",
+      "polish": "Dzisiaj też świętuję małe wygrane",
+      "transliteration": "Dzisiaj TEEŻ świętuję MAŁE wygrane",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I break the task into steps",
+      "polish": "Rozbijam to na małe kroki, krok po kroku",
+      "transliteration": "Rozbijam TO na MAŁE kroki, KROK po KROKU",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I choose effort, not perfect vibes",
+      "polish": "Wybieram wysiłek zamiast idealnego nastroju",
+      "transliteration": "Wybieram WYSIŁEK zamiast IDEALNEGO nastroju",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I make room for rest guilt-free",
+      "polish": "Robię miejsce na odpoczynek bez winy",
+      "transliteration": "ROBIĘ miejsce na ODPOCZYNEK bez WINY",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I grow by asking what I need",
+      "polish": "Pytam siebie, czego tak naprawdę potrzebuję",
+      "transliteration": "PYtam SIEBIE, czego TAK NAPRAWDĘ potrzebuję",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I learn in public, calmly",
+      "polish": "Uczę się na głos, spokojnie i szczerze",
+      "transliteration": "Uczę się NA GŁOS, spokojnie i SZCZERZE",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I turn setbacks into information",
+      "polish": "Traktuję porażki jak informacje, nie wyroki",
+      "transliteration": "TRAKTUJĘ porażki JAK informacje, nie WYROKI",
+      "category": "Growth",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Joy is in a fresh page",
+      "polish": "Radość jest na świeżej kartce",
+      "transliteration": "RadOŚĆ jest na ŚWIEŻEj kartce",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Joy comes when I step outside",
+      "polish": "Radość przychodzi, gdy wychodzę na zewnątrz",
+      "transliteration": "RadOŚĆ prihoDZI, gdy vyHODZĘ na zewNĄTrz",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I hear joy in street footsteps",
+      "polish": "Słyszę radość w krokach na ulicy",
+      "transliteration": "SŁySHĘ radOŚĆ v kroKACH na uLIcy",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Joy shows up in my laundry rhythm",
+      "polish": "Radość pojawia się w rytmie prania",
+      "transliteration": "RadOŚĆ pojAVIA się v RYtmie prania",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "I let joy ride with my train",
+      "polish": "Pozwalam radości jechać ze mną pociągiem",
+      "transliteration": "PozVAlam radOŚŚCi jeCHać ze mną pOCIĄgiem",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "A good smell instantly lifts my joy",
+      "polish": "Dobry zapach od razu podnosi moją radość",
+      "transliteration": "DObry zaPACH od raZU podnosi MOją radOŚĆ",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Joy sparks when I make eye contact",
+      "polish": "Radość rozbłyska, gdy uśmiecham się do ludzi",
+      "transliteration": "RadOŚĆ rozBŁYska, gdy uŚMIECHam się do LUdzi",
+      "category": "Joy",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Can you send the meeting link?",
+      "polish": "Możesz wysłać link do spotkania?",
+      "transliteration": "MO-zesz WY-slac link do SPO-tka-ni-a?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "What time does this start?",
+      "polish": "O której zaczynamy?",
+      "transliteration": "O któ-rej ZA-czy-na-my?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Do we have enough resources?",
+      "polish": "Mamy wystarczające zasoby?",
+      "transliteration": "MA-my WY-star-cza-ją-ce ZA-so-by?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Please book a room for us.",
+      "polish": "Proszę zarezerwować salę dla nas.",
+      "transliteration": "PRO-szę za-re-zer-wowac SA-lę dla NAS.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Where do I upload files here?",
+      "polish": "Gdzie mam tu wgrywać pliki?",
+      "transliteration": "GDZE mam TU wgry-wac PLI-ki?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Could you update me on progress?",
+      "polish": "Daj mi znać, jak idzie postęp.",
+      "transliteration": "DAJ mi ZNAĆ, jak IDE po-STEP.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:52:25.259980"
+    },
+    {
+      "english": "Let s discuss risks quickly.",
+      "polish": "Szybko przejrzyjmy ryzyka.",
+      "transliteration": "SY-bko przej-RZI-my RY-zy-ka.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-18T22:52:25.259980"
     }
   ],
-  "last_updated": "2026-12-18T18:25:47.586600"
+  "last_updated": "2026-12-18T22:52:25.259980"
 }
