@@ -32567,7 +32567,399 @@
       "transliteration": "Jest MI nie-swo-jo, więc pytam JEDNO, KONKRETNIE.",
       "category": "Feelings & Emotions",
       "generated_at": "2026-12-20T17:57:54.490451"
+    },
+    {
+      "english": "Call an ambulance, I’m not okay.",
+      "polish": "Zadzwoń po karetkę, nie czuję się dobrze.",
+      "transliteration": "dzadzwoń po karetkę, nie czuję się dobrze",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I’m having chest pain, it scares me.",
+      "polish": "Mam ból w klatce piersiowej, bardzo się boję.",
+      "transliteration": "mam ból w klatce piersiowej, barDZO się boję",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "My heart is racing, please help.",
+      "polish": "Moje serce bije zbyt szybko, proszę pomóż.",
+      "transliteration": "moje serce bije zbyt SZyBKo, proszę pomóż",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I feel pressure in my chest.",
+      "polish": "Czuję ucisk w klatce piersiowej.",
+      "transliteration": "czuJĘ ucisk w klatce piersiowej",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I have severe shortness of breath.",
+      "polish": "Mam bardzo ciężką duszność.",
+      "transliteration": "mam barDZOO ciężką duszność",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I can’t stay awake, I’m getting worse.",
+      "polish": "Nie mogę się utrzymać na nogach, pogarsza się.",
+      "transliteration": "nie mogę się utrzymać na nogach, pogARsza się",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I cut my finger, it won’t stop.",
+      "polish": "Przeciąłem palec, a krwawienie nie ustaje.",
+      "transliteration": "prze-ciA-łem palec, a krwawienie nie usTAje",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "How do I start the treadmill?",
+      "polish": "Jak mam uruchomić bieżnię?",
+      "transliteration": "Jak mam uruchomić BIEŹNIĘ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Can you check my posture, please?",
+      "polish": "Możesz sprawdzić moją postawę, proszę?",
+      "transliteration": "Możesz sprawdzić MOJĄ POSTAWĘ, proszę?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I need a slower recovery pace.",
+      "polish": "Potrzebuję wolniejszego tempa na regenerację.",
+      "transliteration": "Potrzebuję WOLNIEJSZEGO TEMPA na REGENERACJĘ.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "What should I do for cooldown?",
+      "polish": "Co mam robić na schłodzenie?",
+      "transliteration": "CO mam robić na SCHŁODZENIE?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Is it safe to train today?",
+      "polish": "Czy dzisiaj mogę bezpiecznie trenować?",
+      "transliteration": "Czy DZISIAJ mogę BEZPIECZNIE trenować?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "My knee feels weird during lunges.",
+      "polish": "Kolano dziwnie czuje się podczas wykroków.",
+      "transliteration": "KOLANO dziwnie czuje się PODCZAS WYKROKÓW.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Where are the jump ropes stored?",
+      "polish": "Gdzie są przechowywane skakanki?",
+      "transliteration": "Gdzie są PRZECHOWYWANE SKAKANKI?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "How do I get to the hospital?",
+      "polish": "Jak dojechać do szpitala?",
+      "transliteration": "Jak doJEchać do szpitala?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Is there a metro station nearby?",
+      "polish": "Czy w pobliżu jest stacja metra?",
+      "transliteration": "Czy v PObliżu jest STAcja METra?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Which way is the train station?",
+      "polish": "Gdzie jest dworzec kolejowy?",
+      "transliteration": "Gdzie jest dWOrzec koleJOwy?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "How can I reach the airport?",
+      "polish": "Jak dojechać na lotnisko?",
+      "transliteration": "Jak doJEchać na lotniSKO?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Can I walk to the museum from here?",
+      "polish": "Czy mogę dojść do muzeum pieszo stąd?",
+      "transliteration": "Czy MOgę dojść do MUZeum pieszo stąd?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "What bus goes to the airport?",
+      "polish": "Jaki autobus jedzie na lotnisko?",
+      "transliteration": "JAki auTObus jedzie na lotniSKO?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Where do I change for tram line?",
+      "polish": "Gdzie przesiadam się na tramwaj?",
+      "transliteration": "Gdzie przeSIadam się na TRAMwaj?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I keep a small idea journal.",
+      "polish": "Vedeme si mały dziennik pomysłów.",
+      "transliteration": "Vede me si ma-ły dziennik pomi-so w.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I text one person, share an idea.",
+      "polish": "Wysyłam do kogoś wiadomość, dzielę się pomysłem.",
+      "transliteration": "Vy-sy-lam do ko-goś wia-do-mość, dzhye-lm si po-mys-wem.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I turn off noise, then listen inward.",
+      "polish": "Wyłączam hałas, i słucham siebie.",
+      "transliteration": "Vy-vłą-czam chałas, i słu-cham sie-bie.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I walk out, just to think.",
+      "polish": "Wychodzę na spacer, żeby po prostu myśleć.",
+      "transliteration": "Vy-ho-dzę na spa-cer, żeby po prostu mysl-eć.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I sketch badly for ten minutes.",
+      "polish": "Rysuję brzydko przez dziesięć minut.",
+      "transliteration": "Rysy-u-ye brzyd-ko przez dzye-sięć mi-nut.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I ask, what if this is exciting?",
+      "polish": "Pytam siebie, co jeśli to jest ekscytujące?",
+      "transliteration": "Py-tam sie-bie, co jes-li to jes- t eks-cy-tu-yu-tshe.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I read one paragraph, then summarize aloud.",
+      "polish": "Czytam jeden akapit, potem streszczam na głos.",
+      "transliteration": "Chy-tam je-den a-ka-pit, po-tem stresz-czam na głos.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Before I speak, I breathe.",
+      "polish": "Zanim zacznę mówić, biorę oddech.",
+      "transliteration": "Zanim zacznę MÓWIĆ, biorę oddech.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I straighten up, then relax.",
+      "polish": "Prostuję się, a potem rozluźniam.",
+      "transliteration": "ProSTUJĘ się, a potem ROZluźniam.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I let my shoulders rest.",
+      "polish": "Zostawiam ramiona w spokoju.",
+      "transliteration": "ZostaWiam RAmiona w SPOKOJU.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Pause, look ahead, proceed calmly.",
+      "polish": "Zatrzymaj się, popatrz przed siebie i idź spokojnie.",
+      "transliteration": "ZaTRZYmaj się, popatrz przed SIebie i idź spoKOJNIE.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I choose one calm focus now.",
+      "polish": "Wybieram teraz jeden spokojny punkt skupienia.",
+      "transliteration": "WybIEram teraz jeDEN spoKOJny punkt SKUPienia.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Slow my hands, slow my day.",
+      "polish": "Zwolnij dłonie, zwolnij cały dzień.",
+      "transliteration": "ZwoLNIj dłonie, zwoLNIj CAły dzień.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I ground down before I decide.",
+      "polish": "Uziemiam się, zanim podejmę decyzję.",
+      "transliteration": "UzieMiam się, zanim podeJMĘ deCYZję.",
+      "category": "Balance",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Gratitude makes my morning softer.",
+      "polish": "Wdzięczność zmiękcza mój poranek.",
+      "transliteration": "WDZIĘCZNOŚĆ ZMIECZZA mój poranek",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I stop scrolling, and breathe.",
+      "polish": "Odsuwam telefon i biorę oddech.",
+      "transliteration": "ODSuwam TELEFON i BIORĘ odDECH",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I water my plants, and smile.",
+      "polish": "Podlewam rośliny i się uśmiecham.",
+      "transliteration": "PODLEWAM ROŚLINY i SIĘ uśMIEcham",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "A clean sink feels like relief.",
+      "polish": "Czysty zlew przynosi ulgę.",
+      "transliteration": "CZYSty ZLEW przynosi ULGĘ",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I choose one deep, honest task.",
+      "polish": "Wybieram jedną ważną rzecz do zrobienia.",
+      "transliteration": "wyBIERAM jeDNĄ ważNĄ RZECZ do ZROBIENIA",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "My heart warms when I listen.",
+      "polish": "Serce mi się ogrzewa, gdy słucham.",
+      "transliteration": "SERce mi SIĘ ogrZEWA, gdy SŁUcham",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I savor coffee, no need to rush.",
+      "polish": "Smakuję kawę, bez pośpiechu.",
+      "transliteration": "sMAKUJĘ kaWĘ, BEZ poŚPIECHU",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I’m on the same page here.",
+      "polish": "Jestem tu w tym samym kierunku.",
+      "transliteration": "YaSTEM tu w tym SAMYM kierunku.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I agree, and here’s the reason.",
+      "polish": "Zgadzam się, i chodzi o to, że to działa.",
+      "transliteration": "ZGADZAM się, i chodzi o TO, że TO działa.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Exactly, that’s what I meant.",
+      "polish": "Dokładnie, o to mi chodziło.",
+      "transliteration": "dokładnie, O to mi CHOdziło.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "You convinced me, honestly.",
+      "polish": "Przekonałeś mnie, szczerze mówiąc.",
+      "transliteration": "przekonaŁEŚ mnie, SZCZERZE mówiąc.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I think you’re right about that.",
+      "polish": "Myślę, że masz rację w tej sprawie.",
+      "transliteration": "myślę, że masz RAcję w tej SPRAWie.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Fair point, I’ll consider it.",
+      "polish": "Mądry punkt, wezmę to pod uwagę.",
+      "transliteration": "mądry PUNKT, wezmę to pod UWA Gę.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Let’s not overthink it.",
+      "polish": "Nie ma co tego komplikować.",
+      "transliteration": "nie ma co teGO KOMPLIKować.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Start with curiosity, not with answers.",
+      "polish": "Zacznij od ciekawości, nie od odpowiedzi.",
+      "transliteration": "Zacznij od ciekawości, nie od odpowiedzi.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Steal a detail, then make it yours.",
+      "polish": "Ukra_dnij drobiazg, a potem zrób go swoim.",
+      "transliteration": "Ukradnij drobiazg, a potem zrób go swoim.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Ask, what else could this mean?",
+      "polish": "Zapytaj, co jeszcze może to znaczyć.",
+      "transliteration": "Zapytaj, co jeszcze może to znaczyć.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Turn everyday boredom into a challenge.",
+      "polish": "Zamień codzienną nudę w wyzwanie.",
+      "transliteration": "Zamień codzienną nudę w wyzwanie.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Create a tiny rule for your day.",
+      "polish": "Ustal malutką zasadę na dziś i trzymaj się jej.",
+      "transliteration": "Ustal malutką zasadę na dziś i trzymaj się jej.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Use mistakes as clues, not setbacks.",
+      "polish": "Traktuj błędy jak wskazówki, nie jak porażki.",
+      "transliteration": "Traktuj błędy jak wskazówki, nie jak porażki.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "Make it simpler, but keep it bold.",
+      "polish": "Uprość to, ale zostaw odwagę.",
+      "transliteration": "Uprość to, ale zostaw odwagę.",
+      "category": "Creativity",
+      "generated_at": "2026-12-21T21:52:42.872510"
     }
   ],
-  "last_updated": "2026-12-20T17:57:54.490451"
+  "last_updated": "2026-12-21T21:52:42.872510"
 }
