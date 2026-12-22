@@ -32959,7 +32959,399 @@
       "transliteration": "Uprość to, ale zostaw odwagę.",
       "category": "Creativity",
       "generated_at": "2026-12-21T21:52:42.872510"
+    },
+    {
+      "english": "I notice one good thing today.",
+      "polish": "Zauważam dziś jedną dobrą rzecz.",
+      "transliteration": "zau-WAa-ZAm DZIŚ JE-dnę DO-brą rzecz.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I unclench my jaw, soften my day.",
+      "polish": "Rozluźniam szczękę, zmiękczam cały dzień.",
+      "transliteration": "roz-LUŹ-ni-am SCHę-kę, zmiEK-CZAM Ca-ły dzień.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I drink water like it matters.",
+      "polish": "Piję wodę, bo ma znaczenie.",
+      "transliteration": "PI-ję WO-dę, bo ma zNA-cze-nie.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I take a kindness pause, now.",
+      "polish": "Robię przerwę na życzliwość, teraz.",
+      "transliteration": "ro-bię przeRWę na Yich-LI-wOść, TE-raz.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I let my worries be small.",
+      "polish": "Pozwalam, by moje troski były małe.",
+      "transliteration": "poZWAlam, by MO-je TRO-ski BY-ły MA-łe.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I say yes to one healthy habit.",
+      "polish": "Mówię tak jednej zdrowej rzeczy.",
+      "transliteration": "MU-wię tak JE-dnej zdro-wei RZę- czy.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I thank my body for getting me here.",
+      "polish": "Dziękuję mojemu ciału, że mnie niesie.",
+      "transliteration": "dzię-KU-ję mo-je-MU CI-ału, że mnie NIE-sie.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I miss you, let’s talk tonight.",
+      "polish": "Tęsknię za tobą, porozmawiajmy dziś wieczorem.",
+      "transliteration": "TESKNIĘ Z TOBĄ, porozmawiajmy dzIS wieczorem.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Can you come home early today?",
+      "polish": "Możesz wrócić dziś wcześniej do domu?",
+      "transliteration": "MOżesz WRÓCIĆ dziś WCZEŚNIEJ do domu?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Dinner’s ready, come and sit.",
+      "polish": "Kolacja gotowa, chodźcie do stołu.",
+      "transliteration": "KO-lacja goTOWA, chodźcie do STOłu.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "We’re celebrating Mom’s birthday this weekend.",
+      "polish": "W ten weekend obchodzimy urodziny mamy.",
+      "transliteration": "W TEN weekend obCHODZIMY uroDZINY maMY.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Dad, can I borrow your car today?",
+      "polish": "Tato, mogę dziś pożyczyć twoje auto?",
+      "transliteration": "TAto, MO-gę dziś poŻY-CZYĆ twoJE auTO?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "The kids helped me clean up.",
+      "polish": "Dzieci mi pomagały posprzątać.",
+      "transliteration": "DZIE-ci mi po-MA-gały poSPRĄ-tać.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "House keys are in my pocket.",
+      "polish": "Klucze do domu mam w kieszeni.",
+      "transliteration": "KLUcze do DOmu mam w KIE-szeni.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Excuse me, may I join you?",
+      "polish": "Przepraszam, czy mogę dołączyć do was?",
+      "transliteration": "Przepraszam, czy mogę doŁĄCZYĆ do was?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Hello! I’m Alex, what’s your name?",
+      "polish": "Dzień dobry! Jestem Alex, jak masz na imię?",
+      "transliteration": "Dzień dobry! Jestem Alex, jak maSZ na IMIĘ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Are you waiting for someone, too?",
+      "polish": "Też czekasz na kogoś?",
+      "transliteration": "Też CZEKasz na KOGOŚ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "What brings you here tonight?",
+      "polish": "Co cię dziś tu sprowadza?",
+      "transliteration": "Co cię DZIŚ tu sprowaDZA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "How long have you been coming here?",
+      "polish": "Od jak dawna tu przychodzisz?",
+      "transliteration": "Od jaK DAWNA tu PRYCHODZISZ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Do you know where the coffee is?",
+      "polish": "Wiesz, gdzie jest kawa?",
+      "transliteration": "Wiesz, gdzie jest KAwa?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Should we start now, or wait?",
+      "polish": "Czy mamy zacząć teraz, czy poczekać?",
+      "transliteration": "Czy maMY zaCZAĆ teRAZ, czy poCZEkać?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "You keep me laughing at life.",
+      "polish": "Dajes mi śmiech, gdy życie się sypie.",
+      "transliteration": "Dajes mi SHMiech, gdy ZYcie sie sypie.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "We choose each other, daily.",
+      "polish": "Codziennie wybieramy siebie nawzajem.",
+      "transliteration": "Codziennie WYbieramy sieBIE nawzajem.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "You answer, even when busy.",
+      "polish": "Odpowiadasz, nawet gdy masz pełne ręce pracy.",
+      "transliteration": "OdpoWIadasz, nawet gdy MASZ pelNE REC e pracy.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I feel safe with your silence.",
+      "polish": "Przy twojej ciszy czuję się bezpiecznie.",
+      "transliteration": "Przy twoJEJ CISZY czuJE sie bezPIecznie.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "You celebrate my courage, not just wins.",
+      "polish": "Doceniasz moje odwagę, nie tylko zwycięstwa.",
+      "transliteration": "DoceNIasz moje odWAge, nie tylKO zwyciesTWA.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "You remember the little stuff too.",
+      "polish": "Pamiętasz też te drobne rzeczy o mnie.",
+      "transliteration": "PamieTASZ tez te droBne rzeczy o mnie.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "You text first when I disappear.",
+      "polish": "Piszesz pierwszy, gdy znika mnie w twojej głowie.",
+      "transliteration": "PiSzesz PERWsi, gdy ZNIKA mnie w twoJEJ glowIE.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I do this to reduce friction.",
+      "polish": "Robię to, żeby było mniej tarcia.",
+      "transliteration": "RO-biE-to, ŻE-by BY-ło MNIEJ TAR-cia.",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Let’s pick a concrete purpose today.",
+      "polish": "Wybierzmy dziś konkretny cel.",
+      "transliteration": "WY-bieRzmy DZIŚ KON-kreTny CEL.",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I want my time to feel well spent.",
+      "polish": "Chcę, żeby mój czas był dobrze wykorzystany.",
+      "transliteration": "CHCĘ, ŻE-by mój CZAS BYŁ DO-brze WY-korzySTaNY.",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "This is my focus for the week.",
+      "polish": "To jest mój cel na ten tydzień.",
+      "transliteration": "TO jest MÓJ CEL na TEN TY-Dzień.",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I’m choosing this to feel proud later.",
+      "polish": "Wybieram to, żebym później czuł dumę.",
+      "transliteration": "wy-bieRAM TO, żeBYM PÓŹ-niej CZUŁ dumę.",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I want less chaos, more direction.",
+      "polish": "Chcę mniej chaosu, więcej kierunku.",
+      "transliteration": "CHCĘ MNIEJ CHA-OS-u, wię-ceJ KI-e-run-ku.",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "What’s the point, in plain terms?",
+      "polish": "Jaki jest sens, prosto mówiąc?",
+      "transliteration": "JAKi jest SENS, pro-STO mó-wiĄC?",
+      "category": "Purpose",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I appreciate your quick support today.",
+      "polish": "Dziękuję za twoją szybką pomoc dzisiaj.",
+      "transliteration": "Dziekuje za twoja SZYBka pomo c DZI Siaj.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "You didn’t judge me, and I noticed.",
+      "polish": "Nie oceniłaś mnie, i to czułam.",
+      "transliteration": "Nie oceNIłaś mnie, i to CZUłam.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Your help felt effortless for me.",
+      "polish": "Twoja pomoc była dla mnie taka lekka.",
+      "transliteration": "Twoja pomo c była dla mnie taKA LEKka.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "You made space for my questions.",
+      "polish": "Dałaś mi miejsce na moje pytania.",
+      "transliteration": "Dalaś mi MIEJSce na moje PYta nia.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Thanks for checking in again, truly.",
+      "polish": "Dziękuję, że znów do mnie wróciłaś.",
+      "transliteration": "Dziekuje, ze ZNÓW do mnie vRU-ciłaś.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I felt safe with your honest words.",
+      "polish": "Czułam się bezpiecznie z twoimi szczerymi słowami.",
+      "transliteration": "Cułam sie BEs piecz nie z twoimi SCHER ymi Sło wa mi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "That was thoughtful, not just polite.",
+      "polish": "To było przemyślane, nie tylko grzeczne.",
+      "transliteration": "To BYło premyśla ne, nie TYLko GREczne.",
+      "category": "Kindness",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I set a gentle alarm tune",
+      "polish": "Ustawiam delikatny dźwięk budzika",
+      "transliteration": "Ustawiam delikatny dZWIEK budzika",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I drink a glass of water",
+      "polish": "Wypijam szklankę wody",
+      "transliteration": "Wypijam SZklankę wody",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I open my curtains, then stretch",
+      "polish": "Odsłaniam zasłony i od razu się rozciągam",
+      "transliteration": "Odsłaniam zaslony i od razu sie rozciagAM",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I shower without rushing today",
+      "polish": "Biorę szybki prysznic bez pośpiechu",
+      "transliteration": "Biorę SZYBki prysznic bez pośpiechu",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I pick my outfit the night before",
+      "polish": "Wybieram strój dzień wcześniej",
+      "transliteration": "Wybieram STRÓJ dzień Wcześniej",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I leave the kitchen spotless",
+      "polish": "Zostawiam kuchnię w idealnym porządku",
+      "transliteration": "Zostawiam kuchnię w idealnym pORzARku",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "I pack a salty snack",
+      "polish": "Pakuję słoną przekąskę do torby",
+      "transliteration": "PAKUję slONą przekąskę do torby",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Treat obstacles like useful data.",
+      "polish": "Traktuj przeszkody jak użyteczne dane.",
+      "transliteration": "Traktuj przeszkody jak uyżyteczne dane.",
+      "category": "Success",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Fail fast, learn faster, repeat.",
+      "polish": "Popełniaj błędy szybko, ucz się szybciej, wracaj.",
+      "transliteration": "Popełniaj błedy szybko, ucz sie szybciej, wracaj.",
+      "category": "Success",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Ask what success looks like today.",
+      "polish": "Zapytaj, jak dziś wygląda sukces.",
+      "transliteration": "Zapytaj, jak dziś wyglada sukces.",
+      "category": "Success",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Win with systems, not willpower.",
+      "polish": "Wygrywaj systemami, nie samą silą woli.",
+      "transliteration": "Wygrywaj systemami, nie samą silą voli.",
+      "category": "Success",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Do the hard thing first.",
+      "polish": "Zrób najtrudniejszą rzecz najpierw.",
+      "transliteration": "Zrób najtrudniejsza rzecz najpierw.",
+      "category": "Success",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Celebrate effort, then raise the bar.",
+      "polish": "Doceniaj wysiłek, potem podnoś poprzeczkę.",
+      "transliteration": "Doceniaj wysiłek, potem podnoś poprzeczke.",
+      "category": "Success",
+      "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Turn setbacks into smarter next steps.",
+      "polish": "Zamieniaj porażki w mądrzejsze kolejne kroki.",
+      "transliteration": "Zamieniaj porażki w mądrzejsze kolejne kroki.",
+      "category": "Success",
+      "generated_at": "2026-12-22T20:03:58.954449"
     }
   ],
-  "last_updated": "2026-12-21T21:52:42.872510"
+  "last_updated": "2026-12-22T20:03:58.954449"
 }
