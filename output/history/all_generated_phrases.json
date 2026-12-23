@@ -33351,7 +33351,399 @@
       "transliteration": "Zamieniaj porażki w mądrzejsze kolejne kroki.",
       "category": "Success",
       "generated_at": "2026-12-22T20:03:58.954449"
+    },
+    {
+      "english": "Hope feels close, even when I'm tired",
+      "polish": "Nadzieja jest blisko, nawet gdy jestem zmęczony",
+      "transliteration": "Nadzieja jest blisko, nawet gdy jestem ZMĘCZONY",
+      "category": "Hope",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I hold hope steady, not perfect",
+      "polish": "Trzymam nadzieję równo, nie idealnie",
+      "transliteration": "Trzymam nadzieję RÓWNO, nie IDEALNIE",
+      "category": "Hope",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Hope helps me make the next call",
+      "polish": "Nadzieja pomaga mi wykonać ten następny telefon",
+      "transliteration": "Nadzieja pomaga mi wykonać ten NASTĘPNY telefon",
+      "category": "Hope",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I ask for help, and hope comes",
+      "polish": "Proszę o pomoc, i nadzieja przychodzi",
+      "transliteration": "Proszę o POMOC, i nadzieja PRZYCHODZI",
+      "category": "Hope",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Hope turns my waiting into movement",
+      "polish": "Nadzieja zamienia moje czekanie w ruch",
+      "transliteration": "Nadzieja zamienia moje CZEKANIE w RUCH",
+      "category": "Hope",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I keep hope in my voice, softly",
+      "polish": "Noszę nadzieję w głosie, cicho",
+      "transliteration": "Noszę nadzieję w GŁOSIE, CICHO",
+      "category": "Hope",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Hope says, breathe, then try one step",
+      "polish": "Nadzieja mówi, oddychaj, i zrób jeden krok",
+      "transliteration": "Nadzieja mówi, ODdychaj, i zrób JEDEN krok",
+      "category": "Hope",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Hi, can I get a cappuccino to go?",
+      "polish": "Cześć, poproszę cappuccino na wynos.",
+      "transliteration": "Cześć, poproszę cappuccino na wynos.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can I add vanilla to my coffee?",
+      "polish": "Mogę dodać wanilię do kawy?",
+      "transliteration": "Mogę doDAĆ waNILIĘ do kawy?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "What size is your medium coffee?",
+      "polish": "Jak duża jest u was kawa w średnim rozmiarze?",
+      "transliteration": "Jak duża jest u waS kaWa w średnim roZMIARZE?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Do you have hot chocolate, please?",
+      "polish": "Poproszę gorącą czekoladę.",
+      "transliteration": "Poproszę goRĄCĄ czekoLADĘ.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I’ll take the banana bread, please.",
+      "polish": "Poproszę chlebek bananowy.",
+      "transliteration": "Poproszę chlebek baNANowy.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can I choose any pastry for my coffee?",
+      "polish": "Mogę dobrać dowolne ciastko do kawy?",
+      "transliteration": "Mogę doBRAĆ doWO-LNE CIASTKO do kaWy?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Do you offer free water with coffee?",
+      "polish": "Dajecie wodę do kawy za darmo?",
+      "transliteration": "DAjecie WOdę do kaWy ZA darmo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Could you share the file access?",
+      "polish": "Czy możesz udostępnić dostęp do pliku?",
+      "transliteration": "Czy mozesz udostepnic dostep do pliku?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I need to schedule a call.",
+      "polish": "Muszę umówić rozmowę telefoniczną.",
+      "transliteration": "Musze umowić rozmowe telefoniczna.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "What does the agenda include?",
+      "polish": "Co dokładnie obejmuje agenda?",
+      "transliteration": "Co dokladnie obejmuje agenda?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Please send it to my email.",
+      "polish": "Proszę wysłać to na mój e-mail.",
+      "transliteration": "Prosze wyslac to na moj e-mail.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can we put this in a ticket?",
+      "polish": "Możemy to zgłosić jako zadanie w systemie?",
+      "transliteration": "Mozemy to zglosic jako zadanie w systemie?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Who will review this by Friday?",
+      "polish": "Kto to sprawdzi do piątku?",
+      "transliteration": "Kto to sprawdzi do piatek?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can you add me to the thread?",
+      "polish": "Czy możesz mnie dodać do wątku?",
+      "transliteration": "Czy mozesz mnie dodac do watku?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I write the next tiny step.",
+      "polish": "Piszę kolejny malutki krok.",
+      "transliteration": "Pisze KO-lej-ny ma-lu-tki KRO-k.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I start with five minutes, seriously.",
+      "polish": "Zaczynam od pięciu minut, na serio.",
+      "transliteration": "Za-czy-nam od PIĘ-ciu mi-NUT, na SE-RIO.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I make momentum by being specific.",
+      "polish": "Tworzę rozpęd dzięki konkretom.",
+      "transliteration": "Tworzę roz-PĘD dzię-ki KON-kre-tom.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I keep the task visible today.",
+      "polish": "Dzisiaj trzymam zadanie na widoku.",
+      "transliteration": "Dzisiaj TRZY-mam ZA-da-nie na WI-do-ku.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I ask, what’s the simplest move now?",
+      "polish": "Pytam, co teraz jest najprostsze?",
+      "transliteration": "Py-tam, co TE-raz jest naj-PROŚt-sze?",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I do one pass, then reassess.",
+      "polish": "Robię jedno podejście, potem oceniam.",
+      "transliteration": "Ro-bię JE-dno po-DEJ-ście, po-tem o-CEN-i-am.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I set a timer, then ignore distractions.",
+      "polish": "Ustawiam minutnik, ignoruję rozpraszacze.",
+      "transliteration": "U-sta-wiam MI-nut-nik, ig-no-ru-ję roz-pra-sza-cze.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Is breakfast gluten-free available?",
+      "polish": "Czy macie na śniadanie opcję bezglutenową?",
+      "transliteration": "Czy MACIE na śniadanie OPcję bezGLUtenową?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can I leave early for a tour?",
+      "polish": "Czy mogę wyjść wcześniej na wycieczkę?",
+      "transliteration": "Czy mogę WYjść wcZEŚniej na wycieczKĘ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Where can I get a room key?",
+      "polish": "Gdzie odbiorę klucz do pokoju?",
+      "transliteration": "Gdzie odBIOrę KLUcz do poKOju?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "How much is parking per day?",
+      "polish": "Ile kosztuje parking za dobę?",
+      "transliteration": "ILE kosztuje PARKing ZA doBĘ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Is there electric vehicle charging?",
+      "polish": "Czy macie ładowarkę do samochodów elektrycznych?",
+      "transliteration": "Czy MACIE łAdoWARKĘ do SAmoCHoDÓW elekTRYcznych?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can I get an iron and board?",
+      "polish": "Czy mogę prosić o żelazko i deskę do prasowania?",
+      "transliteration": "Czy mogę proSIĆ o ŻElaZko i DESkę do praSOWAnia?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Is there a laundry service?",
+      "polish": "Czy jest u was pralnia lub usługa prania?",
+      "transliteration": "Czy jest u WAS praLnia lub UŚŁUGa praNIA?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "What’s the vegetarian option today?",
+      "polish": "Jaka jest dzisiaj opcja wegetariańska?",
+      "transliteration": "Yaka yest diziaj opcja vegeTARianska",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can I get the bill, please?",
+      "polish": "Czy mogę poprosić o rachunek?",
+      "transliteration": "Chi MOgee popROsić o rachuNEK",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "How spicy is this dish?",
+      "polish": "Na ile jest ostre to danie?",
+      "transliteration": "NA ile yest Ostre to daNIE",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Is there a vegetarian soup?",
+      "polish": "Czy macie zupę wegetariańską?",
+      "transliteration": "Chi maKYEH zoopeh vegeTARianska",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I’d like it on the side.",
+      "polish": "Poproszę sos osobno, proszę.",
+      "transliteration": "popROSHEH sos OSobno, proSZEH",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can I substitute fries for salad?",
+      "polish": "Czy mogę zamienić frytki na sałatkę?",
+      "transliteration": "Chi MOgee zaMIEnić frytki na sałatKEH",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Do you have any fresh fruit dessert?",
+      "polish": "Czy macie deser z świeżych owoców?",
+      "transliteration": "Chi maKYEH deSER z SHvyezhikh oWOtsuf",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can I use two coupons at once?",
+      "polish": "Czy mogę użyć dwóch kuponów naraz?",
+      "transliteration": "Czy moge uzyc dwoch KUponow naraz?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Is there a membership price for me?",
+      "polish": "Czy jest dla mnie cena dla członków?",
+      "transliteration": "Czy jest dla mnie CENA dla czlonkow?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can I pay with a card or cash?",
+      "polish": "Mogę zapłacić kartą albo gotówką?",
+      "transliteration": "Moge zaplacic Karta albo gotowka?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Do you have price tags for sizes?",
+      "polish": "Czy ceny są na metkach rozmiarów?",
+      "transliteration": "Czy CENy sa na METkach rozmiarow?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Can I see the price per package?",
+      "polish": "Czy podają Państwo cenę za opakowanie?",
+      "transliteration": "Czy podaja Panstwo CENE za OPakowanie?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Is there a student checkout desk here?",
+      "polish": "Czy jest osobne stanowisko dla studentów?",
+      "transliteration": "Czy jest OSo bne stanowisko dla studentow?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Do you have discounts on clearance items?",
+      "polish": "Czy macie zniżki na rzeczy z wyprzedaży?",
+      "transliteration": "Czy macie ZNIzki na rzeczy z wyprzedazy?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I smile first, joy follows fast.",
+      "polish": "Uśmiecham się pierwsza, a radość wraca szybko.",
+      "transliteration": "Usmiecham sie pierwsza, a radosc wraca szybko.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I hum a tune, feeling lighter.",
+      "polish": "Huczę melodię, czuję się lżej.",
+      "transliteration": "Hucze melodie, czuje sie lzej.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Joy blooms when I declutter one drawer.",
+      "polish": "Radość rozkwita, gdy porządkuję jedną szufladę.",
+      "transliteration": "Radosc rozkwita, gdy porzadkuje jedna szuflade.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I sip slowly, joy spreads through me.",
+      "polish": "Piję powoli, a radość rozchodzi się we mnie.",
+      "transliteration": "Pije powoli, a radosc rozchodzi sie we mnie.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I say thank you, and it sticks.",
+      "polish": "Mówię dziękuję, i to zostaje.",
+      "transliteration": "Mowie dziekuje, i to zostaje.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "Joy shows up when I stretch my mind.",
+      "polish": "Radość pojawia się, gdy rozciągam głowę nauką.",
+      "transliteration": "Radosc pojawia sie, gdy rozciagam glowe nauka.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T19:44:04.798310"
+    },
+    {
+      "english": "I choose the seat by the window.",
+      "polish": "Wybieram miejsce przy oknie, radość rośnie.",
+      "transliteration": "Wybieram miejsce przy oknie, radosc rosnie.",
+      "category": "Joy",
+      "generated_at": "2026-12-23T19:44:04.798310"
     }
   ],
-  "last_updated": "2026-12-22T20:03:58.954449"
+  "last_updated": "2026-12-23T19:44:04.798310"
 }
