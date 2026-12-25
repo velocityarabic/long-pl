@@ -34135,7 +34135,399 @@
       "transliteration": "ZAW-sze mam przy SO-bie SZI-tsi-ko-nik v TOR-bie.",
       "category": "Hobbies & Free Time",
       "generated_at": "2026-12-24T19:41:37.333040"
+    },
+    {
+      "english": "I forgive you, and I won't punish.",
+      "polish": "Przebaczam ci, i nie będę cię karać.",
+      "transliteration": "Przebaczam ci, i NIE bę dę cię kaRAĆ.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Can we reset, but keep respect?",
+      "polish": "Możemy zacząć od nowa, z zachowaniem szacunku?",
+      "transliteration": "MożeMY zaCząć od NOwa, z zaCHOwa niem SZACUNku?",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I won't bring it up again.",
+      "polish": "Nie będę do tego wracać.",
+      "transliteration": "Nie będę do TEgo WRAcać.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I’m choosing mercy for both of us.",
+      "polish": "Wybieram łaskę dla nas obojga.",
+      "transliteration": "WYbieram ŁASKę dla NAS oboJGA.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Let’s forgive, even if we disagree.",
+      "polish": "Przebaczmy, nawet jeśli się nie zgadzamy.",
+      "transliteration": "PrzeBĄŻmy, naWet JEŚli się nie ZGAdzamy.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I want peace, not constant arguments.",
+      "polish": "Chcę spokoju, nie ciągłych kłótni.",
+      "transliteration": "ChCĘ spoKOju, nie CIĄgłych KŁÓTni.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I’m done replaying that scene.",
+      "polish": "Mam dość odtwarzania tamtej sceny.",
+      "transliteration": "Mam DOŚĆ odtwaRZA nia TAMtej sceNY.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Let’s break this into smaller tasks.",
+      "polish": "Rozbijmy to na mniejsze zadania.",
+      "transliteration": "Rozbijmy to na MNIejSZE zaDAnIA.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "What’s the first domino to fall?",
+      "polish": "Co jest pierwszym dominem do przewrócenia?",
+      "transliteration": "Co jest PERWszym doMINem do przeWROcenia?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Who needs to approve this?",
+      "polish": "Kto musi to zatwierdzić?",
+      "transliteration": "KTO MUSI to zaTWIERdzic?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Let’s decide the scope, clearly.",
+      "polish": "Ustalmy zakres, jasno i konkretnie.",
+      "transliteration": "UStalmy zaKRES, jasno i KONkretNIE.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Let’s plan our next five minutes.",
+      "polish": "Zaplańujmy kolejne pięć minut.",
+      "transliteration": "ZaPLANujmy KOLejne PIĘĆ MINUt.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "What can we delegate right now?",
+      "polish": "Co możemy oddelegować od razu?",
+      "transliteration": "Co moŻemy ODleGElOWać od RAzu?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Let’s gather the info we’re missing.",
+      "polish": "Zbierzmy brakujące informacje.",
+      "transliteration": "ZBierzmy braKUJące inFORmacJE.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I feel safe in your arms",
+      "polish": "Czuję się bezpiecznie w twoich ramionach",
+      "transliteration": "Czuję się bezpiecznie w TWOich ramionach",
+      "category": "Love",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Your touch turns my day softer",
+      "polish": "Twoje dotknięcie robi mój dzień łagodniejszym",
+      "transliteration": "Twoje DOTKnięcie robi mój DZIEŃ łagodniejszym",
+      "category": "Love",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Say my name, and I melt",
+      "polish": "Powiedz moje imię, a ja topnieję",
+      "transliteration": "POwiedz MOje IMię, a ja TOpnieję",
+      "category": "Love",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I want us to keep growing",
+      "polish": "Chcę, żebyśmy razem wciąż dorastali",
+      "transliteration": "Chcę, żebyśmy raZEM wciąż DORastali",
+      "category": "Love",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Let me be your favorite place",
+      "polish": "Pozwól mi być twoim ulubionym miejscem",
+      "transliteration": "Pozwól mi być TWOim Ulubionym MIEJscem",
+      "category": "Love",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I admire your strength, and your heart",
+      "polish": "Podziwiam twoją siłę, i twoje serce",
+      "transliteration": "Podziwiam TWOją SIŁĘ, i TWOje SERce",
+      "category": "Love",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Even silence with you feels warm",
+      "polish": "Nawet cisza z tobą jest ciepła",
+      "transliteration": "NAwet cisza z TOBą jest ciePŁA",
+      "category": "Love",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I love your energy, seriously",
+      "polish": "Kocham twoją energię, serio",
+      "transliteration": "Kocham TYVO-energiię, SER-io",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Can we meet later this week?",
+      "polish": "Możemy się spotkać później w tym tygodniu?",
+      "transliteration": "MO-że-my się SPO-TKAĆ później v TIM tygodniu",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "What was your happiest moment lately?",
+      "polish": "Jaki był ostatnio twój najszczęśliwszy moment?",
+      "transliteration": "JAKI byl oSTAtnio twoj naj-szczę-SLIWSzy MO-ment?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Let me take you out again",
+      "polish": "Pozwól mi zabrać cię znowu na randkę",
+      "transliteration": "Poz-WÓL mi za-BRAĆ cię znowu na RAND-KĘ",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Are you seeing anyone right now?",
+      "polish": "Spotykasz się teraz z kimś?",
+      "transliteration": "SPOTy-KASZ się te-RAZ z KIMŚ?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Slow kisses, if we get there",
+      "polish": "Powolne pocałunki, jeśli do tego dojdziemy",
+      "transliteration": "Po-WOL-ne po-CAŁ-un-ki, jes-li do teGO doj-DZIEMy",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Text me less, hold me more",
+      "polish": "Mniej pisz, częściej mnie przytulaj",
+      "transliteration": "Mniej PIŚ, czę-STĘj mnie przy-TU-LAJ",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Looks like weather is turning around.",
+      "polish": "Wygląda, że pogoda zaczyna się poprawiać.",
+      "transliteration": "Wygląda, że PO-GO-DA zaczyna się popRA-wiać.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Forecast says heavy rain later.",
+      "polish": "Prognoza mówi, że później ma być ulewny deszcz.",
+      "transliteration": "PROG-no-za MÓ-wi, że PO-ŹNIEJ ma być U-LEW-ny DESZCZ.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Is the sky going to clear?",
+      "polish": "Czy niebo zaraz się przejaśni?",
+      "transliteration": "Czy NIE-bo za-RAZ się prze-JAŚNI?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "That cloud cover feels kind of moody.",
+      "polish": "To zachmurzenie ma taki ponury klimat.",
+      "transliteration": "To za-chMU-rze-nie ma ta-ki PO-Nu-ry KLI-MAT.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Sunlight’s warm, but the wind bites.",
+      "polish": "Słońce grzeje, ale wiatr jednak szczypie.",
+      "transliteration": "SŁOŃ-ce GRZE-je, ale WIATR jed-NAK SZCZI-Pie.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I hear thunder in the distance.",
+      "polish": "Słyszę w oddali grzmoty.",
+      "transliteration": "SŁY-szę v od-D-li GRZmo-ty.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "The air feels lighter than yesterday.",
+      "polish": "Czuję, jakby powietrze było lżejsze niż wczoraj.",
+      "transliteration": "Czu-ję, jakby po-WIETRZE było LŻEJ-sze niż wCzo-RAJ.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I think I’m dehydrated, help please.",
+      "polish": "Chyba jestem odwodniony, proszę o pomoc.",
+      "transliteration": "Chyba jestem odWODniony, PROSzę o poMOC.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "My wound looks infected, I’m worried.",
+      "polish": "Moja rana wygląda na zakażoną, martwię się.",
+      "transliteration": "MOja RAna wyGLĄda na zakaŻONą, MARtwię się.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Where can I get my prescription renewed?",
+      "polish": "Gdzie mogę odnowić receptę?",
+      "transliteration": "GDZIE mogę odNoWIĆ reCePTĘ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "The pharmacy is closed now, what to do?",
+      "polish": "Apteka jest teraz zamknięta, co mam zrobić?",
+      "transliteration": "APteka jest teRaz zaMKNIĘta, CO mam ZROBIĆ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I need to refill my inhaler today.",
+      "polish": "Potrzebuję dziś wykupić inhalator na nowo.",
+      "transliteration": "PoTRZEbuję DZIŚ wyKUPIĆ inhaLAtor na NOwo.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Is there a cheaper alternative to this?",
+      "polish": "Czy jest tańszy odpowiednik tego leku?",
+      "transliteration": "Czy jest TAŃszy odPOwiednik teGO leku?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I’m short of breath, please advise.",
+      "polish": "Dusi mnie, proszę doradzić.",
+      "transliteration": "DUsi mnie, PROsz doRAdzić.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Where is the airline lounge entrance?",
+      "polish": "Gdzie jest wejście do salonu lotniczego?",
+      "transliteration": "Gdzie jest wejście do salonu LOTNICZEGO?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "I have a transfer, which gate?",
+      "polish": "Mam przesiadkę, na który gate?",
+      "transliteration": "Mam przesiadkę, na któRY gate?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Is there a charging station here?",
+      "polish": "Czy tu są stanowiska do ładowania?",
+      "transliteration": "Czy tu są STANOwiska do ŁADOWANIA?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "How much is a taxi from here?",
+      "polish": "Ile kosztuje taxi stąd na centrum?",
+      "transliteration": "Ile kosztuje TAXI stąd na cenTRUM?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Can I buy a SIM at the airport?",
+      "polish": "Czy mogę kupić kartę SIM na lotnisku?",
+      "transliteration": "Czy moGĘ kuPIĆ kartę SIM na lotNISKU?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Do I need cash for the bus?",
+      "polish": "Czy potrzebuję gotówki do autobusu?",
+      "transliteration": "Czy poTRZEbuję GOtówki do auTObuSU?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "My passport is expiring, what now?",
+      "polish": "Mój paszport się kończy, co robić?",
+      "transliteration": "Mój PASZport się kończy, CO roBIĆ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "How much is a day pass?",
+      "polish": "Ile kosztuje bilet dobowy?",
+      "transliteration": "Ile kosztuje bilet dobowY?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Is there a kiosk nearby?",
+      "polish": "Czy w pobliżu jest kiosk?",
+      "transliteration": "Czy w pobliżu jest kiosk?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Does this tram run to the airport?",
+      "polish": "Czy ten tramwaj jedzie na lotnisko?",
+      "transliteration": "Czy ten tramwaj jedzie na lotnisko?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "How do I reach the bus stop?",
+      "polish": "Jak dojść do przystanku autobusowego?",
+      "transliteration": "Jak dojsć do przystanku autobusowego?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Is there a park and ride here?",
+      "polish": "Czy tutaj jest parking Park and Ride?",
+      "transliteration": "Czy tu jest parking Park and Ride?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Can I use a contactless card here?",
+      "polish": "Czy mogę zapłacić kartą zbliżeniowo?",
+      "transliteration": "Czy mogę zapłacić kartą zbliżeniowo?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-25T19:29:22.988131"
+    },
+    {
+      "english": "Is there a weekend timetable?",
+      "polish": "Czy obowiązuje rozkład weekendowy?",
+      "transliteration": "Czy obowiązuje rozkład weekendowy?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-25T19:29:22.988131"
     }
   ],
-  "last_updated": "2026-12-24T19:41:37.333040"
+  "last_updated": "2026-12-25T19:29:22.988131"
 }
