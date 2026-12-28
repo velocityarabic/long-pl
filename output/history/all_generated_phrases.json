@@ -35311,7 +35311,399 @@
       "transliteration": "WDEch przyNOsi SPOKÓJ, wyDEch puszCZa naPIĘcie.",
       "category": "Balance",
       "generated_at": "2026-12-27T18:37:26.260515"
+    },
+    {
+      "english": "I try it with my non-dominant hand.",
+      "polish": "Próbuję to ręką, której używam mniej.",
+      "transliteration": "Probuje to reka, ktorej uzywam mniej.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I set a rule: no deleting.",
+      "polish": "Ustalam zasadę, nie usuwam niczego.",
+      "transliteration": "Ustalam zasade, nie usuwam niczego.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I rewrite the same idea five ways.",
+      "polish": "Przerabiam tę samą myśl na pięć sposobów.",
+      "transliteration": "Przerabiam te sama mysl na pięc sposobow.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I steal structure, not content, today.",
+      "polish": "Dzisiaj kradnę strukturę, nie treść.",
+      "transliteration": "Dzisiaj kradne strukture, nie tresc.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I make a worst-case version first.",
+      "polish": "Tworzę najpierw wersję najgorszego scenariusza.",
+      "transliteration": "Tworze najpierw wersje najgorszego scenariusza.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I switch to voice notes and go.",
+      "polish": "Przestawiam się na notatki głosowe i jadę dalej.",
+      "transliteration": "Przestawiam sie na notatki glosowe i jade dalej.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I ask a child, what would they do?",
+      "polish": "Pytam dziecko, co by zrobiło.",
+      "transliteration": "Pytam dziecko, co by zrobilo.",
+      "category": "Creativity",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I swallowed something. I need help.",
+      "polish": "Połknąłem coś. Potrzebuję pomocy.",
+      "transliteration": "PoKhnąłem coś. POtrZEBUję POMOCY.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "My chest burns, like heartburn.",
+      "polish": "Pali mnie w klatce piersiowej, jak zgaga.",
+      "transliteration": "PaLI mnie w klatce PIErsioWEJ, jak ZGAga.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I have a bad allergic reaction.",
+      "polish": "Mam silną reakcję alergiczną.",
+      "transliteration": "Mam silną reAKcję aLERgiczną.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "My lips and face are swelling.",
+      "polish": "Puchną mi usta i twarz.",
+      "transliteration": "PUchNą mi USTA i TWArz.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I broke out in hives everywhere.",
+      "polish": "Dostaję pokrzywki wszędzie na ciele.",
+      "transliteration": "DOSTaję poKRZYwki wszędzie na CIEle.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I fainted. I feel dizzy now.",
+      "polish": "Zemdlałem, teraz kręci mi się w głowie.",
+      "transliteration": "ZEMdlałem, teRAZ KRĘci mi się w GŁOwie.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I hit my head, I feel sick.",
+      "polish": "Uderzyłem się w głowę, jest mi niedobrze.",
+      "transliteration": "UdeRZYłem się w GŁOwę, jest mi NIEdoBRZE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Can we all eat together tonight?",
+      "polish": "Możemy wszyscy zjeść razem dziś wieczorem?",
+      "transliteration": "Mozemy wszyscy zjest razem dzis wieczorem",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Who picked up the laundry?",
+      "polish": "Kto zabrał pranie z suszarki?",
+      "transliteration": "Kto zabrla pranie z suszarki",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I’ll pack lunches for everyone tomorrow.",
+      "polish": "Spakuję jutro lunch dla każdego.",
+      "transliteration": "Spakuje jutro lunch dla kazdego",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "The kids need a bedtime story.",
+      "polish": "Dzieci potrzebują bajki na dobranoc.",
+      "transliteration": "Dzieci potrzebuja bajki na dobranoc",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Let’s do a family movie night.",
+      "polish": "Zróbmy wspólny wieczór filmowy.",
+      "transliteration": "Zrobmy wspolny wieczor filmowy",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Can you find my socks, please?",
+      "polish": "Możesz znaleźć moje skarpetki, proszę?",
+      "transliteration": "Mozesz znalezc moje skarpetki, prosze",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Dad, don’t forget the school form.",
+      "polish": "Tato, nie zapomnij o formularzu ze szkoły.",
+      "transliteration": "Tato, nie zapomnij o formularzu ze szkoly",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I want this to pay off.",
+      "polish": "Chcę, żeby to przyniosło efekt.",
+      "transliteration": "Chce, zeby to przynioslo EFEKT.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Let’s be intentional with our time.",
+      "polish": "Bądźmy celowi, mądrze wykorzystajmy czas.",
+      "transliteration": "Badzmy CELOWI, madrze wykorzystajmy CZAS.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "What would success look like here?",
+      "polish": "Jak wygląda u nas prawdziwy sukces?",
+      "transliteration": "Jak wyglada u NAS prawdziwy SUKCES?",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I need a reason I can trust.",
+      "polish": "Potrzebuję powodu, któremu mogę zaufać.",
+      "transliteration": "Potrzebuje POWODU, KTOREMU moge ZAUFAC.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I’m choosing the impact over the noise.",
+      "polish": "Wybieram wpływ zamiast hałasu i bieganiny.",
+      "transliteration": "Wybieram WPLYW zamiast HALASU i bieganiny.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Let’s focus on one measurable win.",
+      "polish": "Skupmy się na jednym, mierzalnym zwycięstwie.",
+      "transliteration": "Skupmy sie na JEdnym, MIERZALNYM zwycies twie.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Tell me the decision we’re aiming for.",
+      "polish": "Powiedz, jaką decyzję musimy podjąć.",
+      "transliteration": "Powiedz, jaką DECYZJĘ musimy PODJAC.",
+      "category": "Purpose",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Hi, I love your smile.",
+      "polish": "Cześć, ale masz piękny uśmiech.",
+      "transliteration": "CzESC, ale masz PIEKny USMIEch.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Sorry, can I introduce myself?",
+      "polish": "Przepraszam, mogę się przedstawić?",
+      "transliteration": "PRZepraszam, moge sie przedSTAWic?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I’m glad we’re meeting today.",
+      "polish": "Cieszę się, że możemy się poznać.",
+      "transliteration": "CIEsze sie, ze mozemy sie POznać.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "What’s your name, by the way?",
+      "polish": "Jak masz na imię, swoją drogą?",
+      "transliteration": "JAK masz na IMIE, swioja DROga?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Hi, I’m looking to network.",
+      "polish": "Cześć, szukam nowych znajomości.",
+      "transliteration": "CzESC, szukam NOWych znajomosci.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Do you prefer Polish or English?",
+      "polish": "Wolisz polski czy angielski?",
+      "transliteration": "woLISZ polski czy angielski?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I’m with the organizer team.",
+      "polish": "Jestem z zespołu organizacyjnego.",
+      "transliteration": "Jestem z zespołu ORGAnizacyjnego.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "You check in, even unasked.",
+      "polish": "Sprawdzash mnie, nawet gdy nikt nie prosi.",
+      "transliteration": "sprawdzash mnie, nawet gdy nikt nie prosi",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "We tell the truth, gently.",
+      "polish": "Mówimy prawdę, choć delikatnie.",
+      "transliteration": "mówimy prawdę, choć DEliKATnie",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "You defend me when it matters.",
+      "polish": "Bronish mnie, gdy to ma znaczenie.",
+      "transliteration": "bronish mnie, gdy to MA znaczenie",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Your trust makes me breathe easier.",
+      "polish": "Twoje zaufanie pozwala mi oddychać lżej.",
+      "transliteration": "twoje zauFANie poZWOla mi odDYCHAĆ LŻEJ",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "We share memes, then real talks.",
+      "polish": "Śmiejemy się z memów, a potem gadamy szczerze.",
+      "transliteration": "śmieJEmy się z meMÓW, a poTEM gaDAMY SZCZERe",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "You laugh with me, not at me.",
+      "polish": "Śmiejesz się ze mną, nie ze mnie.",
+      "transliteration": "śmiejesz się Z mną, nie Z mnie",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "When I’m quiet, you stay.",
+      "polish": "Gdy jestem cicho, ty zostajesz.",
+      "transliteration": "gdy JEStem ciCHO, ty ZOstajesz",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I smile at strangers, quietly.",
+      "polish": "Uśmiecham się do obcych, cicho.",
+      "transliteration": "uśmiecham sie do obcych, CICHO",
+      "category": "Positive Life",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I tidy my desk for one minute.",
+      "polish": "Porządkuję biurko przez minutę.",
+      "transliteration": "porzadkuje biurko PRZEZ MINEte",
+      "category": "Positive Life",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I open a window for fresh air.",
+      "polish": "Otwieram okno dla świeżego powietrza.",
+      "transliteration": "otwieram OKNO dla ŚWIEZEGO powietrza",
+      "category": "Positive Life",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I make my bed, then I breathe.",
+      "polish": "Zasłaniam łóżko, potem oddycham spokojnie.",
+      "transliteration": "zaslaniam lozko, POTEM oddycham SPOKOJNIE",
+      "category": "Positive Life",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I choose one thing to finish.",
+      "polish": "Wybieram jedną rzecz do skończenia.",
+      "transliteration": "wybieram JEDNA rzecz do skonczenia",
+      "category": "Positive Life",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I message a friend, just because.",
+      "polish": "Piszę do przyjaciela tylko tak.",
+      "transliteration": "pisze do PRZYJACIELA TYLKO tak",
+      "category": "Positive Life",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I practice slow walking for my mind.",
+      "polish": "Idę wolno, żeby uspokoić głowę.",
+      "transliteration": "IDE wolno, żeby USPOKOIĆ glowe",
+      "category": "Positive Life",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Thanks for your warm, steady support.",
+      "polish": "Dziękuję za twoje ciepłe, stałe wsparcie.",
+      "transliteration": "Dziękuje za twoje CIEPŁE, STAŁE wsparcie.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "That was kind, not pushy.",
+      "polish": "To była życzliwość, a nie nacisk.",
+      "transliteration": "To była życzliwość, a NIE nacisk.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I really needed your gentle encouragement.",
+      "polish": "Naprawdę potrzebowałam twojego delikatnego wsparcia.",
+      "transliteration": "Naprawdę POTRZEBOWAŁAM twojego deLIKATNEGO wsparcia.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Your patience helped me breathe.",
+      "polish": "Twoja cierpliwość pomogła mi odetchnąć.",
+      "transliteration": "Twoja CIERPLIWOŚĆ pomogła mi odetchnąć.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "I feel lucky you’re in my corner.",
+      "polish": "Czuję się szczęśliwie, że jesteś po mojej stronie.",
+      "transliteration": "Czuję się SZCZĘŚLIWIE, że JESTEŚ po mojej stronie.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "You made my day easier, truly.",
+      "polish": "Naprawdę ułatwiłeś mi ten dzień.",
+      "transliteration": "NAPRAWDĘ ułatwiłeś mi ten dzień.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T23:33:04.078947"
+    },
+    {
+      "english": "Thank you for checking on me kindly.",
+      "polish": "Dziękuję, że sprawdziłeś wszystko, tak życzliwie.",
+      "transliteration": "Dziękuję, że sprawdziłeś wszystko, tak życzliwie.",
+      "category": "Kindness",
+      "generated_at": "2026-12-28T23:33:04.078947"
     }
   ],
-  "last_updated": "2026-12-27T18:37:26.260515"
+  "last_updated": "2026-12-28T23:33:04.078947"
 }
