@@ -1695,7 +1695,39 @@
     {
       "category": "Travel & Airport",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Patience",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Confidence",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T20:43:11.528531"
+  "last_updated": "2027-01-01T21:02:16.568252"
 }

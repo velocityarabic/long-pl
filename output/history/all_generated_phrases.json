@@ -36879,7 +36879,399 @@
       "transliteration": "Gdzie dostane bon na posilek?",
       "category": "Travel & Airport",
       "generated_at": "2026-12-31T20:43:11.496987"
+    },
+    {
+      "english": "I need urgent help for a fever",
+      "polish": "Potrzebuję pilnej pomocy przy gorączce.",
+      "transliteration": "Potrzebuję PILNEJ pomocy przy GORĄCZCE.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Can I get an appointment today?",
+      "polish": "Czy mogę dostać wizytę dzisiaj?",
+      "transliteration": "Czy mogę dostać WIZYTĘ dzisiaj?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "What should I do before visiting?",
+      "polish": "Co mam zrobić przed wizytą u lekarza?",
+      "transliteration": "Co mam ZROBIĆ przed WIZYTĄ u lekarza?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Do I need a prescription for this?",
+      "polish": "Czy na to potrzebuję recepty?",
+      "transliteration": "Czy na to potrzebuję RECEPTY?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Can you give me cough medicine?",
+      "polish": "Czy mogą mi wydać lek na kaszel?",
+      "transliteration": "Czy mogą mi WYDAĆ lek na KASZEL?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I need a refill for my pills",
+      "polish": "Potrzebuję wykupienia moich tabletek ponownie.",
+      "transliteration": "Potrzebuję WYKUPIENIA moich TABLETEK ponownie.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Is there something for heartburn?",
+      "polish": "Macie coś na zgagę?",
+      "transliteration": "Macie COŚ na ZGAGĘ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Can I walk you home?",
+      "polish": "Mogę cię odprowadzić do domu?",
+      "transliteration": "MogĘ CIE ODPROWADZIĆ DO DOMU?",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I want your opinion, for real.",
+      "polish": "Chcę znać twoją prawdziwą opinię.",
+      "transliteration": "CHCĘ ZNAĆ TWOJĄ PRAWDZIWĄ OPINIĘ.",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "What should I plan for us?",
+      "polish": "Co mam zaplanować, żeby ci się podobało?",
+      "transliteration": "CO MAM ZAPLANOWAĆ, ŻEBY CI SIĘ PODABALO?",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Hold my hand, just for a bit.",
+      "polish": "Trzymaj mnie za rękę, tylko chwilę.",
+      "transliteration": "TRZYMAJ MNIE ZA RĘKĘ, TYLKO CHWILĘ.",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I missed your voice today.",
+      "polish": "Dzisiaj tęskniłem za twoim głosem.",
+      "transliteration": "DZISIAJ TĘSKNIŁEM ZA TWOIM GŁOSEM.",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Let's make it a date date.",
+      "polish": "Zróbmy z tego prawdziwą randkę.",
+      "transliteration": "ZROBIJMY Z TEGO PRAWDZIWĄ RANDKĘ.",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "What do you want to try next?",
+      "polish": "Na co masz ochotę spróbować teraz?",
+      "transliteration": "NA CO MASZ OCHOTĘ SPRÓBOWAĆ TERAZ?",
+      "category": "Dating & Romance",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "How do I block my card now?",
+      "polish": "Jak mogę teraz zablokować moją kartę?",
+      "transliteration": "Jak mogę TERAZ zablokować moją KARTĘ?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I got a card stuck at ATM.",
+      "polish": "Karta utknęła mi w bankomacie.",
+      "transliteration": "Karta utknęła MI w BANKOMACIE.",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Is there a faster cash option today?",
+      "polish": "Czy macie dziś szybszą wypłatę gotówki?",
+      "transliteration": "Czy MACIE dziś SZYBSZĄ wypłatę GOTÓWKI?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Can I get cash in euros here?",
+      "polish": "Czy mogę tu wypłacić euro?",
+      "transliteration": "Czy mogę TU wypłacić EURO?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "What is your ATM withdrawal fee?",
+      "polish": "Ile kosztuje wypłata z bankomatu?",
+      "transliteration": "Ile KOSZTUJE wypłata z BANKOMATU?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "My transfer is still not received.",
+      "polish": "Nie dostałem jeszcze przelewu.",
+      "transliteration": "Nie DOSTAŁEM jeszcze PRZELEWU.",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Can you trace this transfer for me?",
+      "polish": "Czy możecie sprawdzić ten przelew?",
+      "transliteration": "Czy możecie SPRAWDZIĆ ten PRZELEW?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Welcome everyone, thanks for coming",
+      "polish": "Witam wszystkich, dziekuje, ze przyszliscie",
+      "transliteration": "wi-tam WSZY-stkich, dzię-ku-je, że pri-SHliście",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Tonight is your big day, enjoy!",
+      "polish": "Dzisiaj masz swoj wielki dzien, baw sie!",
+      "transliteration": "DZISiaj maSZ swoj WIEL-ki dzien, baw się!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Where should we put gifts?",
+      "polish": "Gdzie najlepiej polozyc prezenty?",
+      "transliteration": "GDZIe NAJ-lep-szej po-ŁOżyć pre-ZEN-ty?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I can bring extra drinks, too",
+      "polish": "Moge tez dorzucic jeszcze jakies napoje",
+      "transliteration": "Mo-gę też do-RZU-cic jesz-cze ja-kieś na-po-je",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Please, help yourself to snacks",
+      "polish": "Smialo, czestujcie sie przekaskami",
+      "transliteration": "Smi-a-lo, CZEStuj-cie się prze-KAS-ka-mi",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "What time do we start eating?",
+      "polish": "O ktorej godzinie zaczynamy jesc?",
+      "transliteration": "O KTO-rej go-DZI-nie za-CZY-na-my JEŚĆ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "May I take your coat, please?",
+      "polish": "Czy moge zabrac wasza kurtke?",
+      "transliteration": "Czy mo-gę za-BRAĆ wa-szą KUR-tkę?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Take your time, we’re fine.",
+      "polish": "Weź oddech, jest wszystko w porządku.",
+      "transliteration": "Weź ODDECH, jest WSZYSTKO w PORZADKU.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Wait, I need to think.",
+      "polish": "Poczekaj, muszę to przemyśleć.",
+      "transliteration": "POCZekaj, muszę to przemyśleć.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I’ll hold the thought for now.",
+      "polish": "Póki co, wstrzymam się z decyzją.",
+      "transliteration": "POki co, wstrzymam się z DECYZJĄ.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Let’s slow down, no problem.",
+      "polish": "Spokojnie, bez problemu, zwolnijmy.",
+      "transliteration": "SPoKOJNIE, bez PROblemu, ZWOlnijmy.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Give me a second, please.",
+      "polish": "Daj mi chwilę, proszę.",
+      "transliteration": "DAj mi CHWILĘ, proszę.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "We can go step by step.",
+      "polish": "Zróbmy to po kolei, krok po kroku.",
+      "transliteration": "ZRObmy to po KOlei, KROK po KROku.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Okay, breathe, then answer.",
+      "polish": "Dobrze, oddychaj, i odpowiedz.",
+      "transliteration": "DOBrze, oddychaj, i ODpowiedz.",
+      "category": "Patience",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "No, you did not just say that.",
+      "polish": "Nie, nie powiedziałeś tego przed chwilą.",
+      "transliteration": "Nie, nie powiedz i ałeś tEgo przed cHwilą.",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "That s peak cringe, bro.",
+      "polish": "To jest totalna żenada, bracie.",
+      "transliteration": "To jest totalna żenada, bracie.",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Okay, but don t be salty.",
+      "polish": "Dobra, ale nie bądź obrażalski.",
+      "transliteration": "Dobra, ale nie bądź obrażalsk i .",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I m so done, like seriously.",
+      "polish": "Jestem już naprawdę skończony.",
+      "transliteration": "Je stem już naprawdę sKończony.",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "You re making this way too deep.",
+      "polish": "Robisz z tego kompletną głębię.",
+      "transliteration": "Ro bisz z t ego kompletną g lę b i ę.",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Bro, keep it real with me.",
+      "polish": "Bracie, mów szczerze, serio.",
+      "transliteration": "Bracie, mów szczerze, sErio.",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Just drop it and move on.",
+      "polish": "Odpuść i jedź dalej.",
+      "transliteration": "Odpuść i jedź dalEj.",
+      "category": "Common Native Slang",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I hold eye contact, calmly",
+      "polish": "Utrzymuję kontakt wzrokowy, spokojnie.",
+      "transliteration": "Utrzymuję kontakt wzrokowy, spokojnie.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I believe my first answer",
+      "polish": "Wierzę mojej pierwszej odpowiedzi.",
+      "transliteration": "Wierzę mojej pierwszej odpowiedzi.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I take up space, gently",
+      "polish": "Zajmuję przestrzeń, delikatnie.",
+      "transliteration": "Zajmuję przestrzeń, delikatnie.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I say what I need, now",
+      "polish": "Mówię, czego potrzebuję, teraz.",
+      "transliteration": "Mówię, czego potrzebuję, teraz.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "My limits matter, and I keep them",
+      "polish": "Moje granice są ważne, i je trzymam.",
+      "transliteration": "Moje granice są ważne, i je trzymam.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I can be direct without being rude",
+      "polish": "Mogę mówić wprost, bez bycia nieuprzejmym.",
+      "transliteration": "Mogę mówić wprost, bez bycia nieuprzejmym.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I deserve my own attention",
+      "polish": "Zasługuję na swoją uwagę.",
+      "transliteration": "Zasługuję na swoją uwagę.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I exhale, and my body trusts.",
+      "polish": "Wydycham, i moje ciało mi ufa.",
+      "transliteration": "Vydecham, i moje cialo mi ufa.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "My inner weather clears, slowly.",
+      "polish": "Moja wewnętrzna pogoda się uspokaja, powoli.",
+      "transliteration": "Moja wewnetrzna pogoda sie uspokaja, powoli.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I stop fighting this moment.",
+      "polish": "Przestaję walczyć z tą chwilą.",
+      "transliteration": "Przestaje walczyc z ta chwila.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "Let my thoughts pass like clouds.",
+      "polish": "Niech myśli przechodzą jak chmury.",
+      "transliteration": "Niech mysli przechodza jak chmury.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I choose steadier, calmer attention.",
+      "polish": "Wybieram spokojniejszą, bardziej stałą uwagę.",
+      "transliteration": "Wybieram spokojniejsza, bardziej stala uwage.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I hear myself, not the rush.",
+      "polish": "Słyszę siebie, a nie ten pośpiech.",
+      "transliteration": "Slyszę siebie, a nie ten pospiech.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T21:02:16.537736"
+    },
+    {
+      "english": "I rest my jaw, gently now.",
+      "polish": "Rozluźniam żuchwę, łagodnie teraz.",
+      "transliteration": "Rozluzniam zuchwe, lagodnie teraz.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T21:02:16.537736"
     }
   ],
-  "last_updated": "2026-12-31T20:43:11.496987"
+  "last_updated": "2027-01-01T21:02:16.537736"
 }
